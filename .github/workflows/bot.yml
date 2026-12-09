@@ -1,6 +1,7 @@
 # Runs the @GunnerFanNews bot on GitHub's servers, 24/7.
 #
-#   every 30 min  -> autopilot.py watch   (breaking news)
+#   every 5 min   -> autopilot.py watch   (breaking news + matchday posts)
+#                    (GitHub may run scheduled jobs late when busy: expect every 5-15 min)
 #   13:00 UTC     -> autopilot.py daily   (8:00 AM US Eastern in winter, 9:00 AM in summer)
 #
 # You can also run it by hand: Actions tab -> "GunnerFanNews bot" -> Run workflow.
@@ -10,7 +11,7 @@ name: GunnerFanNews bot
 
 on:
   schedule:
-    - cron: "*/30 * * * *"
+    - cron: "*/5 * * * *"
     - cron: "0 13 * * *"
   workflow_dispatch:
     inputs:
@@ -81,8 +82,11 @@ jobs:
         run: |
           git config user.name "gunnerfannews-bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add posted_history.json seen_headlines.json spend_log.json bot_log.txt matchday_state.json 2>/dev/null || true
+          # Only save when something happened (new headlines, a post, spending, matchday progress).
+          # Quiet runs ("0 new headlines") are not committed, to keep the history readable.
+          git add posted_history.json seen_headlines.json spend_log.json matchday_state.json 2>/dev/null || true
           if ! git diff --cached --quiet; then
+            git add bot_log.txt
             git commit -m "bot: update memory"
             git pull --rebase --quiet
             git push
