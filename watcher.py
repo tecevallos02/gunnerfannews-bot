@@ -110,6 +110,9 @@ Importance scale:
 
 Arsenal matches have their OWN preview, starting line-up and result posts. So match previews,
 confirmed line-ups/team news, live blogs, results and match reports are at most 2 here.
+EXCEPTION - always 5: LATE matchday news after the line-up is out: a player injured in the
+warm-up, withdrawn from the squad, or a late change to the starting XI; also a serious injury or
+red card DURING an Arsenal match.
 3 = normal news - fine for the daily roundup, not breaking.
 2 = previews, predicted line-ups, ratings, analysis, pundit opinions, press-conference filler.
 1 = clickbait, listicles, recycled rumours, other clubs, not really about Arsenal.

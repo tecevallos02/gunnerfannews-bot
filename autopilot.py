@@ -144,6 +144,8 @@ def watch(dry_run: bool):
         print("[watcher] nothing big enough for a breaking post.")
         return
 
+    # Around a match, speed matters more than depth: lighter research (~1 min instead of ~3).
+    searches = 1 if matchday.match_imminent() else 4
     for story in breaking[:MAX_BREAKING_PER_RUN]:
         if posts_left() == 0:
             print("[safety] daily post cap reached.")
@@ -156,7 +158,7 @@ def watch(dry_run: bool):
             h for h in fresh if h["id"] != story["id"] and h.get("story") == story["story"]
         ]
         focus = "\n".join(f"- [{h['outlet']}] {h['title']}: {h['summary']} {h['id']}" for h in related)
-        digest = run_researcher(focus=focus, max_searches=4)
+        digest = run_researcher(focus=focus, max_searches=searches)
         # The feed text itself is a source too (e.g. BBC, which the researcher can't search).
         digest += "\n\n## Feed headlines (as published by the outlet)\n" + focus
         drafts = write_and_edit(digest, max_posts=1)

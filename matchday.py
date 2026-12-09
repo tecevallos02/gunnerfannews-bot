@@ -119,10 +119,34 @@ def _side(pos: str) -> int:
     return 2
 
 
+def _starters(s: dict) -> tuple[dict | None, list[dict]]:
+    team = next((t for t in s.get("rosters", []) if t["team"]["id"] == ARSENAL_ID), None)
+    return team, [p for p in (team or {}).get("roster", []) if p.get("starter")]
+
+
+def _name(p: dict) -> str:
+    return NICKNAMES.get(p["athlete"]["displayName"], p["athlete"].get("lastName") or p["athlete"]["displayName"])
+
+
+def starter_names(s: dict) -> list[str]:
+    """Current Arsenal starting XI names ([] if not announced)."""
+    _, starters = _starters(s)
+    return sorted(_name(p) for p in starters) if len(starters) == 11 else []
+
+
+def late_change_post(old: list[str], new: list[str], opp: str) -> str:
+    """Post for a change to an already-announced XI (e.g. a warm-up injury)."""
+    out_, in_ = [n for n in old if n not in new], [n for n in new if n not in old]
+    if len(out_) == 1 and len(in_) == 1:
+        change = f"{out_[0]} drops out of the Arsenal XI. {in_[0]} starts instead."
+    else:
+        change = f"OUT: {', '.join(out_)}\nIN: {', '.join(in_)}"
+    return f"🚨 LATE CHANGE 🚨\n\n{change}\n\nArsenal v {opp}, kick-off minutes away. More when we know why.\n#COYG #Arsenal"
+
+
 def starting_xi_post(m: dict, s: dict) -> str | None:
     """The XI post, or None if the line-up isn't out yet."""
-    team = next((t for t in s.get("rosters", []) if t["team"]["id"] == ARSENAL_ID), None)
-    starters = [p for p in (team or {}).get("roster", []) if p.get("starter")]
+    team, starters = _starters(s)
     if len(starters) != 11:
         return None
     lines = {}
@@ -274,6 +298,21 @@ def run(dry_run: bool = False, now: datetime | None = None) -> None:
             print("[matchday] -> starting XI")
             if do_xi(m, s, dry_run):
                 st["xi"] = True
+                st["xi_names"] = starter_names(s)
+
+        # After the XI is out: watch for late changes (warm-up injuries) until just after kick-off.
+        elif st.get("xi") and now < ko + timedelta(minutes=10):
+            current = starter_names(s)
+            if current and not st.get("xi_names"):
+                st["xi_names"] = current           # XI posted before this feature existed
+            elif current and current != st["xi_names"]:
+                print("[matchday] -> LATE CHANGE to the XI")
+                post = late_change_post(st["xi_names"], current, opponent_name(s))
+                autopost([{"text": post, "story": f"Late XI change v {opponent_name(s)}", "kind": "confirmed",
+                           "date": datetime.now().date().isoformat()}], dry_run=dry_run)
+                st["xi_names"] = current
+            else:
+                print("[matchday] XI unchanged")
 
         if not st.get("postmatch") and match_finished(s):
             st.setdefault("finished_seen", now.isoformat())
@@ -286,6 +325,16 @@ def run(dry_run: bool = False, now: datetime | None = None) -> None:
 
     if not dry_run:
         save_state(state)
+
+
+def match_imminent(now: datetime | None = None) -> bool:
+    """True from 90 min before kick-off until the end of the match: breaking news must be FAST."""
+    now = now or datetime.now(timezone.utc)
+    try:
+        return any(m["kickoff"] - timedelta(minutes=90) <= now <= m["kickoff"] + timedelta(hours=2)
+                   for m in matches_near(now))
+    except Exception:
+        return False
 
 
 def match_today(now: datetime | None = None) -> str | None:
