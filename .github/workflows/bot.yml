@@ -18,7 +18,7 @@ on:
       mode:
         description: "Which job"
         type: choice
-        options: [watch, daily, check-x]
+        options: [watch, daily, check-x, check-sources]
         default: watch
       dry_run:
         description: "Dry run (don't actually post)"
@@ -84,7 +84,7 @@ jobs:
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           # Only save when something happened (new headlines, a post, spending, matchday progress).
           # Quiet runs ("0 new headlines") are not committed, to keep the history readable.
-          git add posted_history.json seen_headlines.json spend_log.json matchday_state.json daily_done.txt 2>/dev/null || true
+          git add posted_history.json seen_headlines.json spend_log.json matchday_state.json daily_done.txt x_state.json 2>/dev/null || true
           if ! git diff --cached --quiet; then
             git add bot_log.txt
             git commit -m "bot: update memory"

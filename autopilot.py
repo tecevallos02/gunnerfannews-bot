@@ -22,6 +22,7 @@ import traceback
 from datetime import date, datetime
 
 import matchday
+import x_reader
 from memory import load_history
 from poster import autopost
 from researcher import run_researcher, spent_today
@@ -134,6 +135,15 @@ def watch(dry_run: bool):
         matchday.run(dry_run=dry_run)
 
     fresh = new_headlines()
+    # X: the club account + top reporters (fastest source, e.g. warm-up injuries).
+    try:
+        x_posts = x_reader.new_source_posts()
+        print(f"[x_reader] {len(x_posts)} new source post(s) on X")
+        fresh += x_posts
+    except SystemExit as e:
+        print(f"[x_reader] skipped: {e}")
+    except Exception as e:  # X down / rate limited / out of credits: RSS still works
+        print(f"[x_reader] skipped: {e}")
     print(f"[watcher] {len(fresh)} new headline(s)")
     if not fresh:
         return  # the common case: costs nothing
@@ -177,8 +187,11 @@ def main():
         me = get_client().get_me(user_auth=False).data
         print(f"[check-x] X login OK: @{me.username}")
         return
+    if mode == "check-sources":  # confirm the X accounts we follow exist
+        x_reader.check_sources()
+        return
     if mode not in ("daily", "watch"):
-        print("Usage: python autopilot.py daily|watch|check-x [--dry-run]")
+        print("Usage: python autopilot.py daily|watch|check-x|check-sources [--dry-run]")
         return
     if os.path.exists(PAUSE_FILE):
         print("[safety] PAUSE file present - doing nothing.")

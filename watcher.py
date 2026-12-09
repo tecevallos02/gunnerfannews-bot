@@ -117,6 +117,10 @@ red card DURING an Arsenal match.
 2 = previews, predicted line-ups, ratings, analysis, pundit opinions, press-conference filler.
 1 = clickbait, listicles, recycled rumours, other clubs, not really about Arsenal.
 
+Some items are posts on X. A post from the OFFICIAL club account is confirmed news (rate on the same
+scale - club marketing, merchandise, ticket and content posts are 1). Reporter posts are reports:
+rate by how big the story is and how reliable the reporter is.
+
 Be strict: most headlines are 1-3. If several headlines are the same story, rate the best one
 and give the others importance 1. Mark already_covered=true if <already_posted> covers the story
 and the headline adds nothing genuinely new.

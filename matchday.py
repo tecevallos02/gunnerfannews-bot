@@ -253,13 +253,24 @@ def do_postmatch(m: dict, s: dict, dry_run: bool) -> None:
             "Summarise: the overall fan mood (one line), what fans praised, what they criticised, who they rated "
             "best and worst, and the main talking points. Report opinions as opinions. Never name or quote "
             "individual fans or social media users; summarise the general mood. Note where opinion is split."),
-        max_searches=5, allowed_domains=None,
+        max_searches=3, allowed_domains=None,
     )
+    # The real voice of the fans: a sample of posts on X since kick-off (anonymised, not stored).
+    try:
+        import x_reader
+        fan_posts = x_reader.fan_reaction_sample(m["kickoff"])
+    except BaseException as e:  # X unavailable -> web reaction only
+        print(f"[matchday] X fan sample unavailable: {e}")
+        fan_posts = ""
     digest = facts + "\n\n" + reaction
+    if fan_posts:
+        digest += ("\n\n## Fan posts on X since kick-off (anonymised sample, most relevant first)\n"
+                   "Use these to judge the OVERALL fan mood and who fans rated best/worst. Weigh posts "
+                   "with more likes more. Never quote or identify any individual post.\n" + fan_posts)
     replies = write_and_edit(digest, max_posts=2, brief=(
         f"These are REPLIES in a post-match thread. The first post (already written by code) is:\n{result_post}\n\n"
         "Write 2 reply posts (kind: reaction), in order:\n"
-        "1) The fans' verdict on the performance: the overall mood and the main talking points.\n"
+        "1) The fans' verdict on the performance: the overall mood on X and the main talking points.\n"
         "2) Who fans rated best and worst, and why.\n"
         "Don't repeat the score/scorers line. Present opinions as fans' views ('Fans are hailing...', "
         "'Plenty of criticism for...'), never as facts. No individual fans named or quoted."))
