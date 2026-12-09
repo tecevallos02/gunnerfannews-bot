@@ -52,8 +52,7 @@ def load_tokens() -> dict:
         with open(TOKENS_FILE, "w", encoding="utf-8") as f:
             f.write(os.environ["X_TOKENS_JSON"])
     try:
-        with open(TOKENS_FILE, encoding="utf-8") as f:
-            return json.load(f)
+        with open(TOKENS_FILE, encoding="utf-8-sig") as f:  # utf-8-sig: tolerate a BOM`n            return json.load(f)
     except FileNotFoundError:
         raise SystemExit("Not connected to X yet - run x_auth.py first.")
 
