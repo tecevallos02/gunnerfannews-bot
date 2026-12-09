@@ -36,7 +36,8 @@ def _query() -> str:
     official = " OR ".join(f"from:{a}" for a in OFFICIAL)
     reporters = " OR ".join(f"from:{a}" for a in REPORTERS)
     # Official account: newsy posts only. Reporters: only posts that mention Arsenal.
-    return f"(({official}) ({NEWS_WORDS})) OR (({reporters}) Arsenal) -is:retweet -is:reply"
+    # Outer brackets matter: on X, AND binds tighter than OR, so the filters must apply to both halves.
+    return f"((({official}) ({NEWS_WORDS})) OR (({reporters}) Arsenal)) -is:retweet -is:reply"
 
 
 def _load_state() -> dict:
