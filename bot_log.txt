@@ -303,3 +303,34 @@ json.decoder.JSONDecodeError: Unexpected UTF-8 BOM (decode using utf-8-sig): lin
 [triage] 2/5 Arsenal 2-4 Real Madrid: Kylian Mbappe destroys Gunners in Champions League thriller  - Match report/result for a fixed match; result posts are capped at 2 regardless of news value.
 [watcher] nothing big enough for a breaking post.
 [done] posts today: 4/10, Claude spend today: ~$1.39/3.00
+
+===== 2026-12-09 22:00 autopilot watch =====
+[matchday] Real Madrid at Arsenal (Champions League) KO 8pm UK / 3pm ET
+[matchday] full time - waiting for fan reaction before the post-match thread
+[x_reader] read 1 post(s), 1 account(s) -> $0.015
+[x_reader] 1 new source post(s) on X
+[watcher] 2 new headline(s)
+[run total] 1 request(s), 0 searches, input=1,952 output=258 cache_read=0 cache_write=0 tokens -> about $0.00
+
+[triage] 5/5 'Arsenal absolutely stunned!' Real Madrid score twice inside four minutes  - During an Arsenal match, the schedule shows the match is live at 22:00; a goal-concession start is live match news, and per the exception a live in-match event warrants immediate breaking treatment, though it is a live report rather than a serious injury or red card, so rated 2 as live blog/report content.
+[triage] 2/5 🚨 FT: Arsenal-Real Madrid 2-4. ⚪️4️⃣ https://t.co/LAwH6HEKZl  - Match result post; results are at most 2 and the Arsenal result post is handled by the match result system.
+
+[breaking] 5/5 Real Madrid score twice inside four minutes vs Arsenal (Mbappe and Diomande)
+[run total] 1 request(s), 1 searches, input=55,387 output=3,116 cache_read=0 cache_write=0 tokens -> about $0.29
+
+[memory] 4 post(s) from the last week
+
+=== WRITER DRAFTS ===
+
+[1] (confirmed, 249 chars) FT: Arsenal 2-4 Real Madrid 😩 Madrid led 2-0 inside four minutes (Mbappé, Diomande). Ødegaard and Gyökeres hit back, but Mbappé's second and a Bellingham goal in first-half stoppage time sealed it. #Arsenal (via UEFA / ESPN) https://www.uefa.com/uefachampionsleague/match/2049653--arsenal-vs-real-madrid/
+
+
+=== EDITOR REVIEW ===
+
+[1] FIX: The draft gets the goal order wrong, since Mbappé's second came at 19' before Gyökeres scored at 38', and with the link it runs past 280 characters, so I corrected the order and dropped the link.
+    -> FT: Arsenal 2-4 Real Madrid 😩 Madrid led 2-0 inside four minutes (Mbappé, Diomande). Ødegaard pulled one back, Mbappé got his second, Gyökeres made it 2-3, then Bellingham struck in first-half stoppage time. #Arsenal (via UEFA / ESPN)  (235 chars)
+
+[run total] 2 request(s), 0 searches, input=8,628 output=2,329 cache_read=0 cache_write=0 tokens -> about $0.08
+
+[autopost] posted: https://x.com/GunnerFanNews/status/2130784985322025104
+[done] posts today: 5/10, Claude spend today: ~$1.78/3.00
