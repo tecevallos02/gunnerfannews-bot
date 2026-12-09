@@ -17,7 +17,7 @@ on:
       mode:
         description: "Which job"
         type: choice
-        options: [watch, daily]
+        options: [watch, daily, check-x]
         default: watch
       dry_run:
         description: "Dry run (don't actually post)"
@@ -36,9 +36,9 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 20
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5
 
-      - uses: actions/setup-python@v5
+      - uses: actions/setup-python@v6
         with:
           python-version: "3.13"
           cache: pip
