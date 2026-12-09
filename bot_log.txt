@@ -189,3 +189,16 @@ json.decoder.JSONDecodeError: Unexpected UTF-8 BOM (decode using utf-8-sig): lin
 [triage] 1/5 (covered) Arsenal vs Real Madrid LIVE: Champions League match stream, latest team news, lineups, TV, prediction  - Live blog and team news for a match that already has its own preview post; live blogs are capped at 2 and the fixture is already covered.
 [watcher] nothing big enough for a breaking post.
 [done] posts today: 3/10, Claude spend today: ~$1.25/3.00
+
+===== 2026-12-09 18:57 autopilot watch (dry run) =====
+[matchday] Real Madrid at Arsenal (Champions League) KO 8pm UK / 3pm ET
+[matchday] -> starting XI
+[matchday] line-up not announced yet
+[watcher] 3 new headline(s)
+[run total] 1 request(s), 0 searches, input=1,618 output=284 cache_read=0 cache_write=0 tokens -> about $0.00
+
+[triage] 2/5 (covered) Lewis-Skelly and Gyokeres start for Arsenal vs Real Madrid LIVE!  - Line-up/live match post; match already covered by preview and line-ups are at most 2, and the preview already posted for this fixture.
+[triage] 2/5 (covered) Arsenal XI vs Real Madrid: Starting lineup, confirmed team news, injury latest for Champions League today  - Confirmed team news for the same match is a match-day post capped at 2 and duplicates the existing preview coverage.
+[triage] 1/5 Mikel Arteta left Real Madrid furious when he stuck the boot in over Martin Odegaard  - Recycled pre-match storyline and clickbait-style angle; not breaking news.
+[watcher] nothing big enough for a breaking post.
+[done] posts today: 3/10, Claude spend today: ~$1.25/3.00
