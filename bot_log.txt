@@ -110,3 +110,49 @@ I couldn't confirm this story. My searches didn't find the football.london artic
 [triage] 2/5 Arsenal vs Real Madrid LIVE: Team news and updates from Champions League clash  - Live blog and team news preview for a match; pre-match team news is a preview-type item rated 2, not breaking, and no confirmed lineup is stated in the headline.
 [watcher] nothing big enough for a breaking post.
 [done] posts today: 2/6, Claude spend today: ~$0.45/2.00
+
+===== 2026-12-09 17:31 autopilot check-x (dry run) =====
+Traceback (most recent call last):
+  File "/home/runner/work/gunnerfannews-bot/gunnerfannews-bot/autopilot.py", line 181, in <module>
+    main()
+    ~~~~^^
+  File "/home/runner/work/gunnerfannews-bot/gunnerfannews-bot/autopilot.py", line 156, in main
+    refresh()
+    ~~~~~~~^^
+  File "/home/runner/work/gunnerfannews-bot/gunnerfannews-bot/x_tokens.py", line 64, in refresh
+    tokens = load_tokens()
+  File "/home/runner/work/gunnerfannews-bot/gunnerfannews-bot/x_tokens.py", line 56, in load_tokens
+    return json.load(f)
+           ~~~~~~~~~^^^
+  File "/opt/hostedtoolcache/Python/3.13.18/x64/lib/python3.13/json/__init__.py", line 298, in load
+    return loads(fp.read(),
+        cls=cls, object_hook=object_hook,
+        parse_float=parse_float, parse_int=parse_int,
+        parse_constant=parse_constant, object_pairs_hook=object_pairs_hook, **kw)
+  File "/opt/hostedtoolcache/Python/3.13.18/x64/lib/python3.13/json/__init__.py", line 341, in loads
+    raise JSONDecodeError("Unexpected UTF-8 BOM (decode using utf-8-sig)",
+                          s, 0)
+json.decoder.JSONDecodeError: Unexpected UTF-8 BOM (decode using utf-8-sig): line 1 column 1 (char 0)
+
+===== 2026-12-09 17:32 autopilot check-x (dry run) =====
+Traceback (most recent call last):
+  File "/home/runner/work/gunnerfannews-bot/gunnerfannews-bot/autopilot.py", line 181, in <module>
+    main()
+    ~~~~^^
+  File "/home/runner/work/gunnerfannews-bot/gunnerfannews-bot/autopilot.py", line 156, in main
+    refresh()
+    ~~~~~~~^^
+  File "/home/runner/work/gunnerfannews-bot/gunnerfannews-bot/x_tokens.py", line 64, in refresh
+    tokens = load_tokens()
+  File "/home/runner/work/gunnerfannews-bot/gunnerfannews-bot/x_tokens.py", line 56, in load_tokens
+    return json.load(f)
+           ~~~~~~~~~^^^
+  File "/opt/hostedtoolcache/Python/3.13.18/x64/lib/python3.13/json/__init__.py", line 298, in load
+    return loads(fp.read(),
+        cls=cls, object_hook=object_hook,
+        parse_float=parse_float, parse_int=parse_int,
+        parse_constant=parse_constant, object_pairs_hook=object_pairs_hook, **kw)
+  File "/opt/hostedtoolcache/Python/3.13.18/x64/lib/python3.13/json/__init__.py", line 341, in loads
+    raise JSONDecodeError("Unexpected UTF-8 BOM (decode using utf-8-sig)",
+                          s, 0)
+json.decoder.JSONDecodeError: Unexpected UTF-8 BOM (decode using utf-8-sig): line 1 column 1 (char 0)
