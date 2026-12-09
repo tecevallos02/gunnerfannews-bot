@@ -151,8 +151,9 @@ def main():
     dry_run = "--dry-run" in sys.argv
     print(f"\n===== {datetime.now():%Y-%m-%d %H:%M} autopilot {mode}{' (dry run)' if dry_run else ''} =====")
 
-    if mode == "check-x":  # health check: log into X (refreshing the token if needed), post nothing
-        from x_tokens import get_client
+    if mode == "check-x":  # health check: force a token refresh, confirm the X login works, post nothing
+        from x_tokens import get_client, refresh
+        refresh()
         me = get_client().get_me(user_auth=False).data
         print(f"[check-x] X login OK: @{me.username}")
         return
