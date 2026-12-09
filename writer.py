@@ -78,9 +78,24 @@ Write up to {MAX_POSTS} posts from today's news digest. Pick the most interestin
 Aim for a mix: the biggest confirmed story first; a fixture/match post if there's a game soon;
 at most ONE rumour, and only if it's from a medium-or-better source.
 
+Layout - ORGANISED, never one long paragraph. Use line breaks like this:
+
+🚨 Headline line: the key fact in a few words
+
+Detail line (or short "•" bullets / a quote on its own line)
+Second detail line if needed
+
+(via Outlet) https://link
+#Arsenal
+
+So: a punchy first line, a blank line, 1-3 short lines of detail, a blank line, then source + link,
+then hashtags. A quote goes on its own line in quote marks. Lists (ratings, stats, line-ups) use
+one item per line.
+
 Style:
 - Excited fan energy, but facts first. Short, punchy, easy to read on a phone.
-- Max {X_LIMIT} characters including spaces. A link always counts as 23 characters, however long it is.
+- Max {X_LIMIT} characters including spaces and line breaks; aim for about 240 to be safe.
+  A link always counts as 23 characters, however long it is.
 - End with the source credit and ONE link to the article the main fact comes from, e.g.
   "(via Sky Sports) https://www.skysports.com/...". Copy the URL exactly from the digest - never
   invent or shorten one. Prefer arsenal.com for official club news. If the digest has no URL for
@@ -111,8 +126,11 @@ For each draft check:
    article that actually supports the post's main claim (wrong article -> fix it or remove the link).
 5. It doesn't sound like the official club account.
 6. It isn't a duplicate of another draft.
-7. It's under {X_LIMIT} characters.
-8. If <already_posted> is given: it doesn't repeat a story already posted, unless it is clearly
+7. It's under {X_LIMIT} characters (line breaks count 1; links count 23).
+8. Layout: organised with line breaks - a short headline line, a blank line, short detail lines,
+   then the source + link and hashtags on their own lines. If it's one dense paragraph, fix the
+   layout (same words, add line breaks). Keep the line breaks in final_text.
+9. If <already_posted> is given: it doesn't repeat a story already posted, unless it is clearly
    about a genuinely new development. A repeat with nothing new -> reject.
 
 Verdicts:
@@ -178,10 +196,33 @@ def ask(client, system: str, user: str, schema, totals: dict, effort: str = "med
     return response.parsed_output
 
 
+def tidy(text: str) -> str:
+    """Clean up spacing but KEEP the line breaks (the post's layout)."""
+    lines = [" ".join(line.split()) for line in text.strip().splitlines()]
+    return re.sub(r"\n{3,}", "\n\n", "\n".join(lines)).strip()
+
+
+class Shortened(BaseModel):
+    text: str
+
+
+def shorten(client, text: str, totals: dict, model: str) -> str:
+    over = x_length(text) - X_LIMIT
+    result = ask(
+        client,
+        "You shorten X posts. Cut words, never change facts, quotes, names or numbers, and never add "
+        "anything. Keep the link exactly as it is, keep the line-break layout.",
+        f"This post is {over} characters too long (limit {X_LIMIT}; links count 23, emoji 2). "
+        f"Cut at least {over + 15} characters:\n\n{text}",
+        Shortened, totals, effort="low", model=model,
+    )
+    return tidy(result.text)
+
+
 # ---------- The pipeline ----------
 
 def write_and_edit(digest: str, history: list[dict] | None = None, max_posts: int = MAX_POSTS,
-                   brief: str = "") -> list[dict]:
+                   brief: str = "", model: str = MODEL) -> list[dict]:
     """history: past posts. None = load from posted_history.json.
     brief: extra instructions for this job (e.g. 'write a match preview'), shown to Writer AND Editor.
     Returns approved posts in the Writer's order."""
@@ -199,7 +240,7 @@ def write_and_edit(digest: str, history: list[dict] | None = None, max_posts: in
     drafts = ask(
         client, WRITER_PROMPT,
         f"Today is {today}.\n\n{memory_block}\n\n<digest>\n{digest}\n</digest>\n\nWrite the posts.",
-        Drafts, totals,
+        Drafts, totals, model=model,
     ).drafts[:max_posts]
 
     print("=== WRITER DRAFTS ===")
@@ -217,7 +258,7 @@ def write_and_edit(digest: str, history: list[dict] | None = None, max_posts: in
     report = ask(
         client, EDITOR_PROMPT,
         f"Today is {today}.\n\n{memory_block}\n\n<digest>\n{digest}\n</digest>\n\n<drafts>\n{numbered}\n</drafts>\n\nReview every draft.",
-        EditorReport, totals,
+        EditorReport, totals, model=model,
     )
     already = {normalize(p["text"]) for p in history}
     real_urls = verified_urls(digest)
@@ -236,10 +277,18 @@ def write_and_edit(digest: str, history: list[dict] | None = None, max_posts: in
             urls = find_urls(text)
             fake = [u for u in urls if u not in real_urls]
             for u in fake:
-                text = " ".join(text.replace(u, "").split())
+                text = tidy(text.replace(u, ""))
                 reason += f" [code removed unverified link: {u}]"
             if len(urls) - len(fake) > 1:
                 verdict, reason = "reject", "more than one link"
+
+        if verdict != "reject" and x_length(text) > X_LIMIT:
+            # Don't throw away a good post for being a bit long: one cheap shortening call.
+            long_len = x_length(text)
+            text = shorten(client, text, totals, model)
+            reason += f" [code: shortened from {long_len} chars]"
+            if any(u not in real_urls for u in find_urls(text)):
+                verdict, reason = "reject", "shortening changed the link"
 
         if verdict != "reject":
             if x_length(text) > X_LIMIT:

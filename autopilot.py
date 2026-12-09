@@ -3,7 +3,8 @@ Step 5: AUTOPILOT - the bot runs and posts by itself, no approval.
 
 Two jobs (Windows Task Scheduler runs them):
   python autopilot.py daily   - morning roundup: research -> write + edit -> post
-  python autopilot.py watch   - every 30 min: check feeds -> if BIG news: research -> write + edit -> post
+  python autopilot.py watch   - every 5 min: check feeds + X -> anything worth posting -> write + edit -> post
+                                (big stories get web research on Opus; the rest use the fast lane on Sonnet)
 
 Add --dry-run to do everything except actually posting.
 
@@ -26,14 +27,24 @@ import x_reader
 from memory import load_history
 from poster import autopost
 from researcher import run_researcher, spent_today
-from watcher import new_headlines, triage
+from watcher import article_text, new_headlines, triage
 from writer import write_and_edit
 
-MAX_POSTS_PER_DAY = 10        # matchdays: roundup + preview + XI + 3-post thread + breaking news
-MAX_SPEND_PER_DAY = 3.00      # USD, estimated Claude cost (matchdays need ~$2.50)
-MAX_BREAKING_PER_RUN = 2
+MAX_POSTS_PER_DAY = 30        # a busy news account; matchdays bring lots of quotes, ratings, reaction
+MAX_SPEND_PER_DAY = 4.00      # USD, estimated Claude + X cost
+MAX_POSTS_PER_RUN = 4         # news posts per 5-minute run
 DAILY_POSTS = 3
 COST_OF_RESEARCH = 0.70       # rough estimate used to check we stay under the spend cap
+COST_OF_QUICK = 0.08          # fast-lane post: Sonnet writer + editor, no web search
+QUICK_MODEL = "claude-sonnet-5-5"
+QUICK_BRIEF = """FAST NEWS POST about the single item in the digest (a feed headline, usually with the
+article's text). Write exactly 1 post - or 0 if <already_posted> already covers it with nothing new.
+- Interviews / press conferences: lead with the most striking quote, copied WORD FOR WORD from the
+  article text, and say who said it and when (e.g. "Arteta after the Real Madrid defeat:").
+- Player ratings: name the outlet, the best- and worst-rated players and their scores.
+- Injury / team news: who, what, and how long if stated.
+- X posts from the club or a reporter: report what the post says and credit the account by name.
+Use the feed item's own link as the post's one link."""
 
 LOG_FILE = "bot_log.txt"
 LOCK_FILE = "autopilot.lock"
@@ -154,24 +165,26 @@ def watch(dry_run: bool):
         print("[watcher] nothing big enough for a breaking post.")
         return
 
-    # Around a match, speed matters more than depth: lighter research (~1 min instead of ~3).
-    searches = 1 if matchday.match_imminent() else 4
-    for story in breaking[:MAX_BREAKING_PER_RUN]:
+    imminent = matchday.match_imminent()
+    for story in breaking[:MAX_POSTS_PER_RUN]:
         if posts_left() == 0:
             print("[safety] daily post cap reached.")
             return
-        if not budget_left(COST_OF_RESEARCH):
-            return
-        print(f"\n[breaking] {story['importance']}/5 {story['story']}")
-        # Include every new headline about this story, so the agents see all outlets' versions.
-        related = [h for h in fresh if h["id"] == story["id"]] + [
-            h for h in fresh if h["id"] != story["id"] and h.get("story") == story["story"]
-        ]
-        focus = "\n".join(f"- [{h['outlet']}] {h['title']}: {h['summary']} {h['id']}" for h in related)
-        digest = run_researcher(focus=focus, max_searches=searches)
-        # The feed text itself is a source too (e.g. BBC, which the researcher can't search).
-        digest += "\n\n## Feed headlines (as published by the outlet)\n" + focus
-        drafts = write_and_edit(digest, max_posts=1)
+        print(f"\n[news] {story['importance']}/5 {story['story']}")
+        feed = (f"- [{story['outlet']}] {story['title']}: {story['summary']} {story['id']}")
+        feed_section = "## Feed headlines (as published by the outlet)\n" + feed
+
+        # Big story, no match on, budget allows: the full research pipeline (Opus + web search).
+        if story["importance"] >= 4 and not imminent and spent_today() + COST_OF_RESEARCH <= MAX_SPEND_PER_DAY:
+            digest = run_researcher(focus=feed, max_searches=4) + "\n\n" + feed_section
+            drafts = write_and_edit(digest, max_posts=1)
+        # Everything else: the fast lane - write straight from the article itself (~1 min, ~5 cents).
+        else:
+            if not budget_left(COST_OF_QUICK):
+                return
+            body = article_text(story["id"])
+            digest = feed_section + (f"\n\n## Article text\n{body}" if body else "")
+            drafts = write_and_edit(digest, max_posts=1, brief=QUICK_BRIEF, model=QUICK_MODEL)
         autopost(drafts, dry_run=dry_run)
 
 

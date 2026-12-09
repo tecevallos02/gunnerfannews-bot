@@ -216,6 +216,8 @@ def print_cost(t: dict, requests: int) -> float:
     """Print the run's estimated cost, add it to today's spend log, and return it."""
     if "haiku" in t.get("model", ""):  # Claude Haiku 5.5: $0.10 in / $0.50 out per 1M tokens
         p_in, p_out, p_cr, p_cw = 0.10, 0.50, 0.01, 0.125
+    elif "sonnet" in t.get("model", ""):  # Claude Sonnet 5.5: $2 in / $10 out per 1M tokens
+        p_in, p_out, p_cr, p_cw = 2.00, 10.00, 0.10, 2.50
     else:
         p_in, p_out, p_cr, p_cw = PRICE_INPUT_PER_M, PRICE_OUTPUT_PER_M, PRICE_CACHE_READ_PER_M, PRICE_CACHE_WRITE_PER_M
     cost = (

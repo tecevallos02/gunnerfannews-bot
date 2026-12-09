@@ -154,7 +154,7 @@ def starting_xi_post(m: dict, s: dict) -> str | None:
         pos = p.get("position", {}).get("abbreviation", "")
         name = NICKNAMES.get(p["athlete"]["displayName"], p["athlete"].get("lastName") or p["athlete"]["displayName"])
         lines.setdefault(_line(pos), []).append((_side(pos), name))
-    sheet = "; ".join(", ".join(n for _, n in sorted(lines[k])) for k in sorted(lines))
+    sheet = "\n".join(", ".join(n for _, n in sorted(lines[k])) for k in sorted(lines))  # one row per line
     formation = f" ({team['formation']})" if team.get("formation") else ""
     text = (f"🚨 TEAM NEWS 🚨\n\nArsenal XI v {opponent_name(s)}{formation}:\n\n{sheet}\n\n"
             f"{m['competition']} · KO {kickoff_text(m['kickoff'])}\n#COYG #Arsenal")

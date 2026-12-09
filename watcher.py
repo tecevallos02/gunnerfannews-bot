@@ -6,12 +6,13 @@ Two stages, cheapest first:
   2. ~$0.01: if there are new headlines, ONE small Claude call rates how big each one is (1-5)
      and whether we've already posted about it.
 
-Only big stories (importance >= BREAKING_THRESHOLD) get passed on to the expensive agents.
+Anything worth a post (importance >= POST_THRESHOLD) is passed on to the Writer and Editor.
 This is a common agent pattern: a cheap filter in front of an expensive pipeline.
 """
 
 import json
 import xml.etree.ElementTree as ET
+from html.parser import HTMLParser
 
 import anthropic
 import requests
@@ -30,8 +31,9 @@ FEEDS = {
     "football.london": "https://www.football.london/arsenal-fc/?service=rss",
 }
 SEEN_FILE = "seen_headlines.json"
-BREAKING_THRESHOLD = 4
-TRIAGE_MODEL = "claude-haiku-5-5"  # cheap model for the frequent filter; the real work stays on Opus
+POST_THRESHOLD = 3       # 3+ gets its own post (quotes, ratings, injury news...); 4-5 also gets deep research
+TRIAGE_MODEL = "claude-haiku-5-5"  # cheap model for the frequent filter
+UA = {"User-Agent": "Mozilla/5.0 (GunnerFanNews RSS reader)"}
 
 
 # ---------- Stage 1: feeds (free) ----------
@@ -40,7 +42,7 @@ def fetch_headlines() -> list[dict]:
     items = []
     for outlet, url in FEEDS.items():
         try:
-            r = requests.get(url, timeout=20, headers={"User-Agent": "Mozilla/5.0 (GunnerFanNews RSS reader)"})
+            r = requests.get(url, timeout=20, headers=UA)
             r.raise_for_status()
             for it in ET.fromstring(r.content).findall(".//item"):
                 link = (it.findtext("link") or "").strip()
@@ -56,6 +58,45 @@ def fetch_headlines() -> list[dict]:
         except Exception as e:  # one broken feed shouldn't stop the others
             print(f"[watcher] feed failed: {outlet}: {e}")
     return items
+
+
+class _Paragraphs(HTMLParser):
+    """Collects the text of every <p> on a page - good enough to get an article's body."""
+
+    def __init__(self):
+        super().__init__()
+        self.depth, self.buf, self.parts = 0, [], []
+
+    def handle_starttag(self, tag, attrs):
+        if tag == "p":
+            self.depth += 1
+
+    def handle_endtag(self, tag):
+        if tag == "p" and self.depth:
+            self.depth -= 1
+            text = " ".join("".join(self.buf).split())
+            if len(text) > 40:  # skip captions, buttons, "Advertisement"
+                self.parts.append(text)
+            self.buf = []
+
+    def handle_data(self, data):
+        if self.depth:
+            self.buf.append(data)
+
+
+def article_text(url: str, limit: int = 6000) -> str:
+    """The article's paragraphs (free, no AI), so the Writer can use real quotes and ratings."""
+    if "x.com/" in url:
+        return ""  # an X post's text is already in the item
+    try:
+        r = requests.get(url, timeout=20, headers=UA)
+        r.raise_for_status()
+        p = _Paragraphs()
+        p.feed(r.text)
+        return "\n".join(p.parts)[:limit]
+    except Exception as e:
+        print(f"[watcher] couldn't read article {url}: {e}")
+        return ""
 
 
 def load_seen() -> set[str] | None:
@@ -100,30 +141,30 @@ class Triage(BaseModel):
 
 
 TRIAGE_PROMPT = """You are the news desk for @GunnerFanNews, an unofficial Arsenal (men's first team) fan account.
-Rate each new headline for whether it deserves an IMMEDIATE breaking post.
+The account posts ALL worthwhile Arsenal news as it happens, like a busy news account - not just
+huge stories. Rate each new item for whether it deserves its own post right now.
 
-Importance scale:
-5 = huge: signing/sale officially confirmed, manager news, serious injury to a key player,
-    major club announcement.
-4 = big: significant injury update, new contract confirmed,
-    a transfer "exclusive" from a top-tier reporter, major disciplinary news.
-
-Arsenal matches have their OWN preview, starting line-up and result posts. So match previews,
-confirmed line-ups/team news, live blogs, results and match reports are at most 2 here.
-EXCEPTION - always 5: LATE matchday news after the line-up is out: a player injured in the
-warm-up, withdrawn from the squad, or a late change to the starting XI; also a serious injury or
-red card DURING an Arsenal match.
-3 = normal news - fine for the daily roundup, not breaking.
-2 = previews, predicted line-ups, ratings, analysis, pundit opinions, press-conference filler.
-1 = clickbait, listicles, recycled rumours, other clubs, not really about Arsenal.
+5 = huge: signing/sale officially confirmed, manager news, serious injury to a key player, major club
+    announcement. On matchday: a warm-up injury, a player withdrawn, a late change to the starting XI,
+    or a serious injury / red card DURING an Arsenal match.
+4 = big: significant injury update, new contract, a transfer exclusive from a top-tier reporter,
+    major disciplinary news.
+3 = worth a post: post-match interviews and press-conference quotes from Arteta or players that say
+    something notable; player ratings; injury and fitness updates; team news; notable stats or
+    records; official club news; credible transfer reports; notable comments about Arsenal from
+    big names (managers, legends, pundits).
+2 = filler: match reports or live blogs that only repeat the score (the account posts its own
+    line-up and result posts), predicted line-ups, generic previews, opinion columns with no new facts.
+1 = clickbait, listicles, recycled rumours, banter, other clubs, not really about Arsenal.
 
 Some items are posts on X. A post from the OFFICIAL club account is confirmed news (rate on the same
 scale - club marketing, merchandise, ticket and content posts are 1). Reporter posts are reports:
 rate by how big the story is and how reliable the reporter is.
 
-Be strict: most headlines are 1-3. If several headlines are the same story, rate the best one
-and give the others importance 1. Mark already_covered=true if <already_posted> covers the story
-and the headline adds nothing genuinely new.
+Several items about the SAME story: rate the one with the most detail and give the others 1.
+Different angles are different stories: e.g. after a match, Arteta's press conference, the player
+ratings and an injury update are three separate posts. Mark already_covered=true only if
+<already_posted> already covers this specific story and the item adds nothing genuinely new.
 """
 
 
@@ -147,6 +188,6 @@ def triage(headlines: list[dict]) -> list[dict]:
         if 1 <= r.number <= len(headlines):
             h = headlines[r.number - 1]
             print(f"[triage] {r.importance}/5 {'(covered) ' if r.already_covered else ''}{h['title']}  - {r.reason}")
-            if r.importance >= BREAKING_THRESHOLD and not r.already_covered:
+            if r.importance >= POST_THRESHOLD and not r.already_covered:
                 breaking.append({**h, "importance": r.importance, "story": r.story})
     return sorted(breaking, key=lambda h: -h["importance"])
