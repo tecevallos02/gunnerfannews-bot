@@ -1,0 +1,15 @@
+# Secrets - never upload
+.env
+x_tokens.json
+x_tokens.refreshed
+
+# Local stuff
+Agent
+.venv/
+__pycache__/
+autopilot.lock
+
+# Research output (quotes news articles) - kept out of the public repo
+digest.md
+drafts.json
+research_log.json

@@ -1,0 +1,89 @@
+# Runs the @GunnerFanNews bot on GitHub's servers, 24/7.
+#
+#   every 30 min  -> autopilot.py watch   (breaking news)
+#   13:00 UTC     -> autopilot.py daily   (8:00 AM US Eastern in winter, 9:00 AM in summer)
+#
+# You can also run it by hand: Actions tab -> "GunnerFanNews bot" -> Run workflow.
+# To pause: add a file called PAUSE to the repo (or disable the workflow in the Actions tab).
+
+name: GunnerFanNews bot
+
+on:
+  schedule:
+    - cron: "*/30 * * * *"
+    - cron: "0 13 * * *"
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: "Which job"
+        type: choice
+        options: [watch, daily]
+        default: watch
+      dry_run:
+        description: "Dry run (don't actually post)"
+        type: boolean
+        default: true
+
+permissions:
+  contents: write   # lets the bot commit its memory files back to the repo
+
+concurrency:
+  group: gunnerfannews-bot   # never run two at once (they'd fight over the X login)
+  cancel-in-progress: false
+
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+          cache: pip
+
+      - run: pip install -r requirements.txt
+
+      - name: Pick the job
+        id: mode
+        run: |
+          if [ "${{ github.event_name }}" = "workflow_dispatch" ]; then
+            echo "mode=${{ inputs.mode }}" >> "$GITHUB_OUTPUT"
+          elif [ "${{ github.event.schedule }}" = "0 13 * * *" ]; then
+            echo "mode=daily" >> "$GITHUB_OUTPUT"
+          else
+            echo "mode=watch" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: Run the bot
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          X_CLIENT_ID: ${{ secrets.X_CLIENT_ID }}
+          X_CLIENT_SECRET: ${{ secrets.X_CLIENT_SECRET }}
+          X_TOKENS_JSON: ${{ secrets.X_TOKENS_JSON }}
+        run: python autopilot.py ${{ steps.mode.outputs.mode }} ${{ inputs.dry_run && '--dry-run' || '' }}
+
+      # X gives a new refresh token every time the bot refreshes its login, and the old one
+      # stops working. Save the new one, or the next run is locked out.
+      - name: Save the refreshed X login
+        if: always()
+        env:
+          GH_TOKEN: ${{ secrets.GH_PAT }}
+        run: |
+          if [ -f x_tokens.refreshed ]; then
+            gh secret set X_TOKENS_JSON --repo "${{ github.repository }}" < x_tokens.json
+            echo "X login refreshed and saved."
+          fi
+
+      - name: Save the bot's memory
+        if: always()
+        run: |
+          git config user.name "gunnerfannews-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add posted_history.json seen_headlines.json spend_log.json bot_log.txt 2>/dev/null || true
+          if ! git diff --cached --quiet; then
+            git commit -m "bot: update memory"
+            git pull --rebase --quiet
+            git push
+          fi
