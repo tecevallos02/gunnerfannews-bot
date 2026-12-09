@@ -21,14 +21,15 @@ import time
 import traceback
 from datetime import date, datetime
 
+import matchday
 from memory import load_history
 from poster import autopost
 from researcher import run_researcher, spent_today
 from watcher import new_headlines, triage
 from writer import write_and_edit
 
-MAX_POSTS_PER_DAY = 6
-MAX_SPEND_PER_DAY = 2.00      # USD, estimated Claude cost
+MAX_POSTS_PER_DAY = 10        # matchdays: roundup + preview + XI + 3-post thread + breaking news
+MAX_SPEND_PER_DAY = 3.00      # USD, estimated Claude cost (matchdays need ~$2.50)
 MAX_BREAKING_PER_RUN = 2
 DAILY_POSTS = 3
 COST_OF_RESEARCH = 0.70       # rough estimate used to check we stay under the spend cap
@@ -110,11 +111,18 @@ def daily(dry_run: bool):
     if not budget_left(COST_OF_RESEARCH):
         return
     digest = run_researcher()
-    drafts = write_and_edit(digest, max_posts=n)
+    match = matchday.match_today()
+    brief = (f"Today is matchday ({match}). That match gets its own preview, line-up and result posts, "
+             "so do NOT write about today's match - cover other news only.") if match else ""
+    drafts = write_and_edit(digest, max_posts=n, brief=brief)
     autopost(drafts, dry_run=dry_run)
 
 
 def watch(dry_run: bool):
+    # Matchday jobs first (preview / starting XI / post-match), if a match is near.
+    if posts_left() > 0 and budget_left(COST_OF_RESEARCH):
+        matchday.run(dry_run=dry_run)
+
     fresh = new_headlines()
     print(f"[watcher] {len(fresh)} new headline(s)")
     if not fresh:

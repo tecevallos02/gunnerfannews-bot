@@ -73,8 +73,11 @@ Output format (markdown):
 """
 
 
-def run_researcher(focus: str | None = None, max_searches: int = 8) -> str:
-    """focus: optional breaking-news headlines to research instead of the general daily sweep."""
+def run_researcher(focus: str | None = None, max_searches: int = 8, task_override: str | None = None,
+                   allowed_domains: list[str] | None = TRUSTED_DOMAINS) -> str:
+    """focus: optional breaking-news headlines to research instead of the general daily sweep.
+    task_override: a completely custom task (matchday preview / fan reaction).
+    allowed_domains: None = search the whole web."""
     client = anthropic.Anthropic()  # credentials from ANTHROPIC_API_KEY or `ant auth login`
 
     today = date.today().isoformat()
@@ -87,13 +90,13 @@ def run_researcher(focus: str | None = None, max_searches: int = 8) -> str:
         )
     else:
         task = f"Today is {today}. Research today's Arsenal FC news and write the digest."
+    if task_override:
+        task = f"Today is {today}. {task_override}"
     messages = [{"role": "user", "content": task}]
-    tools = [{
-        "type": "web_search_20260318",
-        "name": "web_search",
-        "max_uses": max_searches,
-        "allowed_domains": TRUSTED_DOMAINS,
-    }]
+    tool = {"type": "web_search_20260318", "name": "web_search", "max_uses": max_searches}
+    if allowed_domains:
+        tool["allowed_domains"] = allowed_domains
+    tools = [tool]
 
     container_id = None
     raw_log = []  # every response, saved for inspection

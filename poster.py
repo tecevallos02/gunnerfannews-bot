@@ -31,35 +31,45 @@ def check_text(text: str) -> str | None:
     return None
 
 
-def post(client: tweepy.Client, text: str) -> str:
-    """Publish one post; return its id."""
-    response = client.create_tweet(text=text, user_auth=False)  # user_auth=False: OAuth 2.0 token
+def post(client: tweepy.Client, text: str, reply_to: str | None = None) -> str:
+    """Publish one post (optionally as a reply, for threads); return its id."""
+    response = client.create_tweet(
+        text=text, in_reply_to_tweet_id=reply_to, user_auth=False,  # user_auth=False: OAuth 2.0 token
+    )
     return response.data["id"]
 
 
-def autopost(drafts: list[dict], dry_run: bool = False) -> list[dict]:
+def autopost(drafts: list[dict], dry_run: bool = False, thread: bool = False) -> list[dict]:
     """Step 5: post every draft WITHOUT asking (the Editor already approved them).
+    thread=True: each post replies to the previous one. If a thread post fails, the rest stop.
     Returns the drafts that were posted. dry_run=True shows what would be posted, posts nothing."""
     if not drafts:
         return []
     client = None if dry_run else get_client()
     posted = []
+    reply_to = None
     for d in drafts:
         problem = check_text(d["text"])
         if problem:
             print(f"[autopost] skipped ({problem}): {d['story']}")
+            if thread:
+                break
             continue
         if dry_run:
-            print(f"[autopost] DRY RUN - would post: {d['text']}")
+            print(f"[autopost] DRY RUN - would post{' (reply)' if thread and posted else ''}: {d['text']}")
+            posted.append(d)
             continue
         try:
-            d["post_id"] = post(client, d["text"])
+            d["post_id"] = post(client, d["text"], reply_to=reply_to if thread else None)
         except tweepy.TooManyRequests:
             print("[autopost] X rate limit hit - stopping.")
             break
         except tweepy.TweepyException as e:  # 403 duplicate/permissions, 402 out of credits, ...
             print(f"[autopost] X error, not posted ({d['story']}): {e}")
+            if thread:
+                break
             continue
+        reply_to = d["post_id"]
         d["status"] = "posted"
         record_posted([d])
         posted.append(d)

@@ -81,7 +81,7 @@ jobs:
         run: |
           git config user.name "gunnerfannews-bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add posted_history.json seen_headlines.json spend_log.json bot_log.txt 2>/dev/null || true
+          git add posted_history.json seen_headlines.json spend_log.json bot_log.txt matchday_state.json 2>/dev/null || true
           if ! git diff --cached --quiet; then
             git commit -m "bot: update memory"
             git pull --rebase --quiet

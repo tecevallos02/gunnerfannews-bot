@@ -104,9 +104,12 @@ Rate each new headline for whether it deserves an IMMEDIATE breaking post.
 
 Importance scale:
 5 = huge: signing/sale officially confirmed, manager news, serious injury to a key player,
-    final result of an Arsenal match, major club announcement.
-4 = big: confirmed team news for today's match, significant injury update, new contract confirmed,
+    major club announcement.
+4 = big: significant injury update, new contract confirmed,
     a transfer "exclusive" from a top-tier reporter, major disciplinary news.
+
+Arsenal matches have their OWN preview, starting line-up and result posts. So match previews,
+confirmed line-ups/team news, live blogs, results and match reports are at most 2 here.
 3 = normal news - fine for the daily roundup, not breaking.
 2 = previews, predicted line-ups, ratings, analysis, pundit opinions, press-conference filler.
 1 = clickbait, listicles, recycled rumours, other clubs, not really about Arsenal.

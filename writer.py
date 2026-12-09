@@ -51,7 +51,7 @@ def now_text() -> str:
 class Draft(BaseModel):
     text: str                                          # the post itself
     story: str                                         # short label, e.g. "Rice new contract"
-    kind: Literal["confirmed", "rumour", "fixture"]
+    kind: Literal["confirmed", "rumour", "fixture", "reaction"]
     source: str                                        # outlet(s) the facts come from
 
 
@@ -180,11 +180,16 @@ def ask(client, system: str, user: str, schema, totals: dict, effort: str = "med
 
 # ---------- The pipeline ----------
 
-def write_and_edit(digest: str, history: list[dict] | None = None, max_posts: int = MAX_POSTS) -> list[dict]:
-    """history: past posts. None = load from posted_history.json."""
+def write_and_edit(digest: str, history: list[dict] | None = None, max_posts: int = MAX_POSTS,
+                   brief: str = "") -> list[dict]:
+    """history: past posts. None = load from posted_history.json.
+    brief: extra instructions for this job (e.g. 'write a match preview'), shown to Writer AND Editor.
+    Returns approved posts in the Writer's order."""
     client = anthropic.Anthropic()
     totals = {"input": 0, "output": 0, "cache_read": 0, "cache_write": 0, "searches": 0}
     today = f"{now_text()}. Write at most {max_posts} post(s)"
+    if brief:
+        today += f".\n\n<this_job>\n{brief}\n</this_job>"
     if history is None:
         history = load_history()
     memory_block = f"<already_posted>\n{format_history(history)}\n</already_posted>"
@@ -246,6 +251,7 @@ def write_and_edit(digest: str, history: list[dict] | None = None, max_posts: in
         if verdict != "reject":
             print(f"    -> {text}  ({x_length(text)} chars)")
             approved.append({
+                "order": r.draft_number,
                 "text": text,
                 "story": d.story,
                 "kind": d.kind,
@@ -257,7 +263,7 @@ def write_and_edit(digest: str, history: list[dict] | None = None, max_posts: in
 
     print()
     print_cost(totals, requests=2)
-    return approved
+    return sorted(approved, key=lambda p: p["order"])
 
 
 if __name__ == "__main__":
