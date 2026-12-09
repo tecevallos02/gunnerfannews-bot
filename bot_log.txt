@@ -482,3 +482,10 @@ json.decoder.JSONDecodeError: Unexpected UTF-8 BOM (decode using utf-8-sig): lin
 [watcher] 1 new headline(s)
 [safety] spend cap: $2.95 spent today, cap $3.00. Skipping.
 [done] posts today: 8/10, Claude spend today: ~$2.95/3.00
+
+===== 2026-12-09 23:50 autopilot watch =====
+[safety] spend cap: $2.95 spent today, cap $3.00. Skipping.
+[x_reader] 0 new source post(s) on X
+[watcher] 1 new headline(s)
+[safety] spend cap: $2.95 spent today, cap $3.00. Skipping.
+[done] posts today: 8/10, Claude spend today: ~$2.95/3.00
