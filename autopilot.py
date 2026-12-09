@@ -103,7 +103,17 @@ def acquire_lock() -> bool:
 
 # ---------- Jobs ----------
 
+DAILY_DONE_FILE = "daily_done.txt"  # date of the last roundup, so two triggers can't run it twice
+
+
 def daily(dry_run: bool):
+    today = date.today().isoformat()
+    if os.path.exists(DAILY_DONE_FILE) and open(DAILY_DONE_FILE).read().strip() == today:
+        print("[daily] roundup already done today - skipping.")
+        return
+    if not dry_run:
+        with open(DAILY_DONE_FILE, "w") as f:
+            f.write(today)
     n = min(DAILY_POSTS, posts_left())
     if n == 0:
         print("[safety] daily post cap reached.")
