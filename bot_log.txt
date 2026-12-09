@@ -162,3 +162,30 @@ json.decoder.JSONDecodeError: Unexpected UTF-8 BOM (decode using utf-8-sig): lin
 
 ===== 2026-12-09 17:34 autopilot check-x (dry run) =====
 [check-x] X login OK: @GunnerFanNews
+
+===== 2026-12-09 17:53 autopilot watch =====
+[matchday] Real Madrid at Arsenal (Champions League) KO 8pm UK / 3pm ET
+[matchday] -> preview
+[run total] 1 request(s), 3 searches, input=137,718 output=5,377 cache_read=0 cache_write=0 tokens -> about $0.69
+
+[memory] 2 post(s) from the last week
+
+=== WRITER DRAFTS ===
+
+[1] (fixture, 263 chars) TONIGHT: Arsenal v Real Madrid, Champions League, Emirates 🔥 8pm UK / 3pm ET. Arsenal 7th, four points behind leaders Madrid (won all five). Team news: Saliba fit again per the Independent; Mbappé a doubt. #Arsenal #COYG (via arsenal.com) https://www.arsenal.com/news/preview-arsenal-v-real-madrid-apfXu4E5BWgB
+
+
+=== EDITOR REVIEW ===
+
+[1] FIX: The facts check out, but the Saliba and Mbappé team news is reported rather than confirmed, so it needs a RUMOUR label with each outlet named, and the post was trimmed to stay under 280 characters.
+    -> TONIGHT: Arsenal v Real Madrid, UCL, Emirates 🔥 8pm UK / 3pm ET. Arsenal 7th, 4 pts behind leaders Madrid. RUMOUR: Saliba fit (Independent); Mbappé a doubt (UEFA.com). #Arsenal (via arsenal.com) https://www.arsenal.com/news/preview-arsenal-v-real-madrid-apfXu4E5BWgB  (219 chars)
+
+[run total] 2 request(s), 0 searches, input=11,681 output=3,387 cache_read=0 cache_write=0 tokens -> about $0.11
+
+[autopost] posted: https://x.com/GunnerFanNews/status/2130723002077556992
+[watcher] 1 new headline(s)
+[run total] 1 request(s), 0 searches, input=1,479 output=122 cache_read=0 cache_write=0 tokens -> about $0.00
+
+[triage] 1/5 (covered) Arsenal vs Real Madrid LIVE: Champions League match stream, latest team news, lineups, TV, prediction  - Live blog and team news for a match that already has its own preview post; live blogs are capped at 2 and the fixture is already covered.
+[watcher] nothing big enough for a breaking post.
+[done] posts today: 3/10, Claude spend today: ~$1.25/3.00
