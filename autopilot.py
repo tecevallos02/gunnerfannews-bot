@@ -137,7 +137,7 @@ def watch(dry_run: bool):
         related = [h for h in fresh if h["id"] == story["id"]] + [
             h for h in fresh if h["id"] != story["id"] and h.get("story") == story["story"]
         ]
-        focus = "\n".join(f"- [{h['outlet']}] {h['title']}: {h['summary']}" for h in related)
+        focus = "\n".join(f"- [{h['outlet']}] {h['title']}: {h['summary']} {h['id']}" for h in related)
         digest = run_researcher(focus=focus, max_searches=4)
         # The feed text itself is a source too (e.g. BBC, which the researcher can't search).
         digest += "\n\n## Feed headlines (as published by the outlet)\n" + focus

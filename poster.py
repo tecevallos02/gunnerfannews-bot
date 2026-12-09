@@ -14,7 +14,7 @@ import json
 import tweepy
 
 from memory import record_posted
-from writer import X_LIMIT, x_length
+from writer import X_LIMIT, find_urls, x_length
 from x_tokens import EXPECTED_HANDLE, get_client
 
 DRAFTS_FILE = "drafts.json"
@@ -26,8 +26,8 @@ def check_text(text: str) -> str | None:
         return "empty"
     if x_length(text) > X_LIMIT:
         return f"too long ({x_length(text)}/{X_LIMIT})"
-    if "http" in text.lower() or "www." in text.lower():
-        return "contains a link (links cost much more on X)"
+    if len(find_urls(text)) > 1:
+        return "more than one link"
     return None
 
 

@@ -20,6 +20,7 @@ Output: drafts.json - the approved posts, waiting for you (step 4 will post them
 """
 
 import json
+import re
 from datetime import date, datetime
 from typing import Literal
 
@@ -79,8 +80,11 @@ at most ONE rumour, and only if it's from a medium-or-better source.
 
 Style:
 - Excited fan energy, but facts first. Short, punchy, easy to read on a phone.
-- Max {X_LIMIT} characters including spaces. Aim for 180-240.
-- Credit the source by name at the end, e.g. "(via Sky Sports)". NEVER include links or URLs.
+- Max {X_LIMIT} characters including spaces. A link always counts as 23 characters, however long it is.
+- End with the source credit and ONE link to the article the main fact comes from, e.g.
+  "(via Sky Sports) https://www.skysports.com/...". Copy the URL exactly from the digest - never
+  invent or shorten one. Prefer arsenal.com for official club news. If the digest has no URL for
+  that story, credit the source by name with no link.
 - Rumours must start with "RUMOUR:" and say who reported it.
 - 0-1 emoji, 1-2 hashtags max (e.g. #Arsenal #COYG).
 - Never write as if you are the club ("we've signed"); you're a fan reporting news.
@@ -103,7 +107,8 @@ For each draft check:
 1. Every fact, number, date, name and quote appears in the digest. Quotes must match exactly.
 2. Rumours start with "RUMOUR:" and name the outlet. Confirmed items aren't overstated.
 3. Time words are right for when it's posted ("tonight" only if the event is today, etc.).
-4. Source is credited by name; no links or URLs.
+4. Source is credited by name. At most one link, copied exactly from the digest, pointing to an
+   article that actually supports the post's main claim (wrong article -> fix it or remove the link).
 5. It doesn't sound like the official club account.
 6. It isn't a duplicate of another draft.
 7. It's under {X_LIMIT} characters.
@@ -120,9 +125,30 @@ Explain your reason in one short sentence.
 
 # ---------- Helpers ----------
 
+URL_RE = re.compile(r"https?://[^\s)<>\]]+")
+# Sections of the digest that the CODE wrote from real search results / feeds (not the model).
+VERIFIED_SECTIONS = ("## Sources cited", "## Pages the agent read", "## Feed headlines")
+
+
+def find_urls(text: str) -> list[str]:
+    return [u.rstrip(".,;:!?'\"") for u in URL_RE.findall(text)]
+
+
+def verified_urls(digest: str) -> set[str]:
+    """URLs the agent really saw. A link in a post must be one of these (no made-up URLs)."""
+    urls, in_verified = set(), False
+    for line in digest.splitlines():
+        if line.startswith("## "):
+            in_verified = line.startswith(VERIFIED_SECTIONS)
+        elif in_verified:
+            urls.update(find_urls(line))
+    return urls
+
+
 def x_length(text: str) -> int:
-    """Approximate X's character count: most Latin text counts 1, emoji/CJK count 2."""
-    n = 0
+    """Approximate X's character count: links count 23, emoji/CJK count 2, other text 1."""
+    n = 23 * len(find_urls(text))
+    text = URL_RE.sub("", text)
     for ch in text:
         cp = ord(ch)
         light = cp <= 0x10FF or 0x2000 <= cp <= 0x200D or 0x2010 <= cp <= 0x201F or 0x2032 <= cp <= 0x2037
@@ -189,6 +215,7 @@ def write_and_edit(digest: str, history: list[dict] | None = None, max_posts: in
         EditorReport, totals,
     )
     already = {normalize(p["text"]) for p in history}
+    real_urls = verified_urls(digest)
 
     # 3. Code-level checks, then keep what passed
     print("\n\n=== EDITOR REVIEW ===")
@@ -200,10 +227,18 @@ def write_and_edit(digest: str, history: list[dict] | None = None, max_posts: in
         verdict, reason, text = r.verdict, r.reason, r.final_text.strip()
 
         if verdict != "reject":
+            # Links: keep only URLs the agent really saw; strip anything else (it may be made up).
+            urls = find_urls(text)
+            fake = [u for u in urls if u not in real_urls]
+            for u in fake:
+                text = " ".join(text.replace(u, "").split())
+                reason += f" [code removed unverified link: {u}]"
+            if len(urls) - len(fake) > 1:
+                verdict, reason = "reject", "more than one link"
+
+        if verdict != "reject":
             if x_length(text) > X_LIMIT:
                 verdict, reason = "reject", f"too long ({x_length(text)} chars)"
-            elif "http" in text.lower() or "www." in text.lower():
-                verdict, reason = "reject", "contains a link"
             elif normalize(text) in already:
                 verdict, reason = "reject", "exact repeat of an earlier post"
 

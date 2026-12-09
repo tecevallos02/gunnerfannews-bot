@@ -60,11 +60,14 @@ Rules:
 - Skip stories older than ~48 hours unless they are still developing.
 - Never invent facts, scores, quotes or dates. If you can't verify something, leave it out.
 
+- For every item, give the exact URL of the article it comes from, copied from your search results.
+  Never guess or construct a URL.
+
 Output format (markdown):
 ## Confirmed
-- **Headline** - 1-2 sentence summary. (Source name, date)
+- **Headline** - 1-2 sentence summary. (Source name, date) URL
 ## Rumours
-- **Headline** - 1-2 sentence summary. (Source name, reliability: high/medium/low)
+- **Headline** - 1-2 sentence summary. (Source name, reliability: high/medium/low) URL
 ## Coming up
 - Next fixture(s) with date and competition, if known.
 """
