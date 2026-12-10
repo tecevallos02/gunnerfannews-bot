@@ -683,3 +683,42 @@ Four first-half goals conceded at home for the first time since October 1963. Si
 
 [autopost] posted: https://x.com/GunnerFanNews/status/2130819925103010298
 [done] posts today: 5/30, Claude spend today: ~$0.13/4.00
+
+===== 2026-12-10 06:10 autopilot watch =====
+[x_reader] 0 new source post(s) on X
+[watcher] 1 new headline(s)
+[run total] 1 request(s), 0 searches, input=3,501 output=123 cache_read=0 cache_write=0 tokens -> about $0.00
+
+[triage] 4/5 Arsenal injury update: Martin Zubimendi and Bukayo Saka latest return dates  - Injury and fitness update on key players (Saka, Zubimendi) with return dates ahead of a winless-run game; significant injury update, not previously posted.
+
+[news] 4/5 Arsenal injury update: Martin Zubimendi and Bukayo Saka latest return dates
+[run total] 1 request(s), 3 searches, input=57,424 output=2,769 cache_read=0 cache_write=0 tokens -> about $0.32
+
+[memory] 13 post(s) from the last week
+
+=== WRITER DRAFTS ===
+
+[1] (confirmed, 255 chars) 🩹 Injury update: Zubimendi & Saka
+
+• Zubimendi is back in training but wasn't fit enough to face Real Madrid
+• Saka is still out after his October injury v Bayern, with no club date yet for his return
+
+(via arsenal.com) https://www.arsenal.com/news/preview-arsenal-v-real-madrid-apfXu4E5BWgB
+#Arsenal
+
+
+=== EDITOR REVIEW ===
+
+[1] APPROVE: Every claim matches the confirmed arsenal.com items in the digest, the credited link supports the main Zubimendi claim, it doesn't repeat an earlier post, and it is under 280 characters with a clean layout.
+    -> 🩹 Injury update: Zubimendi & Saka
+
+• Zubimendi is back in training but wasn't fit enough to face Real Madrid
+• Saka is still out after his October injury v Bayern, with no club date yet for his return
+
+(via arsenal.com) https://www.arsenal.com/news/preview-arsenal-v-real-madrid-apfXu4E5BWgB
+#Arsenal  (255 chars)
+
+[run total] 2 request(s), 0 searches, input=14,504 output=1,283 cache_read=0 cache_write=0 tokens -> about $0.08
+
+[autopost] posted: https://x.com/GunnerFanNews/status/2130908184319824131
+[done] posts today: 6/30, Claude spend today: ~$0.53/4.00
