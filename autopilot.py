@@ -145,6 +145,10 @@ def watch(dry_run: bool):
     if posts_left() > 0 and budget_left(COST_OF_RESEARCH):
         matchday.run(dry_run=dry_run)
 
+    # Out of budget: don't even read the feeds, so new items stay unseen and get posted later
+    # instead of being marked "seen" and lost.
+    if not budget_left(0.05):
+        return
     fresh = new_headlines()
     # X: the club account + top reporters (fastest source, e.g. warm-up injuries).
     try:
