@@ -499,3 +499,141 @@ json.decoder.JSONDecodeError: Unexpected UTF-8 BOM (decode using utf-8-sig): lin
 [triage] 1/5 Jose Mourinho issues Real Madrid verdict after beating Arsenal in Champions League  - Comments from Mourinho about Real Madrid, a rival-club verdict with little Arsenal-specific news; the story is mainly about Madrid's progression, so it is low value for Arsenal fans.
 [watcher] nothing big enough for a breaking post.
 [done] posts today: 0/30, Claude spend today: ~$0.00/4.00
+
+===== 2026-12-10 00:05 autopilot watch =====
+[matchday] Real Madrid at Arsenal (Champions League) KO 8pm UK / 3pm ET
+[x_reader] 0 new source post(s) on X
+[watcher] 17 new headline(s)
+[run total] 1 request(s), 0 searches, input=3,971 output=1,269 cache_read=0 cache_write=0 tokens -> about $0.00
+
+[triage] 3/5 Arteta reacts to Mbappe's stunner against Arsenal  - Post-match Arteta press conference quotes are notable and not yet posted.
+[triage] 2/5 How 'ruthless' Real Madrid were able to beat Arsenal  - Post-match analysis largely repeats the score and known events.
+[triage] 1/5 (covered) 'Arsenal absolutely stunned!' Real Madrid score twice inside four minutes  - Already covered by the full-time result post describing the early Madrid goals.
+[triage] 2/5 Mourinho says 'we exploited Arsenal's DNA' as Jude praises Jose masterclass  - Notable comment from a big name about Arsenal, but a quote-driven angle of moderate value.
+[triage] 2/5 Arsenal handed Champions League lesson by rampant Real Madrid  - Match report repeating the result with no new facts.
+[triage] 3/5 'A really strange game'- Arteta reflects on Arsenal 2-4 defeat to Real Madrid  - Post-match Arteta quotes that say something notable and are not yet posted.
+[triage] 2/5 Jose Mourinho issues Real Madrid verdict after beating Arsenal in Champions League  - Opponent manager comment; mostly about Madrid, limited Arsenal-specific substance.
+[triage] 3/5 Mikel Arteta defends Arsenal corner routine as fan frustration reaches boiling point during Real Madrid loss  - Arteta press conference comment on tactics, notable and new.
+[triage] 2/5 Jude Bellingham delivers Ezri Konsa verdict as Arsenal defender endures Kylian Mbappe nightmare  - Comment about an Arsenal player from a rival, mildly notable; overlaps with ratings story.
+[triage] 2/5 How confusing Mikel Arteta decision left Arsenal in a showdown they had no business being in  - Opinion-style analysis with no clearly new facts.
+[triage] 2/5 (covered) Arsenal 2-4 Real Madrid: Kylian Mbappe destroys Gunners in Champions League thriller  - Match report repeating the score already covered by the full-time posts.
+[triage] 3/5 Arsenal player ratings vs Real Madrid: 2/10 brutally exposed as Mikel Arteta forced into change  - Player ratings are a standard post type and not yet posted in this form.
+[triage] 1/5 (covered) Arsenal vs Real Madrid LIVE: Champions League result, latest updates and fan reaction  - Live blog repeating result and fan reaction already posted.
+[triage] 3/5 Every word Mikel Arteta said on Real Madrid, short corners, Konsa error and Mbappe  - Full press conference quotes are notable and not yet posted.
+[triage] 2/5 Jose Mourinho's dressing room remark against Arsenal sums up Real Madrid boss  - Remarks from Real Madrid players about their own manager; little Arsenal-specific news.
+[triage] 2/5 (covered) Arsenal press conference LIVE: Mikel Arteta on Real Madrid, disaster tactics and short corners  - Live coverage of the same press conference covered by the Arteta quote posts.
+[triage] 3/5 Arsenal player ratings vs Real Madrid: Ezri Konsa has nightmare and four 4/10s disappoint  - Player ratings are worth a post, though the Evening Standard and now.arsenal ratings overlap; rated as a separate outlet's ratings.
+
+[news] 3/5 Arteta reacts to Mbappe's stunner in post-match press conference
+[memory] 8 post(s) from the last week
+
+=== WRITER DRAFTS ===
+
+[1] (reaction, 236 chars) 🎥 Arteta reacts to Mbappé's stunning second goal
+
+BBC Sport video: Arteta responds in his post-match news conference to the goal that left Arsenal's defence exposed against Real Madrid.
+
+(via BBC Sport) https://www.bbc.co.uk/sport/football/videos/cwq6ep6e61eyo?at_medium=RSS&at_campaign=rss
+#Arsenal
+
+
+=== EDITOR REVIEW ===
+
+[1] APPROVE: Facts match the BBC Sport feed item, the source is credited, the link is exact, there is no invented quote, and it is a new story and under 280 characters.
+    -> 🎥 Arteta reacts to Mbappé's stunning second goal
+
+BBC Sport video: Arteta responds in his post-match news conference to the goal that left Arsenal's defence exposed against Real Madrid.
+
+(via BBC Sport) https://www.bbc.co.uk/sport/football/videos/cwq6ep6e61eyo?at_medium=RSS&at_campaign=rss
+#Arsenal  (236 chars)
+
+[run total] 2 request(s), 0 searches, input=7,876 output=447 cache_read=0 cache_write=0 tokens -> about $0.02
+
+[autopost] posted: https://x.com/GunnerFanNews/status/2130816182743916751
+
+[news] 3/5 Arteta reflects on 'a really strange game'
+[memory] 9 post(s) from the last week
+
+=== WRITER DRAFTS ===
+
+[1] (reaction, 204 chars) 🎥 Arteta reflects on the 2-4 defeat to Real Madrid
+
+Arteta called it "a really strange game" in his Sky Sports reaction after the Champions League loss.
+
+(via Sky Sports) https://www.skysports.com/watch/video/13622144/champions-league-mikel-arteta-reflects-on-arsenal-2-4-defeat-to-real-madrid
+#Arsenal
+
+
+=== EDITOR REVIEW ===
+
+[1] APPROVE: The quote 'a really strange game' comes from the Sky Sports headline, the 2-4 result is in the digest, and the link is copied exactly. The post is new since it covers a Sky Sports video, not the earlier BBC one, and the layout is fine.
+    -> 🎥 Arteta reflects on the 2-4 defeat to Real Madrid
+
+Arteta called it "a really strange game" in his Sky Sports reaction after the Champions League loss.
+
+(via Sky Sports) https://www.skysports.com/watch/video/13622144/champions-league-mikel-arteta-reflects-on-arsenal-2-4-defeat-to-real-madrid
+#Arsenal  (204 chars)
+
+[run total] 2 request(s), 0 searches, input=6,417 output=481 cache_read=0 cache_write=0 tokens -> about $0.02
+
+[autopost] posted: https://x.com/GunnerFanNews/status/2130816209386180678
+
+[news] 3/5 Arteta defends Arsenal corner routine
+[memory] 10 post(s) from the last week
+
+=== WRITER DRAFTS ===
+
+[1] (reaction, 250 chars) 🗣️ Arteta defends Arsenal's short corners after the Real Madrid loss
+
+"If the execution is good, nobody talks."
+
+Fans groaned at the routines until Rice swung one in and Gyökeres headed home.
+
+(via Evening Standard) https://www.standard.co.uk/sport/football/mikel-arteta-arsenal-fc-corner-routine-b1308443.html
+#Arsenal
+
+
+=== EDITOR REVIEW ===
+
+[1] FIX: Facts and quote match the digest, but the quote needs who/when attribution, and the Rice/Gyökeres line should be tightened to what the article says (crowd fury, Rice swung it in). [code: shortened from 283 chars]
+    -> 🗣️ Arteta defends Arsenal's short corners after the Real Madrid loss
+
+Arteta after the defeat: "If the execution is good, nobody talks."
+
+Fans' frustration peaked until Rice swung one in and Gyökeres headed home.
+
+(via Evening Standard) https://www.standard.co.uk/sport/football/mikel-arteta-arsenal-fc-corner-routine-b1308443.html
+#Arsenal  (271 chars)
+
+[run total] 2 request(s), 0 searches, input=10,078 output=647 cache_read=0 cache_write=0 tokens -> about $0.03
+
+[autopost] posted: https://x.com/GunnerFanNews/status/2130816243489989013
+
+[news] 3/5 Evening Standard player ratings vs Real Madrid
+[memory] 11 post(s) from the last week
+
+=== WRITER DRAFTS ===
+
+[1] (reaction, 251 chars) 📊 Evening Standard ratings v Real Madrid: Konsa 2/10
+
+"Brutally exposed. Absolutely roasted by Mbappe for his second goal." Hooked at half-time.
+Rice called "the best Arsenal player by a mile."
+
+(via Evening Standard) https://www.standard.co.uk/sport/football/arsenal-fc-player-ratings-konsa-lewis-skelly-real-madrid-b1308415.html
+#Arsenal
+
+
+=== EDITOR REVIEW ===
+
+[1] FIX: Naming Rice as the best player isn't supported by the digest (the names are stripped from the text), and the quote's closing punctuation was altered, so I removed the Rice line and ended the quote at 'goal'.
+    -> 📊 Evening Standard ratings v Real Madrid: Konsa 2/10
+
+"Brutally exposed. Absolutely roasted by Mbappe for his second goal" - hooked at half-time.
+
+(via Evening Standard) https://www.standard.co.uk/sport/football/arsenal-fc-player-ratings-konsa-lewis-skelly-real-madrid-b1308415.html
+#Arsenal  (203 chars)
+
+[run total] 2 request(s), 0 searches, input=10,788 output=1,453 cache_read=0 cache_write=0 tokens -> about $0.04
+
+[autopost] posted: https://x.com/GunnerFanNews/status/2130816302831030429
+[done] posts today: 4/30, Claude spend today: ~$0.10/4.00
