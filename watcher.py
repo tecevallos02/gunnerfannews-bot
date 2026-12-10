@@ -1,4 +1,4 @@
-"""
+﻿"""
 Step 5a: the breaking-news Watcher.
 
 Two stages, cheapest first:
@@ -61,22 +61,24 @@ def fetch_headlines() -> list[dict]:
 
 
 class _Paragraphs(HTMLParser):
-    """Collects the text of every <p> on a page - good enough to get an article's body."""
+    """Collects the text of every paragraph and sub-heading on a page - good enough to get an
+    article's body. (Sub-headings matter: player-ratings pages put each player's name in one.)"""
+    TAGS = {"p": 6, "h2": 3, "h3": 3, "h4": 3}  # tag -> minimum length worth keeping
 
     def __init__(self):
         super().__init__()
         self.depth, self.buf, self.parts = 0, [], []
 
     def handle_starttag(self, tag, attrs):
-        if tag == "p":
+        if tag in self.TAGS:
             self.depth += 1
 
     def handle_endtag(self, tag):
-        if tag == "p" and self.depth:
+        if tag in self.TAGS and self.depth:
             self.depth -= 1
             text = " ".join("".join(self.buf).split())
-            if len(text) > 40:  # skip captions, buttons, "Advertisement"
-                self.parts.append(text)
+            if len(text) > self.TAGS[tag]:  # skip captions, buttons, "Advertisement"
+                self.parts.append(("### " if tag != "p" else "") + text)  # not "## ": that marks digest sections
             self.buf = []
 
     def handle_data(self, data):
@@ -84,7 +86,11 @@ class _Paragraphs(HTMLParser):
             self.buf.append(data)
 
 
-def article_text(url: str, limit: int = 6000) -> str:
+JUNK = ("cookie", "privacy", "allow and continue", "consent", "emailed about", "sign up", "newsletter",
+        "(image:", "getty images", "advertisement", "read more", "most read")
+
+
+def article_text(url: str, limit: int = 9000) -> str:
     """The article's paragraphs (free, no AI), so the Writer can use real quotes and ratings."""
     if "x.com/" in url:
         return ""  # an X post's text is already in the item
@@ -93,7 +99,8 @@ def article_text(url: str, limit: int = 6000) -> str:
         r.raise_for_status()
         p = _Paragraphs()
         p.feed(r.text)
-        return "\n".join(p.parts)[:limit]
+        keep = [t for t in p.parts if not any(j in t.lower() for j in JUNK)]
+        return "\n".join(keep)[:limit]
     except Exception as e:
         print(f"[watcher] couldn't read article {url}: {e}")
         return ""
@@ -163,7 +170,10 @@ rate by how big the story is and how reliable the reporter is.
 
 Several items about the SAME story: rate the one with the most detail and give the others 1.
 Different angles are different stories: e.g. after a match, Arteta's press conference, the player
-ratings and an injury update are three separate posts. Mark already_covered=true only if
+ratings and an injury update are three separate posts. But one interview or press conference
+reported by several outlets is ONE story - and if <already_posted> already has a post from that
+press conference, a new item about it counts only if it's on a clearly different topic.
+Same for ratings: one ratings post per match. Mark already_covered=true only if
 <already_posted> already covers this specific story and the item adds nothing genuinely new.
 """
 
