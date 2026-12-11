@@ -1224,3 +1224,42 @@ Arteta also says Zubimendi is expected to be available v Bournemouth on Sunday.
 [run total] 2 request(s), 0 searches, input=13,981 output=630 cache_read=0 cache_write=0 tokens -> about $0.03
 
 [done] posts today: 4/30, Claude spend today: ~$0.84/4.00
+
+===== 2026-12-11 13:50 autopilot watch =====
+[x_reader] 0 new source post(s) on X
+[watcher] 1 new headline(s)
+[run total] 1 request(s), 0 searches, input=4,960 output=156 cache_read=0 cache_write=0 tokens -> about $0.00
+
+[triage] 3/5 Arsenal: Mikel Arteta issues encouraging Bukayo Saka injury update ahead of Bournemouth clash  - Injury/fitness update from manager's pre-match press conference; new detail on Saka beyond the earlier arsenal.com injury update (Saka still out, no date), so worth a post, though it overlaps with the existing Saka injury post and the pre-Bournemouth presser live post.
+
+[news] 3/5 Arteta encouraging Saka injury update ahead of Bournemouth
+[memory] 21 post(s) from the last week
+
+=== WRITER DRAFTS ===
+
+[1] (confirmed, 296 chars) 🩹 Arteta on Saka: a return is close
+
+"He is doing really well. A week or 10 days before he starts to train with the team. He is quite close," Arteta told a news conference on Friday.
+
+Zubimendi is expected back in the squad v Bournemouth.
+
+(via Evening Standard) https://www.standard.co.uk/sport/football/arsenal-fc-bukayo-saka-injury-update-arteta-b1308678.html
+#Arsenal
+
+
+=== EDITOR REVIEW ===
+
+[1] FIX: Quote must match exactly: the article says "He is doing really well." with a capital H only after the opening quote mark, so the draft's text is fine, but the opening "He" is correct; the real issue is the Zubimendi line, where the article says he is expected back in the matchday squad on Sunday, so it is worded correctly but needs the 'expected' attribution to Arteta kept and the quote made exact with curly-free text. [code: shortened from 296 chars]
+    -> 🩹 Arteta on Saka: a return is close
+
+"He is doing really well. A week or 10 days before he starts to train with the team. He is quite close," Arteta said Friday.
+
+Zubimendi is expected back v Bournemouth.
+
+(via Evening Standard) https://www.standard.co.uk/sport/football/arsenal-fc-bukayo-saka-injury-update-arteta-b1308678.html
+#Arsenal  (262 chars)
+
+[run total] 2 request(s), 0 searches, input=13,281 output=729 cache_read=0 cache_write=0 tokens -> about $0.03
+
+[autopost] posted: https://x.com/GunnerFanNews/status/2131386163051032774
+[done] posts today: 5/30, Claude spend today: ~$0.87/4.00
