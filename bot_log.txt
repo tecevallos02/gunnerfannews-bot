@@ -975,3 +975,41 @@ The striker says they "could have easily won a few of those", with Bournemouth u
 [triage] 1/5 PL Predictions: How will your team fare this weekend?  - Generic predictions column with no new facts about Arsenal; filler at best, closer to clickbait/generic preview.
 [watcher] nothing big enough for a breaking post.
 [done] posts today: 9/30, Claude spend today: ~$0.66/4.00
+
+===== 2026-12-11 06:05 autopilot watch =====
+[x_reader] 0 new source post(s) on X
+[watcher] 1 new headline(s)
+[run total] 1 request(s), 0 searches, input=4,174 output=124 cache_read=0 cache_write=0 tokens -> about $0.00
+
+[triage] 3/5 The five players set to miss Arsenal vs Bournemouth as Mikel Arteta eyes bounce back  - Team news and injury/availability update ahead of a match is worth a post; it is a distinct topic from the already-posted Zubimendi and Saka injury update, though it may overlap somewhat with it.
+
+[news] 3/5 Five players set to miss Arsenal vs Bournemouth
+[memory] 17 post(s) from the last week
+
+=== WRITER DRAFTS ===
+
+[1] (confirmed, 279 chars) 🩹 Arsenal v Bournemouth injury news (Sunday, 2pm KO)
+
+• Saka still out with the thigh injury from Bayern in October, a few weeks from returning to training
+• Zubimendi could miss out after returning to training this week
+
+(via football.london) https://www.football.london/arsenal-fc/news/arsenal-injury-news-bournemouth-zubimendi-35036496
+#Arsenal
+
+
+=== EDITOR REVIEW ===
+
+[1] APPROVE: Facts, timing and link match the digest, it is new injury news ahead of Bournemouth, and layout and length are fine.
+    -> 🩹 Arsenal v Bournemouth injury news (Sunday, 2pm KO)
+
+• Saka still out with the thigh injury from Bayern in October, a few weeks from returning to training
+• Zubimendi could miss out after returning to training this week
+
+(via football.london) https://www.football.london/arsenal-fc/news/arsenal-injury-news-bournemouth-zubimendi-35036496
+#Arsenal  (279 chars)
+
+[run total] 2 request(s), 0 searches, input=10,210 output=435 cache_read=0 cache_write=0 tokens -> about $0.02
+
+[autopost] X error, not posted (Injury news ahead of Arsenal vs Bournemouth): 403 Forbidden
+This account cannot create Posts longer than 280 characters. Shorten the text, or subscribe to X Premium to create longer Posts. A link counts as 23 characters and an emoji as 2.
+[done] posts today: 0/30, Claude spend today: ~$0.03/4.00
