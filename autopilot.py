@@ -118,10 +118,25 @@ def acquire_lock() -> bool:
 DAILY_DONE_FILE = "daily_done.txt"  # date of the last roundup, so two triggers can't run it twice
 
 
-def daily(dry_run: bool):
-    today = date.today().isoformat()
+DAILY_HOUR_ET = 8                   # the roundup goes out at/after 8 AM US Eastern
+DAILY_LATEST_ET = 14                # ...but never later than this (a stale "morning" roundup)
+
+
+def daily_due() -> bool:
+    """True if it's roundup time in US Eastern and today's roundup hasn't run yet."""
+    now = datetime.now(matchday.ET)
+    done = os.path.exists(DAILY_DONE_FILE) and open(DAILY_DONE_FILE).read().strip() == now.date().isoformat()
+    return not done and DAILY_HOUR_ET <= now.hour < DAILY_LATEST_ET
+
+
+def daily(dry_run: bool, forced: bool = False):
+    # Dates in US Eastern, not the cloud server's UTC clock.
+    today = datetime.now(matchday.ET).date().isoformat()
     if os.path.exists(DAILY_DONE_FILE) and open(DAILY_DONE_FILE).read().strip() == today:
         print("[daily] roundup already done today - skipping.")
+        return
+    if not forced and not daily_due():
+        print("[daily] not roundup time (8 AM-2 PM Eastern) - skipping.")
         return
     if not dry_run:
         with open(DAILY_DONE_FILE, "w") as f:
@@ -141,6 +156,9 @@ def daily(dry_run: bool):
 
 
 def watch(dry_run: bool):
+    # The morning roundup is triggered from here (GitHub's own scheduler fires hours late).
+    if daily_due() and not dry_run:  # (dry runs would repeat it every 5 min)
+        daily(dry_run)
     # Matchday jobs first (preview / starting XI / post-match), if a match is near.
     if posts_left() > 0 and budget_left(COST_OF_RESEARCH):
         matchday.run(dry_run=dry_run)
@@ -216,7 +234,7 @@ def main():
     if not acquire_lock():
         return
     try:
-        daily(dry_run) if mode == "daily" else watch(dry_run)
+        daily(dry_run, forced=True) if mode == "daily" else watch(dry_run)
     except SystemExit as e:  # our own clear error messages (e.g. X login problems)
         print(f"[error] {e}")
     except Exception:

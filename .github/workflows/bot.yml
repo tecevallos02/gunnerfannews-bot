@@ -12,7 +12,6 @@ name: GunnerFanNews bot
 on:
   schedule:
     - cron: "*/5 * * * *"
-    - cron: "0 13 * * *"
   workflow_dispatch:
     inputs:
       mode:
@@ -51,8 +50,6 @@ jobs:
         run: |
           if [ "${{ github.event_name }}" = "workflow_dispatch" ]; then
             echo "mode=${{ inputs.mode }}" >> "$GITHUB_OUTPUT"
-          elif [ "${{ github.event.schedule }}" = "0 13 * * *" ]; then
-            echo "mode=daily" >> "$GITHUB_OUTPUT"
           else
             echo "mode=watch" >> "$GITHUB_OUTPUT"
           fi
