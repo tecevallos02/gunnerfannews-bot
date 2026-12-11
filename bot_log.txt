@@ -1013,3 +1013,73 @@ The striker says they "could have easily won a few of those", with Bournemouth u
 [autopost] X error, not posted (Injury news ahead of Arsenal vs Bournemouth): 403 Forbidden
 This account cannot create Posts longer than 280 characters. Shorten the text, or subscribe to X Premium to create longer Posts. A link counts as 23 characters and an emoji as 2.
 [done] posts today: 0/30, Claude spend today: ~$0.03/4.00
+
+===== 2026-12-11 06:19 autopilot daily =====
+[run total] 1 request(s), 7 searches, input=105,633 output=3,987 cache_read=0 cache_write=0 tokens -> about $0.57
+
+[memory] 17 post(s) from the last week
+
+=== WRITER DRAFTS ===
+
+[1] (confirmed, 277 chars) 🚨 What Arsenal need to reach the UCL last 16
+
+• Can no longer finish top of the league phase
+• Beat Real Betis on 20 Jan = guaranteed top-eight place
+• Win both remaining games to be mathematically certain of going through
+
+(via Sky Sports) https://skysports.com/football/news/13621929/champions-league-last-16-qualification-and-play-offs-what-arsenal-liverpool-villa-man-city-and-man-utd-need
+#Arsenal
+
+[2] (fixture, 222 chars) ⚽ TONIGHT: Everton v Arsenal Women (WSL)
+
+7pm KO, live on Sky Sports
+Melissa Clarke-Reed's first game as interim boss
+"As of right now, it's for these three games."
+
+(via Sky Sports) https://www.skysports.com/football/news/13622411/arsenal-dust-has-settled-on-renee-slegers-departure-from-the-emirates-but-the-same-problems-remain
+#Arsenal #AWFC
+
+[3] (rumour, 210 chars) RUMOUR: Arsenal have ended their pursuit of Vinícius Júnior
+
+The Athletic (via Sky's Paper Talk) says Arsenal will look for a different left winger in January.
+
+(via Sky Sports) https://www.skysports.com/transfer-paper-talk/13622558/arsenal-end-pursuit-of-vinicius-jr-and-will-look-elsewhere-for-left-winger-in-january-paper-talk
+#Arsenal
+
+
+=== EDITOR REVIEW ===
+
+[1] APPROVE: All points match the Sky Sports digest item, the link is exact, it is a new story, the layout is clean and it is under the limit.
+    -> 🚨 What Arsenal need to reach the UCL last 16
+
+• Can no longer finish top of the league phase
+• Beat Real Betis on 20 Jan = guaranteed top-eight place
+• Win both remaining games to be mathematically certain of going through
+
+(via Sky Sports) https://skysports.com/football/news/13621929/champions-league-last-16-qualification-and-play-offs-what-arsenal-liverpool-villa-man-city-and-man-utd-need
+#Arsenal  (277 chars)
+
+[2] FIX: The match is today so 'TONIGHT' is right, but the quote must match the digest exactly, so it now starts with a lowercase 'as'.
+    -> ⚽ TONIGHT: Everton v Arsenal Women (WSL)
+
+7pm KO, live on Sky Sports
+Melissa Clarke-Reed's first game as interim boss
+"as of right now, it's for these three games"
+
+(via Sky Sports) https://www.skysports.com/football/news/13622411/arsenal-dust-has-settled-on-renee-slegers-departure-from-the-emirates-but-the-same-problems-remain
+#Arsenal #AWFC  (221 chars)
+
+[3] FIX: The rumour is labelled and sourced correctly, but the link was missing '/football' and has been replaced with the exact digest URL.
+    -> RUMOUR: Arsenal have ended their pursuit of Vinícius Júnior
+
+The Athletic (via Sky's Paper Talk) says Arsenal will look for a different left winger in January.
+
+(via Sky Sports) https://www.skysports.com/football/transfer-paper-talk/13622558/arsenal-end-pursuit-of-vinicius-jr-and-will-look-elsewhere-for-left-winger-in-january-paper-talk
+#Arsenal  (210 chars)
+
+[run total] 2 request(s), 0 searches, input=21,187 output=2,740 cache_read=0 cache_write=0 tokens -> about $0.14
+
+[autopost] posted: https://x.com/GunnerFanNews/status/2131272944894824908
+[autopost] posted: https://x.com/GunnerFanNews/status/2131272945943318716
+[autopost] posted: https://x.com/GunnerFanNews/status/2131272946903871939
+[done] posts today: 3/30, Claude spend today: ~$0.74/4.00
