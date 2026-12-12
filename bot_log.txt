@@ -1492,3 +1492,77 @@ On the lack of clean sheets: "it's not a coincidence" and "I want to see that on
 [triage] 1/5 Manchester United: Could Bruno Fernandes be suspended for Arsenal clash after Mauricio Pochettino warning?  - Concerns Man United's player and an upcoming fixture; not really Arsenal news, speculative about suspension, recycled warning story.
 [watcher] nothing big enough for a breaking post.
 [done] posts today: 0/30, Claude spend today: ~$0.04/4.00
+
+===== 2026-12-12 13:00 autopilot watch =====
+[run total] 1 request(s), 6 searches, input=111,155 output=4,248 cache_read=0 cache_write=0 tokens -> about $0.59
+
+[memory] 24 post(s) from the last week
+
+=== WRITER DRAFTS ===
+
+[1] (confirmed, 220 chars) 🚨 FT: Everton 1-4 Arsenal Women
+
+A win in Clarke-Reed's first game as interim boss
+⚽ Hinds, Russo x2, Foord
+Arsenal stay 6th, five points behind 4th-placed Spurs
+
+(via Sky Sports) https://skysports.com/football/news/13622624/everton-1-4-arsenal-the-gunners-dominate-in-first-wsl-game-since-renee-slegers-sacking
+#Arsenal #AWFC
+
+[2] (fixture, 246 chars) ⚽ TOMORROW: Arsenal v Bournemouth
+
+Premier League · Emirates · 2pm UK
+Arteta on Zubimendi: "I think he is going to be available yes"
+Saliba still building up after a World Cup back injury
+
+(via arsenal.com) https://www.arsenal.com/news/arteta-gives-injury-update-on-saka-and-zubimendi-abGAj3b0CMad
+#Arsenal #COYG
+
+[3] (rumour, 243 chars) RUMOUR: Arsenal step up interest in Antonio Nusa 👀
+
+Sky Sports News says work is intensifying on a move for the RB Leipzig man
+But sources in Germany say Leipzig don't want to sell in January
+
+(via Sky Sports) https://www.skysports.com/football/news/13622626/arsenal-transfer-news-antonio-nusa-interest-intensifying-ahead-of-january-transfer-window
+#Arsenal
+
+
+=== EDITOR REVIEW ===
+
+[1] APPROVE: The WSL result, scorers and table position all match the Sky Sports digest item, and it is a new development since the match preview.
+    -> 🚨 FT: Everton 1-4 Arsenal Women
+
+A win in Clarke-Reed's first game as interim boss
+⚽ Hinds, Russo x2, Foord
+Arsenal stay 6th, five points behind 4th-placed Spurs
+
+(via Sky Sports) https://skysports.com/football/news/13622624/everton-1-4-arsenal-the-gunners-dominate-in-first-wsl-game-since-renee-slegers-sacking
+#Arsenal #AWFC  (220 chars)
+
+[2] APPROVE: 'Tomorrow' fits Sunday 13 Dec, the 2pm KO and exact quote match the digest, and it is a fresh matchday preview with a new Saliba update.
+    -> ⚽ TOMORROW: Arsenal v Bournemouth
+
+Premier League · Emirates · 2pm UK
+Arteta on Zubimendi: "I think he is going to be available yes"
+Saliba still building up after a World Cup back injury
+
+(via arsenal.com) https://www.arsenal.com/news/arteta-gives-injury-update-on-saka-and-zubimendi-abGAj3b0CMad
+#Arsenal #COYG  (246 chars)
+
+[3] APPROVE: The rumour is correctly labelled, credits Sky Sports News, matches the digest and uses the correct link.
+    -> RUMOUR: Arsenal step up interest in Antonio Nusa 👀
+
+Sky Sports News says work is intensifying on a move for the RB Leipzig man
+But sources in Germany say Leipzig don't want to sell in January
+
+(via Sky Sports) https://www.skysports.com/football/news/13622626/arsenal-transfer-news-antonio-nusa-interest-intensifying-ahead-of-january-transfer-window
+#Arsenal  (243 chars)
+
+[run total] 2 request(s), 0 searches, input=22,331 output=2,699 cache_read=0 cache_write=0 tokens -> about $0.14
+
+[autopost] posted: https://x.com/GunnerFanNews/status/2131736230517760506
+[autopost] posted: https://x.com/GunnerFanNews/status/2131736231490785514
+[autopost] posted: https://x.com/GunnerFanNews/status/2131736232715591960
+[x_reader] 0 new source post(s) on X
+[watcher] 0 new headline(s)
+[done] posts today: 3/30, Claude spend today: ~$0.77/4.00
