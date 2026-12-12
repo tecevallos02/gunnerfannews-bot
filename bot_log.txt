@@ -1453,3 +1453,33 @@ On the lack of clean sheets: "it's not a coincidence" and "I want to see that on
 [triage] 1/5 Transfer news LIVE: Arsenal make Nusa decision, Haaland move; Man Utd open talks; Chelsea, Liverpool latest  - Generic live transfer roundup covering many clubs, with no concrete Arsenal-specific confirmed news in the headline; mostly rumour and other clubs.
 [watcher] nothing big enough for a breaking post.
 [done] posts today: 0/30, Claude spend today: ~$0.00/4.00
+
+===== 2026-12-12 11:05 autopilot watch =====
+[x_reader] 0 new source post(s) on X
+[watcher] 1 new headline(s)
+[run total] 1 request(s), 0 searches, input=4,225 output=142 cache_read=0 cache_write=0 tokens -> about $0.00
+
+[triage] 3/5 Arsenal guaranteed to be without four players vs Bournemouth as squad confirmed  - Team news / injury availability ahead of Bournemouth match is worth a post; no existing post covers availability for this fixture, though Saka and Zubimendi updates were already posted, so the new angle is the four-player absence list.
+
+[news] 3/5 Arsenal guaranteed to be without four players vs Bournemouth as squad confirmed
+[memory] 24 post(s) from the last week
+
+=== WRITER DRAFTS ===
+
+[1] (confirmed, 297 chars) 📋 Squad news ahead of Bournemouth (Sunday)
+
+• Saka is the only senior player listed as unavailable on the official site
+• Zubimendi: "I think he's going to be available, yes," said Arteta Friday
+• 23 fit seniors, but only 20 can be named
+
+(via football.london) https://www.football.london/arsenal-fc/news/arsenal-guaranteed-without-four-players-35041453
+#Arsenal
+
+
+=== EDITOR REVIEW ===
+
+[1] REJECT: too long (294 chars)
+
+[run total] 2 request(s), 0 searches, input=15,046 output=688 cache_read=0 cache_write=0 tokens -> about $0.04
+
+[done] posts today: 0/30, Claude spend today: ~$0.04/4.00
