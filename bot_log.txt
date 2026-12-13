@@ -2036,3 +2036,44 @@ Bruno Guimarães pounces to score Arsenal's third at the Emirates
 
 [autopost] posted: https://x.com/GunnerFanNews/status/2132134875834576974
 [done] posts today: 9/30, Claude spend today: ~$1.70/4.00
+
+===== 2026-12-13 15:30 autopilot watch =====
+[matchday] AFC Bournemouth at Arsenal (Premier League) KO 2pm UK / 9am ET
+[x_reader] read 1 post(s), 1 account(s) -> $0.015
+[x_reader] 1 new source post(s) on X
+[watcher] 1 new headline(s)
+[run total] 1 request(s), 0 searches, input=4,853 output=135 cache_read=0 cache_write=0 tokens -> about $0.00
+
+[triage] 3/5 A double change from Mikel...  ↩️ Calafiori, Madueke 🔛 Hincapie, Dowman  🔴 3-1 🟣 (72) https://t.co/Sju7Sqa7OS  - Official club account substitution post during a match; a tactical change in an ongoing match, but it is a live matchday update of a routine nature, worth a post as team news in progress.
+
+[news] 3/5 Arteta double substitution v Bournemouth: Calafiori and Madueke off, Hincapie and Dowman on (72')
+[memory] 36 post(s) from the last week
+
+=== WRITER DRAFTS ===
+
+[1] (confirmed, 186 chars) 🔄 SUBS: Arsenal make a double change v Bournemouth (72')
+
+↩️ Calafiori, Madueke off
+🔛 Hincapié, Dowman on
+Arsenal lead 3-1
+
+(via @Arsenal on X) https://x.com/Arsenal/status/2132135697171562832
+#Arsenal #COYG
+
+
+=== EDITOR REVIEW ===
+
+[1] APPROVE: All facts (Calafiori and Madueke off, Hincapié and Dowman on, 72', 3-1) match the @Arsenal post, which is credited with its exact link; the layout is fine, it is under 280 characters, and it is not a repeat.
+    -> 🔄 SUBS: Arsenal make a double change v Bournemouth (72')
+
+↩️ Calafiori, Madueke off
+🔛 Hincapié, Dowman on
+Arsenal lead 3-1
+
+(via @Arsenal on X) https://x.com/Arsenal/status/2132135697171562832
+#Arsenal #COYG  (186 chars)
+
+[run total] 2 request(s), 0 searches, input=16,073 output=434 cache_read=0 cache_write=0 tokens -> about $0.04
+
+[autopost] posted: https://x.com/GunnerFanNews/status/2132136141348590004
+[done] posts today: 10/30, Claude spend today: ~$1.75/4.00
