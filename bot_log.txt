@@ -2398,3 +2398,40 @@ BBC Sport video: the manager gives his post-match interview after a win that put
 
 [autopost] posted: https://x.com/GunnerFanNews/status/2132156225945035207
 [done] posts today: 18/30, Claude spend today: ~$3.16/4.00
+
+===== 2026-12-13 17:00 autopilot watch =====
+[matchday] AFC Bournemouth at Arsenal (Premier League) KO 2pm UK / 9am ET
+[x_reader] 0 new source post(s) on X
+[watcher] 2 new headline(s)
+[run total] 1 request(s), 0 searches, input=6,346 output=268 cache_read=0 cache_write=0 tokens -> about $0.00
+
+[triage] 2/5 Revealed: What Bruno Guimaraes said to the cameras after Arsenal goal in Bournemouth win  - Celebration-focused angle, mostly a quote-of-the-moment piece; the Bruno celebration debate was already mentioned in fan verdict, so this is minor filler-level content.
+[triage] 3/5 Every word Mikel Arteta said on Bournemouth win, White's messages, team meetings and Odegaard  - Full post-match press conference quotes from Arteta with notable comments on White, team meetings and Odegaard; this is a new post-match press conference angle not yet posted (only the video interview was posted).
+
+[news] 3/5 Every word Mikel Arteta said on Bournemouth win, White's messages, team meetings and Odegaard
+[memory] 45 post(s) from the last week
+
+=== WRITER DRAFTS ===
+
+[1] (reaction, 265 chars) 🗣️ Arteta after the Bournemouth win: "they took ownership and they really wanted to do something between them"
+
+On the players-only talk after Real Madrid: "Between them they have this ownership to do that."
+
+(via football.london) https://www.football.london/arsenal-fc/news/every-word-mikel-arteta-said-35049649
+#Arsenal
+
+
+=== EDITOR REVIEW ===
+
+[1] FIX: The second quote is slightly misquoted: the digest has "Yeah, between them they have this ownership to do that." and the first quote is accurate, so I removed the capital B and the mismatch by quoting the digest wording exactly.
+    -> 🗣️ Arteta after the Bournemouth win: "they took ownership and they really wanted to do something between them"
+
+On the players-only talk after Real Madrid: "between them they have this ownership to do that."
+
+(via football.london) https://www.football.london/arsenal-fc/news/every-word-mikel-arteta-said-35049649
+#Arsenal  (265 chars)
+
+[run total] 2 request(s), 0 searches, input=23,659 output=443 cache_read=0 cache_write=0 tokens -> about $0.05
+
+[autopost] posted: https://x.com/GunnerFanNews/status/2132158787083542865
+[done] posts today: 19/30, Claude spend today: ~$3.21/4.00
