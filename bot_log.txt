@@ -1754,3 +1754,78 @@ Cherries won their last two visits here
 [triage] 2/5 Arsenal XI vs Bournemouth: Starting lineup, confirmed team news, injury latest for Premier League today  - Predicted or generic line-up style item; account posts its own line-up, and it's a generic matchday preview with no new facts.
 [watcher] nothing big enough for a breaking post.
 [done] posts today: 1/30, Claude spend today: ~$0.59/4.00
+
+===== 2026-12-13 13:00 autopilot watch =====
+[run total] 1 request(s), 6 searches, input=120,212 output=5,227 cache_read=0 cache_write=0 tokens -> about $0.65
+
+[memory] 28 post(s) from the last week
+
+=== WRITER DRAFTS ===
+
+[1] (reaction, 287 chars) 🗣️ Arteta on the winless run: "embrace that moment"
+
+Arsenal are six games without a win but still top of the Premier League
+Sky: Saka expected in full training by next weekend, which could put him in contention v Man United on 20 Dec
+
+(via Sky Sports) https://www.skysports.com/football/live-blog/13025486/arsenal-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts
+#Arsenal
+
+[2] (confirmed, 229 chars) ⚽ U18s: Birmingham City 2-3 Arsenal
+
+The young Gunners came from behind to win
+⚽ Bernard, Hamill, Joseph (late winner)
+Eight wins in the last nine league games, 26 pts from 13
+
+(via arsenal.com) https://arsenal.com/news/u18s-report-birmingham-city-2-3-arsenal-a4dZJ6B6NDq0
+#Arsenal
+
+[3] (rumour, 217 chars) RUMOUR: Arsenal eye Abde Ezzalzouli 👀
+
+The Daily Mail says Arsenal are among several clubs watching the Real Betis winger
+A deal is expected to require an offer worth £50m
+
+(via ESPN) https://www.espn.com/soccer/story/_/id/50750245/transfer-rumors-news-man-united-chelsea-antonio-rudiger
+#Arsenal
+
+
+=== EDITOR REVIEW ===
+
+[1] FIX: The facts, quote and link match the digest, but the post was about 285 characters, so I shortened the Saka line to fit under 280.
+    -> 🗣️ Arteta on the winless run: "embrace that moment"
+
+Arsenal are six games without a win but still top of the Premier League
+Sky: Saka expected in full training by next weekend, could be available v Man United on 20 Dec
+
+(via Sky Sports) https://www.skysports.com/football/live-blog/13025486/arsenal-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts
+#Arsenal  (272 chars)
+
+[2] APPROVE: Every fact matches the arsenal.com U18s report, the link is correct, and the layout and length are fine.
+    -> ⚽ U18s: Birmingham City 2-3 Arsenal
+
+The young Gunners came from behind to win
+⚽ Bernard, Hamill, Joseph (late winner)
+Eight wins in the last nine league games, 26 pts from 13
+
+(via arsenal.com) https://arsenal.com/news/u18s-report-birmingham-city-2-3-arsenal-a4dZJ6B6NDq0
+#Arsenal  (229 chars)
+
+[3] APPROVE: It is correctly labelled as a rumour, credits the Daily Mail via ESPN, matches the digest and uses the correct link.
+    -> RUMOUR: Arsenal eye Abde Ezzalzouli 👀
+
+The Daily Mail says Arsenal are among several clubs watching the Real Betis winger
+A deal is expected to require an offer worth £50m
+
+(via ESPN) https://www.espn.com/soccer/story/_/id/50750245/transfer-rumors-news-man-united-chelsea-antonio-rudiger
+#Arsenal  (217 chars)
+
+[run total] 2 request(s), 0 searches, input=25,714 output=3,553 cache_read=0 cache_write=0 tokens -> about $0.17
+
+[autopost] posted: https://x.com/GunnerFanNews/status/2132098714223210518
+[autopost] posted: https://x.com/GunnerFanNews/status/2132098715313725528
+[autopost] posted: https://x.com/GunnerFanNews/status/2132098716454580427
+[matchday] AFC Bournemouth at Arsenal (Premier League) KO 2pm UK / 9am ET
+[matchday] -> starting XI
+[autopost] posted: https://x.com/GunnerFanNews/status/2132098719738708142
+[x_reader] 0 new source post(s) on X
+[watcher] 0 new headline(s)
+[done] posts today: 5/30, Claude spend today: ~$1.41/4.00
