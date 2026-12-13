@@ -2243,3 +2243,45 @@ The midfield "really seemed to get to grips with things", with Rice, Bruno and O
 [triage] 2/5 (covered) Arsenal thrash Bournemouth to go six points clear  - Result already covered by the full-time score post; only repeats the score and league position.
 [watcher] nothing big enough for a breaking post.
 [done] posts today: 14/30, Claude spend today: ~$1.99/4.00
+
+===== 2026-12-13 16:10 autopilot watch =====
+[matchday] AFC Bournemouth at Arsenal (Premier League) KO 2pm UK / 9am ET
+[matchday] full time - waiting for fan reaction before the post-match thread
+[x_reader] 0 new source post(s) on X
+[watcher] 3 new headline(s)
+[run total] 1 request(s), 0 searches, input=5,806 output=318 cache_read=0 cache_write=0 tokens -> about $0.00
+
+[triage] 3/5 (covered) Arsenal player ratings vs Bournemouth: 9/10 ‘key to dominance’ as midfielder returns to form  - Player ratings for this match already posted via BBC Sport; one ratings post per match, so this duplicates it.
+[triage] 2/5 Bruno Guimaraes' angry four-word message and the unsung Arsenal player that makes team better  - Mostly match-report style and opinion framing; the Bruno message could be a notable quote but the article is largely analysis with little new fact.
+[triage] 3/5 Arsenal press conference LIVE: Mikel Arteta on Bournemouth, Odegaard, White and vital victory  - Post-match press conference from Arteta is a distinct angle from the ratings and Watts comments, and has not been posted yet; quotes on Odegaard and White could be notable.
+
+[news] 3/5 Arteta post-match press conference live on Bournemouth, Odegaard, White and vital victory
+[memory] 41 post(s) from the last week
+
+=== WRITER DRAFTS ===
+
+[1] (reaction, 295 chars) 🎙️ Arteta's post-Bournemouth press conference is under way
+
+Live coverage after Arsenal's strong win, which gives them back control in the title race
+Two of the midfield three scored, and Guimarães' box presence was key to the third goal
+
+(via football.london) https://www.football.london/arsenal-fc/news/arsenal-press-conference-live-mikel-35049525
+#Arsenal
+
+
+=== EDITOR REVIEW ===
+
+[1] FIX: Facts match the digest, but 'give them back control' and 'Guimarães' box presence' are the outlet's own opinion/framing, so attribute them to football.london; also 'Bruno Guimaraes' spelling and 'is under way' is unconfirmed, so reword to 'live coverage' only.
+    -> 🎙️ Arteta's post-Bournemouth press conference: live coverage
+
+football.london says the win gives Arsenal back control in the title race
+Two of the midfield three scored, with Guimarães' box presence key to the third goal
+
+(via football.london) https://www.football.london/arsenal-fc/news/arsenal-press-conference-live-mikel-35049525
+#Arsenal  (278 chars)
+
+[run total] 2 request(s), 0 searches, input=18,198 output=468 cache_read=0 cache_write=0 tokens -> about $0.04
+
+[autopost] X error, not posted (Arteta post-Bournemouth press conference live): 403 Forbidden
+This account cannot create Posts longer than 280 characters. Shorten the text, or subscribe to X Premium to create longer Posts. A link counts as 23 characters and an emoji as 2.
+[done] posts today: 14/30, Claude spend today: ~$2.04/4.00
