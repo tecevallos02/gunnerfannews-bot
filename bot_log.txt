@@ -1880,3 +1880,42 @@ Tzolis is tripped by Adams in the box, Havertz takes the penalty and scores
 [triage] 2/5 Alex Scott hits the post with a lovely flick at the near post. Arsenal living very dangerously. Bournemouth look very, very sharp.  - Live in-match commentary from a reporter with no score change or serious incident; minor live detail, filler level.
 [watcher] nothing big enough for a breaking post.
 [done] posts today: 6/30, Claude spend today: ~$1.49/4.00
+
+===== 2026-12-13 14:35 autopilot watch =====
+[matchday] AFC Bournemouth at Arsenal (Premier League) KO 2pm UK / 9am ET
+[x_reader] read 1 post(s), 1 account(s) -> $0.015
+[x_reader] 1 new source post(s) on X
+[watcher] 1 new headline(s)
+[run total] 1 request(s), 0 searches, input=4,402 output=126 cache_read=0 cache_write=0 tokens -> about $0.00
+
+[triage] 4/5 Not long after Tzolis should have made it 2-0, James Hill makes it 1-1.  Awful goal for Arsenal to concede. Free-kick into the box, Saliba completely loses Hill who has a free header and makes no mist  - Live goal conceded during an Arsenal match; a goal in a match is significant news for the account, and the reporter is credible, so it deserves its own post as a live update.
+
+[news] 4/5 Bournemouth equalise 1-1 through James Hill after a Saliba-marked free-kick header
+[memory] 33 post(s) from the last week
+
+=== WRITER DRAFTS ===
+
+[1] (confirmed, 212 chars) ⚽ GOAL: Arsenal 1-1 Bournemouth
+
+James Hill equalises from a free-kick into the box
+Charles Watts: Saliba "completely loses Hill who has a free header"
+
+(via @charles_watts on X) https://x.com/charles_watts/status/2132121586589467017
+#Arsenal
+
+
+=== EDITOR REVIEW ===
+
+[1] FIX: Facts match the digest, but the quote is not word for word (digest says 'Saliba completely loses Hill who has a free header' without quote marks around a clipped phrase, and wording was altered), so I paraphrased it and credited Watts without quote marks.
+    -> ⚽ GOAL: Arsenal 1-1 Bournemouth
+
+James Hill equalises from a free-kick into the box
+Watts: Saliba completely loses Hill, who has a free header and makes no mistake
+
+(via @charles_watts on X) https://x.com/charles_watts/status/2132121586589467017
+#Arsenal  (224 chars)
+
+[run total] 2 request(s), 0 searches, input=15,203 output=424 cache_read=0 cache_write=0 tokens -> about $0.03
+
+[autopost] posted: https://x.com/GunnerFanNews/status/2132122253458280508
+[done] posts today: 7/30, Claude spend today: ~$1.54/4.00
