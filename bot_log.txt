@@ -1742,3 +1742,15 @@ Cherries won their last two visits here
 [triage] 2/5 At the Emirates as Arsenal look to end their winless run and take advantage of yesterday’s results.  Team news imminent. https://t.co/3xMa0u7EoO  - Filler reporter post with no new facts; team news not yet announced. Team news itself would be a 5 but this post only says it is coming.
 [watcher] nothing big enough for a breaking post.
 [done] posts today: 1/30, Claude spend today: ~$0.59/4.00
+
+===== 2026-12-13 12:55 autopilot watch =====
+[matchday] AFC Bournemouth at Arsenal (Premier League) KO 2pm UK / 9am ET
+[matchday] -> starting XI
+[matchday] line-up not announced yet
+[x_reader] 0 new source post(s) on X
+[watcher] 1 new headline(s)
+[run total] 1 request(s), 0 searches, input=3,431 output=104 cache_read=0 cache_write=0 tokens -> about $0.00
+
+[triage] 2/5 Arsenal XI vs Bournemouth: Starting lineup, confirmed team news, injury latest for Premier League today  - Predicted or generic line-up style item; account posts its own line-up, and it's a generic matchday preview with no new facts.
+[watcher] nothing big enough for a breaking post.
+[done] posts today: 1/30, Claude spend today: ~$0.59/4.00
