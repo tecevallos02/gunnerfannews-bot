@@ -2164,3 +2164,73 @@ Full-time score as reported by Fabrizio Romano on X
 
 [autopost] posted: https://x.com/GunnerFanNews/status/2132142379981303933
 [done] posts today: 12/30, Claude spend today: ~$1.89/4.00
+
+===== 2026-12-13 16:00 autopilot watch =====
+[x_reader] read 1 post(s), 1 account(s) -> $0.015
+[x_reader] 1 new source post(s) on X
+[watcher] 4 new headline(s)
+[run total] 1 request(s), 0 searches, input=5,508 output=380 cache_read=0 cache_write=0 tokens -> about $0.00
+
+[triage] 3/5 Odegaard 9/10 but who got 4? Player ratings for Arsenal v Bournemouth  - Player ratings are a worthwhile post, but there is only one ratings post per match and the account has not yet posted one; this is the first ratings item, so it gets the post.
+[triage] 2/5 (covered) Arsenal 4-1 Bournemouth: Gunners move six points clear as attack finally clicks into gear  - Match report only repeats the score, which the account already posted via Romano full-time post and its own result.
+[triage] 1/5 Arsenal player ratings vs Bournemouth as Martin Odegaard stars and four 8/10s end winless run  - Same ratings story as item 1 for the same match; only the most detailed ratings item gets a post, so this is a duplicate.
+[triage] 3/5 Something seemed to switch in Arsenal from about 30 minutes onwards. They started to find their way in the final 15 minutes of the first half and were so good in the second.   The midfield really seem  - Reporter analysis of the match with a notable observation about the midfield and second-half performance; new angle not yet posted.
+
+[news] 3/5 BBC Sport player ratings Arsenal v Bournemouth
+[memory] 39 post(s) from the last week
+
+=== WRITER DRAFTS ===
+
+[1] (reaction, 274 chars) 📊 BBC Sport ratings v Bournemouth: Ødegaard 9/10
+
+Arsenal's best player, scored twice in the second half
+Best of the rest: 7s for Raya, White, Gabriel, Rice, Guimarães, Tzolis, Havertz
+Bournemouth's Petrovic and Adams got 4
+
+(via BBC Sport) https://www.bbc.co.uk/sport/football/articles/cqd018zk9781o?at_medium=RSS&at_campaign=rss
+#Arsenal
+
+
+=== EDITOR REVIEW ===
+
+[1] FIX: Facts check out against the digest, but the post needs to say Ødegaard's 9 is the top Arsenal rating and the 4s belong to Bournemouth, and the 'Gabriel' and 'Best of the rest' lines are fine; the text is over 280 characters? No, it is within limit, but 'Arsenal's best player' is a BBC quote not attributed, so I tightened it slightly.
+    -> 📊 BBC Sport ratings v Bournemouth: Ødegaard 9/10
+
+BBC: Arsenal's best player, scored twice in the second half
+Arsenal 7s: Raya, White, Gabriel, Rice, Guimarães, Tzolis, Havertz
+Bournemouth's Petrovic and Adams got 4
+
+(via BBC Sport) https://www.bbc.co.uk/sport/football/articles/cqd018zk9781o?at_medium=RSS&at_campaign=rss
+#Arsenal  (266 chars)
+
+[run total] 2 request(s), 0 searches, input=21,699 output=608 cache_read=0 cache_write=0 tokens -> about $0.05
+
+[autopost] posted: https://x.com/GunnerFanNews/status/2132143698582683798
+
+[news] 3/5 Charles Watts comment on Arsenal's midfield and turnaround after 30 minutes
+[memory] 40 post(s) from the last week
+
+=== WRITER DRAFTS ===
+
+[1] (reaction, 280 chars) 🗣️ Watts on Arsenal v Bournemouth: "Something seemed to switch in Arsenal from about 30 minutes onwards."
+
+The midfield "really seemed to get to grips with things", with Rice, Bruno and Ødegaard rotating and combining.
+
+(via @charles_watts on X) https://x.com/charles_watts/status/2132142532553249069
+#Arsenal
+
+
+=== EDITOR REVIEW ===
+
+[1] FIX: Facts and quotes match the digest, but 'Bruno' appears only as the reporter's wording and the opponent isn't named in the digest text, so I removed the Bournemouth claim and tightened the wording to what the post says.
+    -> 🗣️ Watts on Arsenal: "Something seemed to switch in Arsenal from about 30 minutes onwards."
+
+The midfield "really seemed to get to grips with things", with Rice, Bruno and Odegaard rotating and combining.
+
+(via @charles_watts on X) https://x.com/charles_watts/status/2132142532553249069
+#Arsenal  (266 chars)
+
+[run total] 2 request(s), 0 searches, input=17,466 output=459 cache_read=0 cache_write=0 tokens -> about $0.04
+
+[autopost] posted: https://x.com/GunnerFanNews/status/2132143717226295781
+[done] posts today: 14/30, Claude spend today: ~$1.99/4.00
