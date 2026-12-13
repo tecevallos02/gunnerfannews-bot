@@ -1829,3 +1829,42 @@ A deal is expected to require an offer worth £50m
 [x_reader] 0 new source post(s) on X
 [watcher] 0 new headline(s)
 [done] posts today: 5/30, Claude spend today: ~$1.41/4.00
+
+===== 2026-12-13 14:10 autopilot watch =====
+[matchday] AFC Bournemouth at Arsenal (Premier League) KO 2pm UK / 9am ET
+[x_reader] read 3 post(s), 1 account(s) -> $0.025
+[x_reader] 3 new source post(s) on X
+[watcher] 3 new headline(s)
+[run total] 1 request(s), 0 searches, input=4,397 output=286 cache_read=0 cache_write=0 tokens -> about $0.00
+
+[triage] 3/5 Tzolis tripped by Adams in the box.   Havertz to take.  GOAL!  1-0 Arsenal. https://t.co/RmKApLsIoH  - Live in-match goal from a reporter; a goal during an Arsenal match is notable, and the penalty/goal is the same event as item 2, so this is the most detailed version.
+[triage] 1/5 (covered) Penalty to Arsenal.  - Same penalty story as item 1 with less detail; covered by item 1.
+[triage] 1/5 Bournemouth have started well. They've had most of the ball. Kluivert with the rest effort on goal, that deflects just wide off Gabriel. Arsenal yet to get anything going.  - Generic early match play commentary from a reporter with no significant news; filler.
+
+[news] 3/5 Tzolis tripped by Adams in the box, Havertz to take, GOAL 1-0 Arsenal (in-match penalty goal)
+[memory] 32 post(s) from the last week
+
+=== WRITER DRAFTS ===
+
+[1] (confirmed, 175 chars) ⚽ GOAL: Arsenal 1-0 Bournemouth
+
+Tzolis is tripped by Adams in the box, Havertz takes the penalty and scores
+
+(via @charles_watts on X) https://x.com/charles_watts/status/2132115480919904501
+#Arsenal #COYG
+
+
+=== EDITOR REVIEW ===
+
+[1] APPROVE: Matches @charles_watts' post (Tzolis tripped by Adams, Havertz to take, 1-0 Arsenal), and Bournemouth as the opponent is confirmed by today's earlier fixture posts; source credited, link correct, layout and length fine, and it's a new development.
+    -> ⚽ GOAL: Arsenal 1-0 Bournemouth
+
+Tzolis is tripped by Adams in the box, Havertz takes the penalty and scores
+
+(via @charles_watts on X) https://x.com/charles_watts/status/2132115480919904501
+#Arsenal #COYG  (175 chars)
+
+[run total] 2 request(s), 0 searches, input=14,781 output=732 cache_read=0 cache_write=0 tokens -> about $0.04
+
+[autopost] posted: https://x.com/GunnerFanNews/status/2132115981359358309
+[done] posts today: 6/30, Claude spend today: ~$1.47/4.00
