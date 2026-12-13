@@ -2362,3 +2362,39 @@ Worst: Saliba, felt to have let Hill escape far too easily for the equaliser
 [triage] 2/5 How Arsenal dominance offered reassurance of quality to blow teams away  - Generic post-match analysis opinion piece with no new facts; filler-level commentary on the Bournemouth win.
 [watcher] nothing big enough for a breaking post.
 [done] posts today: 17/30, Claude spend today: ~$3.11/4.00
+
+===== 2026-12-13 16:50 autopilot watch =====
+[matchday] AFC Bournemouth at Arsenal (Premier League) KO 2pm UK / 9am ET
+[x_reader] 0 new source post(s) on X
+[watcher] 1 new headline(s)
+[run total] 1 request(s), 0 searches, input=6,101 output=164 cache_read=0 cache_write=0 tokens -> about $0.00
+
+[triage] 3/5 Mikel Arteta post match interview - Arsenal v Bournemouth  - Post-match interview from Arteta saying something notable is worth a post (importance 3), and it's a different angle from the pre-match press conference and fan verdicts already posted. The BBC item is only a headline, with no quotes visible, so it is not a duplicate of the already-posted content.
+
+[news] 3/5 Mikel Arteta post match interview - Arsenal v Bournemouth (BBC Sport)
+[memory] 44 post(s) from the last week
+
+=== WRITER DRAFTS ===
+
+[1] (reaction, 249 chars) 🎥 Arteta reacts after Arsenal's 4-1 win over Bournemouth
+
+BBC Sport video: the manager gives his post-match interview after a win that puts Arsenal six points clear at the top of the Premier League.
+
+(via BBC Sport) https://www.bbc.co.uk/sport/football/videos/cm2d982gd0k0o?at_medium=RSS&at_campaign=rss
+#Arsenal
+
+
+=== EDITOR REVIEW ===
+
+[1] APPROVE: All facts (4-1 win, six points clear, BBC Sport video) match the digest, the link is exact, and the layout and length are fine with no repeat of an already posted story.
+    -> 🎥 Arteta reacts after Arsenal's 4-1 win over Bournemouth
+
+BBC Sport video: the manager gives his post-match interview after a win that puts Arsenal six points clear at the top of the Premier League.
+
+(via BBC Sport) https://www.bbc.co.uk/sport/football/videos/cm2d982gd0k0o?at_medium=RSS&at_campaign=rss
+#Arsenal  (249 chars)
+
+[run total] 2 request(s), 0 searches, input=20,481 output=462 cache_read=0 cache_write=0 tokens -> about $0.05
+
+[autopost] posted: https://x.com/GunnerFanNews/status/2132156225945035207
+[done] posts today: 18/30, Claude spend today: ~$3.16/4.00
