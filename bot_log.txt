@@ -2296,3 +2296,59 @@ This account cannot create Posts longer than 280 characters. Shorten the text, o
 [triage] 2/5 (covered) Odegaard double leads Arsenal to victory over Bournemouth  - Match result and Odegaard goals already posted; highlights add nothing new and are a repeat of the score.
 [watcher] nothing big enough for a breaking post.
 [done] posts today: 14/30, Claude spend today: ~$2.04/4.00
+
+===== 2026-12-13 16:35 autopilot watch =====
+[matchday] AFC Bournemouth at Arsenal (Premier League) KO 2pm UK / 9am ET
+[matchday] -> post-match thread
+[run total] 1 request(s), 3 searches, input=55,723 output=3,907 cache_read=0 cache_write=0 tokens -> about $0.33
+
+[x_reader] read 100 post(s), 0 account(s) -> $0.500
+[memory] 41 post(s) from the last week
+
+=== WRITER DRAFTS ===
+
+[1] (reaction, 245 chars) Fans' verdict: relief 😮‍💨
+
+Nervy first half, then a big second-half response ends the winless run
+Talking points: Bruno's celebration dividing opinion, and grumbles about needing two penalties
+
+(via NBC Sports) https://www.nbcsports.com/soccer/news/mikel-arteta-reaction-as-arsenal-end-month-long-wait-for-win-with-blowout-of-bournemouth
+#Arsenal
+
+[2] (reaction, 241 chars) 📊 Fans' best and worst v Bournemouth
+
+Best: Ødegaard the clear pick, with Tzolis and White close behind
+Worst: Saliba, felt to have let Hill escape far too easily for the equaliser
+
+(via Pain in the Arsenal) https://paininthearsenal.com/arsenal-4-1-bournemouth-player-ratings-as-gunners-end-winless-run-in-style
+#Arsenal
+
+
+=== EDITOR REVIEW ===
+
+[1] APPROVE: The relief mood, nervy first half, second-half response, ended winless run, celebration debate and two-penalties grumbles all match the digest, and the NBC link supports the main claim.
+    -> Fans' verdict: relief 😮‍💨
+
+Nervy first half, then a big second-half response ends the winless run
+Talking points: Bruno's celebration dividing opinion, and grumbles about needing two penalties
+
+(via NBC Sports) https://www.nbcsports.com/soccer/news/mikel-arteta-reaction-as-arsenal-end-month-long-wait-for-win-with-blowout-of-bournemouth
+#Arsenal  (245 chars)
+
+[2] APPROVE: The best and worst picks match the digest consensus, the Saliba criticism is drawn from Pain in the Arsenal, and the link is correct.
+    -> 📊 Fans' best and worst v Bournemouth
+
+Best: Ødegaard the clear pick, with Tzolis and White close behind
+Worst: Saliba, felt to have let Hill escape far too easily for the equaliser
+
+(via Pain in the Arsenal) https://paininthearsenal.com/arsenal-4-1-bournemouth-player-ratings-as-gunners-end-winless-run-in-style
+#Arsenal  (241 chars)
+
+[run total] 2 request(s), 0 searches, input=49,041 output=2,336 cache_read=0 cache_write=0 tokens -> about $0.24
+
+[autopost] posted: https://x.com/GunnerFanNews/status/2132152667099349348
+[autopost] posted: https://x.com/GunnerFanNews/status/2132152668030414989
+[autopost] posted: https://x.com/GunnerFanNews/status/2132152669183873383
+[x_reader] 0 new source post(s) on X
+[watcher] 0 new headline(s)
+[done] posts today: 17/30, Claude spend today: ~$3.11/4.00
