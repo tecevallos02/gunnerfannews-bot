@@ -1930,3 +1930,41 @@ Watts: Saliba completely loses Hill, who has a free header and makes no mistake
 [triage] 2/5 (covered) H/T: 1-1  Havertz's penalty gave Arsenal an early lead, but Bournemouth were always a threat and got a deserved equaliser through Hill. Arsenal actually ended the half on top, but still look way off t  - Half-time score only repeats the score already covered by the goal posts; filler at most.
 [watcher] nothing big enough for a breaking post.
 [done] posts today: 7/30, Claude spend today: ~$1.55/4.00
+
+===== 2026-12-13 15:10 autopilot watch =====
+[matchday] AFC Bournemouth at Arsenal (Premier League) KO 2pm UK / 9am ET
+[x_reader] read 2 post(s), 1 account(s) -> $0.020
+[x_reader] 2 new source post(s) on X
+[watcher] 2 new headline(s)
+[run total] 1 request(s), 0 searches, input=4,500 output=204 cache_read=0 cache_write=0 tokens -> about $0.00
+
+[triage] 5/5 GOAL.  2-1 Arsenal. https://t.co/B7WADXOPiB  - New goal in a live Arsenal match, reported by a reliable reporter; a goal is a key matchday event the account should post.
+[triage] 3/5 (covered) Penalty to Arsenal.  - Penalty and Havertz goal already covered by the earlier 1-0 post; this is the same moment in the match, adds nothing new.
+
+[news] 5/5 Arsenal 2-1 Bournemouth goal (Charles Watts on X)
+[memory] 34 post(s) from the last week
+
+=== WRITER DRAFTS ===
+
+[1] (confirmed, 188 chars) ⚽ GOAL: Arsenal 2-1 Bournemouth
+
+Arsenal edge back in front at the Emirates, with the goal reported by Charles Watts on X
+
+(via @charles_watts on X) https://x.com/charles_watts/status/2132130820609778166
+#Arsenal #COYG
+
+
+=== EDITOR REVIEW ===
+
+[1] APPROVE: Score 2-1 Arsenal and link match the digest post; it follows the 1-1 equaliser already posted, so it is a new development, and it adds no unsupported facts.
+    -> ⚽ GOAL: Arsenal 2-1 Bournemouth
+
+Arsenal edge back in front at the Emirates, with the goal reported by Charles Watts on X
+
+(via @charles_watts on X) https://x.com/charles_watts/status/2132130820609778166
+#Arsenal #COYG  (188 chars)
+
+[run total] 2 request(s), 0 searches, input=15,271 output=375 cache_read=0 cache_write=0 tokens -> about $0.03
+
+[autopost] posted: https://x.com/GunnerFanNews/status/2132131061328937250
+[done] posts today: 8/30, Claude spend today: ~$1.61/4.00
