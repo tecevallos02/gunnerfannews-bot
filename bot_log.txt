@@ -2077,3 +2077,39 @@ Arsenal lead 3-1
 
 [autopost] posted: https://x.com/GunnerFanNews/status/2132136141348590004
 [done] posts today: 10/30, Claude spend today: ~$1.75/4.00
+
+===== 2026-12-13 15:45 autopilot watch =====
+[matchday] AFC Bournemouth at Arsenal (Premier League) KO 2pm UK / 9am ET
+[x_reader] 0 new source post(s) on X
+[watcher] 1 new headline(s)
+[run total] 1 request(s), 0 searches, input=4,890 output=126 cache_read=0 cache_write=0 tokens -> about $0.00
+
+[triage] 3/5 Odegaard nets 50th goal for Arsenal!  - Notable milestone stat/record for Arsenal captain, credible Sky Sports source; not yet posted, though it relates to the already-posted Odegaard penalty goal, it adds a distinct record angle.
+
+[news] 3/5 Odegaard nets 50th goal for Arsenal
+[memory] 37 post(s) from the last week
+
+=== WRITER DRAFTS ===
+
+[1] (confirmed, 172 chars) 🎉 Ødegaard nets his 50th goal for Arsenal!
+
+The skipper's penalty put Arsenal 3-1 up v Bournemouth at the Emirates
+
+(via Sky Sports) https://www.skysports.com/watch/video/13623372/martin-odegaard-nets-50th-goal-for-arsenal
+#Arsenal #COYG
+
+
+=== EDITOR REVIEW ===
+
+[1] FIX: The digest only supports the 50th-goal headline; "skipper" and "3-1" aren't in this item's text (the 3-1 penalty was already posted), so those details are removed and the post stays short.
+    -> 🎉 Ødegaard nets his 50th goal for Arsenal!
+
+Martin Ødegaard reaches the milestone v Bournemouth
+
+(via Sky Sports) https://www.skysports.com/watch/video/13623372/martin-odegaard-nets-50th-goal-for-arsenal
+#Arsenal #COYG  (153 chars)
+
+[run total] 2 request(s), 0 searches, input=17,163 output=417 cache_read=0 cache_write=0 tokens -> about $0.04
+
+[autopost] posted: https://x.com/GunnerFanNews/status/2132139852246167706
+[done] posts today: 11/30, Claude spend today: ~$1.79/4.00
