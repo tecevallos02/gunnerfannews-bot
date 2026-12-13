@@ -1979,3 +1979,60 @@ Arsenal edge back in front at the Emirates, with the goal reported by Charles Wa
 [triage] 1/5 Tzolis shot deflects into the side netting after a good Arsenal move. Two really sharp incisive line breaking passes from Bruno during the move. Arsenal moved the ball nice and quickly.  - Minor live match-play commentary from a reporter with no goal or major event; not worth its own post during the match.
 [watcher] nothing big enough for a breaking post.
 [done] posts today: 8/30, Claude spend today: ~$1.62/4.00
+
+===== 2026-12-13 15:25 autopilot watch =====
+[matchday] AFC Bournemouth at Arsenal (Premier League) KO 2pm UK / 9am ET
+[x_reader] 0 new source post(s) on X
+[watcher] 2 new headline(s)
+[run total] 1 request(s), 0 searches, input=4,635 output=228 cache_read=0 cache_write=0 tokens -> about $0.00
+
+[triage] 3/5 Guimaraes pounces to score Arsenal third  - Live goal update during a match; a goal is notable, but the account already posts goal alerts, so this is a new goal (Arsenal 3rd) and worth a post.
+[triage] 3/5 Odegaard fires Arsenal back in front after VAR intervenes to award penalty  - Live goal via VAR-awarded penalty, a new goal not yet posted (Arsenal's 2-1 lead was already posted, this is a different goal/score event), so worth a post.
+
+[news] 3/5 Guimaraes pounces to score Arsenal third
+[memory] 35 post(s) from the last week
+
+=== WRITER DRAFTS ===
+
+[1] (confirmed, 155 chars) ⚽ GOAL: Arsenal 3-1 Bournemouth
+
+Bruno Guimarães pounces to score Arsenal's third at the Emirates
+
+(via Sky Sports) https://www.skysports.com/watch/video/13623365/bruno-guimaraes-pounces-to-score-arsenal-third
+#Arsenal #COYG
+
+
+=== EDITOR REVIEW ===
+
+[1] REJECT: The digest only gives the headline that Guimaraes scored Arsenal's third, not the 3-1 scoreline or that the match is at the Emirates, and Bournemouth's score is unsupported.
+
+[run total] 2 request(s), 0 searches, input=16,548 output=289 cache_read=0 cache_write=0 tokens -> about $0.04
+
+
+[news] 3/5 Odegaard fires Arsenal back in front after VAR intervenes to award penalty
+[memory] 35 post(s) from the last week
+
+=== WRITER DRAFTS ===
+
+[1] (confirmed, 181 chars) ⚽ GOAL: Arsenal 3-1 Bournemouth
+
+Ødegaard fires Arsenal back in front from the spot after VAR intervenes to award a penalty
+
+(via Sky Sports) https://www.skysports.com/watch/video/13623363/goal-m-odegaard-pen-arsenal-3-1-bournemouth
+#Arsenal #COYG
+
+
+=== EDITOR REVIEW ===
+
+[1] FIX: Headline says Arsenal 'back in front' and the URL says 3-1, but the 'Guimaraes pounces to score Arsenal third' item suggests a prior goal, so 3-1 is plausible; however 'back in front' is wrong as Arsenal were already 2-1 up, so the wording is changed to match the digest headline.
+    -> ⚽ GOAL: Arsenal 3-1 Bournemouth
+
+Ødegaard scores from the spot after VAR intervenes to award a penalty
+
+(via Sky Sports) https://www.skysports.com/watch/video/13623363/goal-m-odegaard-pen-arsenal-3-1-bournemouth
+#Arsenal #COYG  (160 chars)
+
+[run total] 2 request(s), 0 searches, input=16,578 output=477 cache_read=0 cache_write=0 tokens -> about $0.04
+
+[autopost] posted: https://x.com/GunnerFanNews/status/2132134875834576974
+[done] posts today: 9/30, Claude spend today: ~$1.70/4.00
