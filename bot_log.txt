@@ -2695,3 +2695,41 @@ Speaking on Match of the Day after the 4-1 win over Bournemouth, which puts Arse
 [triage] 1/5 (covered) Transfer news LIVE: Arsenal get Nusa boost, Vinicius Jr twist; Osimhen to Man Utd; Chelsea, Liverpool latest  - Multi-club transfer live blog; Arsenal Nusa interest already posted as a rumour and this is a generic live blog with no new concrete Arsenal fact.
 [watcher] nothing big enough for a breaking post.
 [done] posts today: 1/30, Claude spend today: ~$0.13/4.00
+
+===== 2026-12-14 08:35 autopilot watch =====
+[x_reader] read 1 post(s), 1 account(s) -> $0.015
+[x_reader] 1 new source post(s) on X
+[watcher] 1 new headline(s)
+[run total] 1 request(s), 0 searches, input=5,922 output=138 cache_read=0 cache_write=0 tokens -> about $0.00
+
+[triage] 3/5 🔴⚪️ Bruno Guimarães: “The way Arsenal play is very different from the way Newcastle used to play”.  “Sometimes in training I still ask Arteta: should I be here or there?”.  “It takes a bit of adaptati  - Notable post-match-style quote from a player with fresh detail on adaptation; not covered by the already-posted Bruno celebration or Arteta quotes, so worth a post.
+
+[news] 3/5 Bruno Guimarães on Arsenal playing style vs Newcastle and adapting under Arteta (Romano on X)
+[memory] 50 post(s) from the last week
+
+=== WRITER DRAFTS ===
+
+[1] (reaction, 308 chars) 🗣️ Bruno Guimarães on adapting to Arsenal: "The way Arsenal play is very different from the way Newcastle used to play"
+
+"Sometimes in training I still ask Arteta: should I be here or there?"
+"Now I'm understanding much better what Arteta wants"
+
+(via @FabrizioRomano on X) https://x.com/FabrizioRomano/status/2132391894571516043
+#Arsenal
+
+
+=== EDITOR REVIEW ===
+
+[1] FIX: The third quote is spliced from a longer sentence; the digest reads "Now I’m understanding much better what Arteta wants" after "It takes a bit of adaptation and time." so the quote is accurate, but the draft should note who said it and credit Romano properly, so I tightened the text to exact digest wording. [code: shortened from 285 chars]
+    -> 🗣️ Bruno Guimarães: "The way Arsenal play is very different from the way Newcastle used to play"
+
+"Sometimes in training I still ask Arteta: should I be here or there?"
+"Now I’m understanding much better what Arteta wants"
+
+(via @FabrizioRomano) https://x.com/FabrizioRomano/status/2132391894571516043
+#Arsenal  (280 chars)
+
+[run total] 2 request(s), 0 searches, input=21,371 output=665 cache_read=0 cache_write=0 tokens -> about $0.05
+
+[autopost] posted: https://x.com/GunnerFanNews/status/2132394043938152954
+[done] posts today: 2/30, Claude spend today: ~$0.19/4.00
