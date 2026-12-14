@@ -2743,3 +2743,13 @@ Speaking on Match of the Day after the 4-1 win over Bournemouth, which puts Arse
 [triage] 1/5 🚨 José Mourinho: “Here, if Endrick or Pitarch don’t play… you ask me: should they leave?”.  “I think no one asks Arteta if Dowman should leave Arsenal, a very talented young player. I think no one ask  - Mourinho is a big name but this is about Real Madrid players and a passing mention of Dowman; a comment about Arsenal from a big name at best, mostly not about Arsenal, so low importance.
 [watcher] nothing big enough for a breaking post.
 [done] posts today: 2/30, Claude spend today: ~$0.21/4.00
+
+===== 2026-12-14 11:10 autopilot watch =====
+[x_reader] read 1 post(s), 1 account(s) -> $0.015
+[x_reader] 1 new source post(s) on X
+[watcher] 1 new headline(s)
+[run total] 1 request(s), 0 searches, input=6,122 output=98 cache_read=0 cache_write=0 tokens -> about $0.00
+
+[triage] 1/5 🏴󠁧󠁢󠁥󠁮󠁧󠁿⚠️ Enzo Maresca on Phil Foden: "Unfortunately he is not the only one that didn't play, there are more players. I think he played against Arsenal, he played against Brentford, and again, he's wo  - Concerns another club (Manchester City) and Foden's playing time; not really about Arsenal.
+[watcher] nothing big enough for a breaking post.
+[done] posts today: 2/30, Claude spend today: ~$0.22/4.00
