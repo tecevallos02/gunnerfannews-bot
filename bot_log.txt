@@ -2870,3 +2870,54 @@ In a rare interview, ahead of the Golden Boy Awards.
 
 [autopost] posted: https://x.com/GunnerFanNews/status/2132450699808002323
 [done] posts today: 4/30, Claude spend today: ~$0.40/4.00
+
+===== 2026-12-14 13:00 autopilot watch =====
+[run total] 1 request(s), 8 searches, input=109,123 output=4,936 cache_read=0 cache_write=0 tokens -> about $0.62
+
+[memory] 53 post(s) from the last week
+
+=== WRITER DRAFTS ===
+
+[1] (confirmed, 204 chars) 🎄 Arsenal will be top of the Premier League at Christmas
+
+Sunday's 4-1 win over Bournemouth guarantees top spot, with the Gunners six points clear
+
+(via Sky Sports) https://www.skysports.com/football/arsenal-vs-bournemouth/4668588711014480232
+#Arsenal #COYG
+
+[2] (rumour, 261 chars) RUMOUR: Arsenal step up talks for Breno Sales 👀
+
+The Daily Mail says Arsenal have held further talks with Vasco da Gama over the 17-year-old centre-back
+Plan: a January deal, moving to London after his 18th birthday
+
+(via ESPN) https://espn.com/soccer/story/_/id/50768278/transfer-rumors-news-manchester-united-verbruggen-brighton-lammens
+#Arsenal
+
+
+=== EDITOR REVIEW ===
+
+[1] APPROVE: The digest supports the guaranteed top spot at Christmas, which is a new angle not covered in earlier posts, and the link and timing are correct.
+    -> 🎄 Arsenal will be top of the Premier League at Christmas
+
+Sunday's 4-1 win over Bournemouth guarantees top spot, with the Gunners six points clear
+
+(via Sky Sports) https://www.skysports.com/football/arsenal-vs-bournemouth/4668588711014480232
+#Arsenal #COYG  (204 chars)
+
+[2] APPROVE: The rumour is labelled, credits the Daily Mail, matches the digest and uses the correct ESPN link.
+    -> RUMOUR: Arsenal step up talks for Breno Sales 👀
+
+The Daily Mail says Arsenal have held further talks with Vasco da Gama over the 17-year-old centre-back
+Plan: a January deal, moving to London after his 18th birthday
+
+(via ESPN) https://espn.com/soccer/story/_/id/50768278/transfer-rumors-news-manchester-united-verbruggen-brighton-lammens
+#Arsenal  (261 chars)
+
+[run total] 2 request(s), 0 searches, input=35,845 output=1,734 cache_read=0 cache_write=0 tokens -> about $0.18
+
+[autopost] posted: https://x.com/GunnerFanNews/status/2132461024783876455
+[autopost] posted: https://x.com/GunnerFanNews/status/2132461025912054255
+[x_reader] skipped: 402 Payment Required
+credits depleted
+[watcher] 0 new headline(s)
+[done] posts today: 6/30, Claude spend today: ~$1.19/4.00
