@@ -1,12 +1,3 @@
-        cls=cls, object_hook=object_hook,
-        parse_float=parse_float, parse_int=parse_int,
-        parse_constant=parse_constant, object_pairs_hook=object_pairs_hook, **kw)
-  File "/opt/hostedtoolcache/Python/3.13.18/x64/lib/python3.13/json/__init__.py", line 341, in loads
-    raise JSONDecodeError("Unexpected UTF-8 BOM (decode using utf-8-sig)",
-                          s, 0)
-json.decoder.JSONDecodeError: Unexpected UTF-8 BOM (decode using utf-8-sig): line 1 column 1 (char 0)
-
-===== 2026-12-09 17:32 autopilot check-x (dry run) =====
 Traceback (most recent call last):
   File "/home/runner/work/gunnerfannews-bot/gunnerfannews-bot/autopilot.py", line 181, in <module>
     main()
@@ -3005,5 +2996,14 @@ That would make things harder for Arsenal, who have been stepping up their inter
 [run total] 1 request(s), 0 searches, input=6,458 output=140 cache_read=0 cache_write=0 tokens -> about $0.00
 
 [triage] 2/5 (covered) What RB Leipzig chiefs are saying about Arsenal transfer target Antonio Nusa after PSG update  - Nusa transfer interest and PSG race already posted on 2026-12-15; this is a follow-up with only Leipzig comments, mostly repeating the same rumour, so it adds little new and rates as filler at most.
+[watcher] nothing big enough for a breaking post.
+[done] posts today: 2/30, Claude spend today: ~$0.85/4.00
+
+===== 2026-12-15 15:25 autopilot watch =====
+[x_reader] 0 new source post(s) on X
+[watcher] 1 new headline(s)
+[run total] 1 request(s), 0 searches, input=6,448 output=87 cache_read=0 cache_write=0 tokens -> about $0.00
+
+[triage] 2/5 Arsenal failure to make January transfers would be big error after summer shortcomings  - Opinion piece with no new facts; generic transfer-window commentary, filler at best.
 [watcher] nothing big enough for a breaking post.
 [done] posts today: 2/30, Claude spend today: ~$0.85/4.00
