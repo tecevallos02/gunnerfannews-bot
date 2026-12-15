@@ -1,12 +1,3 @@
-  File "/home/runner/work/gunnerfannews-bot/gunnerfannews-bot/x_tokens.py", line 56, in load_tokens
-    return json.load(f)
-           ~~~~~~~~~^^^
-  File "/opt/hostedtoolcache/Python/3.13.18/x64/lib/python3.13/json/__init__.py", line 298, in load
-    return loads(fp.read(),
-        cls=cls, object_hook=object_hook,
-        parse_float=parse_float, parse_int=parse_int,
-        parse_constant=parse_constant, object_pairs_hook=object_pairs_hook, **kw)
-  File "/opt/hostedtoolcache/Python/3.13.18/x64/lib/python3.13/json/__init__.py", line 341, in loads
     raise JSONDecodeError("Unexpected UTF-8 BOM (decode using utf-8-sig)",
                           s, 0)
 json.decoder.JSONDecodeError: Unexpected UTF-8 BOM (decode using utf-8-sig): line 1 column 1 (char 0)
@@ -3005,5 +2996,14 @@ That would make things harder for Arsenal, who have been stepping up their inter
 [run total] 1 request(s), 0 searches, input=6,466 output=137 cache_read=0 cache_write=0 tokens -> about $0.00
 
 [triage] 1/5 Arsenal on alert to £108m transfer as Vinicius Jr and Real Madrid set for divorce: ‘A question of when’  - Speculative transfer rumour from a newspaper about a player who has not moved; no official or top-tier reporter confirmation, recycled-style speculation about a different club's player, so low importance.
+[watcher] nothing big enough for a breaking post.
+[done] posts today: 2/30, Claude spend today: ~$0.85/4.00
+
+===== 2026-12-15 16:20 autopilot watch =====
+[x_reader] 0 new source post(s) on X
+[watcher] 1 new headline(s)
+[run total] 1 request(s), 0 searches, input=6,488 output=117 cache_read=0 cache_write=0 tokens -> about $0.00
+
+[triage] 1/5 What if Arsenal signed Sesko, Mbeumo and Cunha in 2025 instead of £184million trio?  - Hypothetical what-if listicle-style series piece with no new facts; clickbait-type content, not worth a post.
 [watcher] nothing big enough for a breaking post.
 [done] posts today: 2/30, Claude spend today: ~$0.85/4.00
