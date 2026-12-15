@@ -1,12 +1,3 @@
-*Background only. None of this confirms the January story.*
-
-- **Mosquera is under a long-term Arsenal contract** – Arsenal signed him from Valencia in July 2025 on an initial fee of €15 million (£13m), and sources have told ESPN that the 21-year-old has signed a five-year deal to June 2030 with the option for a further 12 months. (ESPN / arsenal.com, July 2025)
-- **There's a lot of competition for places in defence** – Sky Sports noted that with Jurrien Timber, Ezri Konsa and Cristhian Mosquera also available for Arsenal in Ben White's position, a decision on White's future is coming. That piece was about White, not about Mosquera leaving. (Sky Sports, about 3 weeks ago)
-- **His last on-record mention from Arteta that I found was in September and about fitness, not transfers** – Arteta said Cristhian Mosquera is "fine" and was taken off as a precaution during Monday night's 1-0 win at Aston Villa after the Spanish defender reported feeling pain. (ESPN, 1 Sep 2026)
-
-## Rumours
-- **"Mosquera makes January transfer decision after training ground talks"** – This is football.london's headline, but the excerpt doesn't say what he decided. I couldn't check the "strong transfer interest" claim, which clubs are supposedly interested, or the "five appearances this season" figure. No other outlet I found has picked it up. (football.london, reliability: **low to medium for now**. It's one source, the headline is vague, and nobody else has backed it up.)
-
 ## Still unconfirmed / watch for
 - What the "decision" actually is: stay, loan or sale.
 - Who is supposedly interested.
@@ -3005,5 +2996,14 @@ credits depleted
 [run total] 1 request(s), 0 searches, input=6,054 output=125 cache_read=0 cache_write=0 tokens -> about $0.00
 
 [triage] 2/5 Who is Mo Missanga? Arsenal and Chelsea ‘plot move’ for EFL sensation  - Recycled-style transfer rumour about a lower-league winger from a Standard explainer with no hard new facts; credible-ish but low importance and no reporter named.
+[watcher] nothing big enough for a breaking post.
+[done] posts today: 0/30, Claude spend today: ~$0.00/4.00
+
+===== 2026-12-15 10:40 autopilot watch =====
+[x_reader] 0 new source post(s) on X
+[watcher] 1 new headline(s)
+[run total] 1 request(s), 0 searches, input=6,063 output=120 cache_read=0 cache_write=0 tokens -> about $0.00
+
+[triage] 2/5 Antonio Nusa has already delivered Premier League verdict amid Arsenal and PSG transfer links  - Recycled transfer-link piece with no new confirmed facts; generic speculation about a player linked to Arsenal, rated as filler.
 [watcher] nothing big enough for a breaking post.
 [done] posts today: 0/30, Claude spend today: ~$0.00/4.00
