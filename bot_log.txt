@@ -1,13 +1,3 @@
-
-
-=== EDITOR REVIEW ===
-
-[1] APPROVE: The quote 'a really strange game' comes from the Sky Sports headline, the 2-4 result is in the digest, and the link is copied exactly. The post is new since it covers a Sky Sports video, not the earlier BBC one, and the layout is fine.
-    -> 🎥 Arteta reflects on the 2-4 defeat to Real Madrid
-
-Arteta called it "a really strange game" in his Sky Sports reaction after the Champions League loss.
-
-(via Sky Sports) https://www.skysports.com/watch/video/13622144/champions-league-mikel-arteta-reflects-on-arsenal-2-4-defeat-to-real-madrid
 #Arsenal  (204 chars)
 
 [run total] 2 request(s), 0 searches, input=6,417 output=481 cache_read=0 cache_write=0 tokens -> about $0.02
@@ -3008,3 +2998,44 @@ They believe a €60m offer would be enough, as his contract enters its final 18
 [triage] 1/5 How to buy Arsenal vs Man United tickets in last-minute sale for Premier League match  - Ticketing content, not news; the fixture itself was already posted.
 [watcher] nothing big enough for a breaking post.
 [done] posts today: 3/30, Claude spend today: ~$2.31/4.00
+
+===== 2026-12-16 15:00 autopilot watch =====
+[x_reader] read 1 post(s), 1 account(s) -> $0.015
+[x_reader] 1 new source post(s) on X
+[watcher] 2 new headline(s)
+[run total] 1 request(s), 0 searches, input=4,080 output=170 cache_read=0 cache_write=0 tokens -> about $0.00
+
+[triage] 3/5 Arsenal won title despite most injuries in Europe  - Notable stat/record about Arsenal's injury record from a major outlet, worth a post but not urgent.
+[triage] 1/5 🎬 All-time favourite film   🤣 Funniest team-mate  🇳🇱 Dutch hero   A new contract staple – it's time for quickfire questions with Jurrien Timber! 🎙️ https://t.co/PftKPqdQLA  - Club marketing/content post about a contract story already posted; low value.
+
+[news] 3/5 Arsenal won title despite most injuries in Europe (BBC Sport)
+[memory] 63 post(s) from the last week
+
+=== WRITER DRAFTS ===
+
+[1] (confirmed, 239 chars) 🩹 Arsenal won the title despite the most injuries in Europe's top five leagues
+
+• 102 separate injuries last season
+• Man City, runners-up, had 50
+• Ødegaard had seven separate lay-offs
+
+(via BBC Sport) https://www.bbc.co.uk/sport/football/articles/cqn4e9kmmd7ro?at_medium=RSS&at_campaign=rss
+#Arsenal
+
+
+=== EDITOR REVIEW ===
+
+[1] APPROVE: All facts (102 injuries, City's 50, Ødegaard's seven lay-offs) match the BBC article, the link is the feed item's own, it is not a repeat, and the layout and length are fine.
+    -> 🩹 Arsenal won the title despite the most injuries in Europe's top five leagues
+
+• 102 separate injuries last season
+• Man City, runners-up, had 50
+• Ødegaard had seven separate lay-offs
+
+(via BBC Sport) https://www.bbc.co.uk/sport/football/articles/cqn4e9kmmd7ro?at_medium=RSS&at_campaign=rss
+#Arsenal  (239 chars)
+
+[run total] 2 request(s), 0 searches, input=28,259 output=466 cache_read=0 cache_write=0 tokens -> about $0.06
+
+[autopost] posted: https://x.com/GunnerFanNews/status/2133215802103111884
+[done] posts today: 4/30, Claude spend today: ~$2.39/4.00
