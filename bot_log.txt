@@ -1,12 +1,3 @@
-
-[2] FIX: Rice's praise comes from The False 9's ratings, not now.arsenal, so it is now credited, and the post is trimmed to stay under 280 characters.
-    -> Fans' best: Gyökeres, one of the few to come out with credit (now.arsenal star man), and Rice, top-rated by The False 9. Plenty of criticism for Konsa (3/10, hooked at half-time), with Tzolis under fire too. #Arsenal (via now.arsenal) https://www.nowarsenal.com/player-ratings/player-ratings-arsenal-2-4-real-madrid/  (258 chars)
-
-[run total] 2 request(s), 0 searches, input=37,334 output=3,611 cache_read=0 cache_write=0 tokens -> about $0.22
-
-[autopost] posted: https://x.com/GunnerFanNews/status/2130793780857180364
-[autopost] posted: https://x.com/GunnerFanNews/status/2130793781796716583
-[autopost] posted: https://x.com/GunnerFanNews/status/2130793782929170823
 [x_reader] 0 new source post(s) on X
 [watcher] 1 new headline(s)
 [run total] 1 request(s), 0 searches, input=2,463 output=108 cache_read=0 cache_write=0 tokens -> about $0.00
@@ -3005,5 +2996,15 @@ We haven't been able to verify it on arsenal.com yet
 [run total] 1 request(s), 0 searches, input=3,523 output=145 cache_read=0 cache_write=0 tokens -> about $0.00
 
 [triage] 3/5 (covered) Jurrien Timber signs new Arsenal contract as Gunners continue push to keep core of title-winning squad  - Timber new contract to 2031 was already posted on 2026-12-16 from Charles Watts report; this Evening Standard item adds no genuinely new facts beyond the club confirmation not yet being verified.
+[watcher] nothing big enough for a breaking post.
+[done] posts today: 1/30, Claude spend today: ~$0.89/4.00
+
+===== 2026-12-16 10:50 autopilot watch =====
+[x_reader] 0 new source post(s) on X
+[watcher] 2 new headline(s)
+[run total] 1 request(s), 0 searches, input=3,596 output=274 cache_read=0 cache_write=0 tokens -> about $0.00
+
+[triage] 2/5 Arsenal face huge Antonio Nusa transfer dilemma as price boost revealed  - Recycled Nusa transfer rumour; the story has already been posted multiple times (PSG race, Ornstein wishlist), so it adds nothing genuinely new and is at most a filler-level rumour.
+[triage] 3/5 (covered) ‘Trust me’: Jurrien Timber makes exciting Arsenal claim after new contract announcement  - Timber's new contract to 2031 is already posted from Charles Watts' report; this is a Timber quote on the same contract news, which only adds a player comment. Treated as covered by the existing contract post, though a Timber quote is a fresh angle.
 [watcher] nothing big enough for a breaking post.
 [done] posts today: 1/30, Claude spend today: ~$0.89/4.00
