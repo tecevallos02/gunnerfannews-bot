@@ -1,12 +1,3 @@
-[matchday] Real Madrid at Arsenal (Champions League) KO 8pm UK / 3pm ET
-[x_reader] 0 new source post(s) on X
-[watcher] 17 new headline(s)
-[run total] 1 request(s), 0 searches, input=3,971 output=1,269 cache_read=0 cache_write=0 tokens -> about $0.00
-
-[triage] 3/5 Arteta reacts to Mbappe's stunner against Arsenal  - Post-match Arteta press conference quotes are notable and not yet posted.
-[triage] 2/5 How 'ruthless' Real Madrid were able to beat Arsenal  - Post-match analysis largely repeats the score and known events.
-[triage] 1/5 (covered) 'Arsenal absolutely stunned!' Real Madrid score twice inside four minutes  - Already covered by the full-time result post describing the early Madrid goals.
-[triage] 2/5 Mourinho says 'we exploited Arsenal's DNA' as Jude praises Jose masterclass  - Notable comment from a big name about Arsenal, but a quote-driven angle of moderate value.
 [triage] 2/5 Arsenal handed Champions League lesson by rampant Real Madrid  - Match report repeating the result with no new facts.
 [triage] 3/5 'A really strange game'- Arteta reflects on Arsenal 2-4 defeat to Real Madrid  - Post-match Arteta quotes that say something notable and are not yet posted.
 [triage] 2/5 Jose Mourinho issues Real Madrid verdict after beating Arsenal in Champions League  - Opponent manager comment; mostly about Madrid, limited Arsenal-specific substance.
@@ -3005,5 +2996,14 @@ Sky Sports & ESPN report the deal runs to 2031
 [run total] 1 request(s), 0 searches, input=3,708 output=103 cache_read=0 cache_write=0 tokens -> about $0.00
 
 [triage] 1/5 Rashford to Arsenal?! O'Hara makes surprise transfer claim  - Pundit speculation about a January move with no new facts; recycled-style rumour from a pundit, low importance.
+[watcher] nothing big enough for a breaking post.
+[done] posts today: 2/30, Claude spend today: ~$1.40/4.00
+
+===== 2026-12-16 12:45 autopilot watch =====
+[x_reader] 0 new source post(s) on X
+[watcher] 1 new headline(s)
+[run total] 1 request(s), 0 searches, input=3,702 output=142 cache_read=0 cache_write=0 tokens -> about $0.00
+
+[triage] 2/5 Arsenal: Premier League panel deliver verdict on disallowed Riccardo Calafiori goal in Tottenham draw  - Post-match official verdict on a VAR call, a notable Arsenal story, but it is a reported referee review from a major outlet with a fairly minor angle; rated as worth a post at moderate importance.
 [watcher] nothing big enough for a breaking post.
 [done] posts today: 2/30, Claude spend today: ~$1.40/4.00
