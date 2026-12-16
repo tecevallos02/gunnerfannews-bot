@@ -1,13 +1,4 @@
 
-=== WRITER DRAFTS ===
-
-[1] (reaction, 204 chars) 🎥 Arteta reflects on the 2-4 defeat to Real Madrid
-
-Arteta called it "a really strange game" in his Sky Sports reaction after the Champions League loss.
-
-(via Sky Sports) https://www.skysports.com/watch/video/13622144/champions-league-mikel-arteta-reflects-on-arsenal-2-4-defeat-to-real-madrid
-#Arsenal
-
 
 === EDITOR REVIEW ===
 
@@ -3005,5 +2996,15 @@ They believe a €60m offer would be enough, as his contract enters its final 18
 [run total] 1 request(s), 0 searches, input=3,910 output=121 cache_read=0 cache_write=0 tokens -> about $0.00
 
 [triage] 2/5 Fleetwood hero Haughey loves taking the last penalty  - Fleetwood defender talking about a shootout win over Arsenal in the EFL Cup; not a central Arsenal story and only tangentially about Arsenal, so filler at best.
+[watcher] nothing big enough for a breaking post.
+[done] posts today: 3/30, Claude spend today: ~$2.31/4.00
+
+===== 2026-12-16 14:05 autopilot watch =====
+[x_reader] 0 new source post(s) on X
+[watcher] 2 new headline(s)
+[run total] 1 request(s), 0 searches, input=3,961 output=156 cache_read=0 cache_write=0 tokens -> about $0.00
+
+[triage] 1/5 When is the EFL Cup semi-final draw?  - Competition scheduling filler, not a meaningful Arsenal news item.
+[triage] 1/5 How to buy Arsenal vs Man United tickets in last-minute sale for Premier League match  - Ticketing content, not news; the fixture itself was already posted.
 [watcher] nothing big enough for a breaking post.
 [done] posts today: 3/30, Claude spend today: ~$2.31/4.00
