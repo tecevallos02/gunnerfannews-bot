@@ -1,43 +1,3 @@
-[triage] 1/5 (covered) Arsenal press conference LIVE: Mikel Arteta on Real Madrid, disaster tactics and short corners  - Press-conference filler about the already-posted result; not breaking.
-[triage] 1/5 (covered) Arsenal player ratings vs Real Madrid: Ezri Konsa has nightmare and four 4/10s disappoint  - Player ratings are analysis for an already-posted match; not breaking.
-[watcher] nothing big enough for a breaking post.
-[done] posts today: 5/10, Claude spend today: ~$1.78/3.00
-
-===== 2026-12-09 22:10 autopilot watch =====
-[matchday] Real Madrid at Arsenal (Champions League) KO 8pm UK / 3pm ET
-[matchday] full time - waiting for fan reaction before the post-match thread
-[x_reader] read 1 post(s), 1 account(s) -> $0.015
-[x_reader] 1 new source post(s) on X
-[watcher] 2 new headline(s)
-[run total] 1 request(s), 0 searches, input=2,133 output=165 cache_read=0 cache_write=0 tokens -> about $0.00
-
-[triage] 2/5 Arsenal player ratings vs Real Madrid: 2/10 brutally exposed as Mikel Arteta forced into change  - Post-match player ratings are analysis filler, not breaking; the result is already posted.
-[triage] 1/5 ⭐️ OFFICIAL: Kylian Mbappé, UEFA Man of the Match for Arsenal-Real Madrid. https://t.co/vFc8V0ckE4  - Trivial award news about an opponent, not Arsenal-relevant breaking news.
-[watcher] nothing big enough for a breaking post.
-[done] posts today: 5/10, Claude spend today: ~$1.79/3.00
-
-===== 2026-12-09 22:15 autopilot watch =====
-[matchday] Real Madrid at Arsenal (Champions League) KO 8pm UK / 3pm ET
-[matchday] full time - waiting for fan reaction before the post-match thread
-[x_reader] read 1 post(s), 1 account(s) -> $0.015
-[x_reader] 1 new source post(s) on X
-[watcher] 2 new headline(s)
-[run total] 1 request(s), 0 searches, input=2,296 output=201 cache_read=0 cache_write=0 tokens -> about $0.00
-
-[triage] 2/5 What Arsenal star Gabriel shouted at Declan Rice after Ezri Konsa's Real Madrid disaster  - Post-match analysis/match report content; match results and reports are at most 2.
-[triage] 2/5 (covered) 🔴⚪️❌ 6 games without a win in all the competitions for Arsenal.  🤝 2-2 vs Newcastle  🤝 1-1 vs Dortmund  🤝 2-2 vs Manchester City  🤝 1-1 vs Brentford  🤝 1-1 vs Tottenham ❌ 4-2 vs Real Madrid https://t.  - Post-match stat recap of the Real Madrid result already covered by the full-time result post; adds nothing genuinely new beyond a run-of-results stat.
-[watcher] nothing big enough for a breaking post.
-[done] posts today: 5/10, Claude spend today: ~$1.81/3.00
-
-===== 2026-12-09 22:20 autopilot watch =====
-[matchday] Real Madrid at Arsenal (Champions League) KO 8pm UK / 3pm ET
-[matchday] full time - waiting for fan reaction before the post-match thread
-[x_reader] 0 new source post(s) on X
-[watcher] 1 new headline(s)
-[run total] 1 request(s), 0 searches, input=1,982 output=102 cache_read=0 cache_write=0 tokens -> about $0.00
-
-[triage] 2/5 (covered) Real Madrid beat Arsenal in six-goal Champions League thriller  - Match result already posted as full-time result; this is a match report repeating the same result, so at most importance 2 and covered.
-[watcher] nothing big enough for a breaking post.
 [done] posts today: 5/10, Claude spend today: ~$1.81/3.00
 
 ===== 2026-12-09 22:35 autopilot watch =====
@@ -3038,3 +2998,24 @@ We haven't been able to verify it on arsenal.com yet
 
 [autopost] posted: https://x.com/GunnerFanNews/status/2133140437926068502
 [done] posts today: 1/30, Claude spend today: ~$0.51/4.00
+
+===== 2026-12-16 10:05 autopilot watch =====
+[x_reader] 0 new source post(s) on X
+[watcher] 2 new headline(s)
+[run total] 1 request(s), 0 searches, input=3,589 output=579 cache_read=0 cache_write=0 tokens -> about $0.00
+
+[triage] 1/5 Timber signs new Arsenal contract  - Same story as item 2 (Timber contract). Item 2 has more detail, so this duplicate is rated 1.
+[triage] 4/5 Arsenal confirm Jurrien Timber contract extension with two more new deals on agenda  - Official confirmation of Timber's new deal to 2031 upgrades the earlier unverified Watts rumour, and the mention of two more deals adds new detail.
+
+[news] 4/5 football.london: Arsenal confirm Timber contract extension with two more new deals on agenda
+[run total] 1 request(s), 3 searches, input=58,342 output=2,740 cache_read=0 cache_write=0 tokens -> about $0.32
+
+[memory] 61 post(s) from the last week
+
+=== WRITER DRAFTS ===
+
+(no drafts - nothing new worth posting today)
+
+[run total] 1 request(s), 0 searches, input=15,052 output=196 cache_read=0 cache_write=0 tokens -> about $0.06
+
+[done] posts today: 1/30, Claude spend today: ~$0.89/4.00
