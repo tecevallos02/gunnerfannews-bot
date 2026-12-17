@@ -1,39 +1,3 @@
-[memory] 17 post(s) from the last week
-
-=== WRITER DRAFTS ===
-
-[1] (confirmed, 277 chars) 🚨 What Arsenal need to reach the UCL last 16
-
-• Can no longer finish top of the league phase
-• Beat Real Betis on 20 Jan = guaranteed top-eight place
-• Win both remaining games to be mathematically certain of going through
-
-(via Sky Sports) https://skysports.com/football/news/13621929/champions-league-last-16-qualification-and-play-offs-what-arsenal-liverpool-villa-man-city-and-man-utd-need
-#Arsenal
-
-[2] (fixture, 222 chars) ⚽ TONIGHT: Everton v Arsenal Women (WSL)
-
-7pm KO, live on Sky Sports
-Melissa Clarke-Reed's first game as interim boss
-"As of right now, it's for these three games."
-
-(via Sky Sports) https://www.skysports.com/football/news/13622411/arsenal-dust-has-settled-on-renee-slegers-departure-from-the-emirates-but-the-same-problems-remain
-#Arsenal #AWFC
-
-[3] (rumour, 210 chars) RUMOUR: Arsenal have ended their pursuit of Vinícius Júnior
-
-The Athletic (via Sky's Paper Talk) says Arsenal will look for a different left winger in January.
-
-(via Sky Sports) https://www.skysports.com/transfer-paper-talk/13622558/arsenal-end-pursuit-of-vinicius-jr-and-will-look-elsewhere-for-left-winger-in-january-paper-talk
-#Arsenal
-
-
-=== EDITOR REVIEW ===
-
-[1] APPROVE: All points match the Sky Sports digest item, the link is exact, it is a new story, the layout is clean and it is under the limit.
-    -> 🚨 What Arsenal need to reach the UCL last 16
-
-• Can no longer finish top of the league phase
 • Beat Real Betis on 20 Jan = guaranteed top-eight place
 • Win both remaining games to be mathematically certain of going through
 
@@ -3033,4 +2997,13 @@ Director Schafer told Sky Sport DE: "We will keep Antonio at RB Leipzig beyond t
 [run total] 2 request(s), 0 searches, input=25,485 output=444 cache_read=0 cache_write=0 tokens -> about $0.06
 
 [autopost] posted: https://x.com/GunnerFanNews/status/2133643544308895813
+[done] posts today: 6/30, Claude spend today: ~$1.02/4.00
+
+===== 2026-12-17 23:10 autopilot watch =====
+[x_reader] 0 new source post(s) on X
+[watcher] 1 new headline(s)
+[run total] 1 request(s), 0 searches, input=4,168 output=120 cache_read=0 cache_write=0 tokens -> about $0.00
+
+[triage] 3/5 (covered) Transfer Centre LIVE! Arsenal's hopes of signing Nusa dealt blow  - Live blog about Nusa; the Leipzig director saying Nusa will stay in January was already posted, so this only repeats that story without new facts.
+[watcher] nothing big enough for a breaking post.
 [done] posts today: 6/30, Claude spend today: ~$1.02/4.00
