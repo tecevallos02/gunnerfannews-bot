@@ -1,12 +1,3 @@
-[triage] 3/5 Arsenal must 'improve immediately' - Arteta  - Post-match quote from Arteta is notable, but the item is a headline about Real Madrid's manager's comments rather than a new Arteta press conference angle; it's a new-ish topic (Mbappe-Konsa) but largely repeats the Mbappe/Konsa coverage already posted, so it is rated as worth a post but not clearly new.
-
-[news] 3/5 Arsenal must 'improve immediately' - Arteta - Real Madrid manager says Mbappe made Konsa look slow
-[memory] 15 post(s) from the last week
-
-=== WRITER DRAFTS ===
-
-[1] (reaction, 189 chars) 🎥 Arteta: Arsenal must "improve immediately"
-
 After the Champions League loss to Real Madrid, which extended the winless run to six games.
 
 (via BBC Sport) https://www.bbc.co.uk/sport/football/videos/cxyvd0q1zvz1o?at_medium=RSS&at_campaign=rss
@@ -3007,3 +2998,57 @@ FIFA agreed a £195m deal on Club World Cup solidarity funds
 [triage] 2/5 Antonio Nusa gives Arsenal £108m ultimatum after three transfer setbacks  - football.london speculative piece on Nusa price tag and setbacks; recycled transfer story with no new confirmed facts, and Nusa is already covered by rumour posts, so it's filler at best.
 [watcher] nothing big enough for a breaking post.
 [done] posts today: 2/30, Claude spend today: ~$0.17/4.00
+
+===== 2026-12-17 13:00 autopilot watch =====
+[run total] 1 request(s), 6 searches, input=98,186 output=4,104 cache_read=0 cache_write=0 tokens -> about $0.53
+
+[memory] 58 post(s) from the last week
+
+=== WRITER DRAFTS ===
+
+[1] (confirmed, 238 chars) 🚨 FT: Inter Milan 1-6 Arsenal Women
+
+Alessia Russo hits a hat-trick
+Maanum (200th appearance), Stanway & Blackstenius also score
+Seeded playoff spot, but no automatic quarter-final place
+
+(via ESPN) https://www.espn.co.uk/football/story/_/id/50800821/inter-milan-arsenal-womens-champions-league-live-updates
+#Arsenal #AWFC
+
+[2] (rumour, 245 chars) RUMOUR: Nusa's price is in excess of €100m 💰
+
+David Ornstein tells Sky the RB Leipzig winger is "top of Arsenal's list" for January
+But Leipzig don't want to sell and have no financial need to
+
+(via Sky Sports) https://www.skysports.com/football/live-blog/13025486/arsenal-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts
+#Arsenal
+
+
+=== EDITOR REVIEW ===
+
+[1] APPROVE: Every fact matches the digest, it is a new story, the layout is correct and it is under 280 characters.
+    -> 🚨 FT: Inter Milan 1-6 Arsenal Women
+
+Alessia Russo hits a hat-trick
+Maanum (200th appearance), Stanway & Blackstenius also score
+Seeded playoff spot, but no automatic quarter-final place
+
+(via ESPN) https://www.espn.co.uk/football/story/_/id/50800821/inter-milan-arsenal-womens-champions-league-live-updates
+#Arsenal #AWFC  (238 chars)
+
+[2] APPROVE: It leads with a genuinely new detail (Ornstein's price of over €100m) and is a properly labelled, credited rumour that matches the digest.
+    -> RUMOUR: Nusa's price is in excess of €100m 💰
+
+David Ornstein tells Sky the RB Leipzig winger is "top of Arsenal's list" for January
+But Leipzig don't want to sell and have no financial need to
+
+(via Sky Sports) https://www.skysports.com/football/live-blog/13025486/arsenal-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts
+#Arsenal  (245 chars)
+
+[run total] 2 request(s), 0 searches, input=34,957 output=2,487 cache_read=0 cache_write=0 tokens -> about $0.19
+
+[autopost] posted: https://x.com/GunnerFanNews/status/2133548232118825326
+[autopost] posted: https://x.com/GunnerFanNews/status/2133548232987079073
+[x_reader] 0 new source post(s) on X
+[watcher] 0 new headline(s)
+[done] posts today: 4/30, Claude spend today: ~$0.89/4.00
