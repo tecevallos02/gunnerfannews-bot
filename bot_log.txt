@@ -1,40 +1,3 @@
-=== WRITER DRAFTS ===
-
-[1] (confirmed, 255 chars) 🩹 Injury update: Zubimendi & Saka
-
-• Zubimendi is back in training but wasn't fit enough to face Real Madrid
-• Saka is still out after his October injury v Bayern, with no club date yet for his return
-
-(via arsenal.com) https://www.arsenal.com/news/preview-arsenal-v-real-madrid-apfXu4E5BWgB
-#Arsenal
-
-
-=== EDITOR REVIEW ===
-
-[1] APPROVE: Every claim matches the confirmed arsenal.com items in the digest, the credited link supports the main Zubimendi claim, it doesn't repeat an earlier post, and it is under 280 characters with a clean layout.
-    -> 🩹 Injury update: Zubimendi & Saka
-
-• Zubimendi is back in training but wasn't fit enough to face Real Madrid
-• Saka is still out after his October injury v Bayern, with no club date yet for his return
-
-(via arsenal.com) https://www.arsenal.com/news/preview-arsenal-v-real-madrid-apfXu4E5BWgB
-#Arsenal  (255 chars)
-
-[run total] 2 request(s), 0 searches, input=14,504 output=1,283 cache_read=0 cache_write=0 tokens -> about $0.08
-
-[autopost] posted: https://x.com/GunnerFanNews/status/2130908184319824131
-[done] posts today: 6/30, Claude spend today: ~$0.53/4.00
-
-===== 2026-12-10 06:55 autopilot watch =====
-[x_reader] read 1 post(s), 1 account(s) -> $0.015
-[x_reader] 1 new source post(s) on X
-[watcher] 1 new headline(s)
-[run total] 1 request(s), 0 searches, input=3,748 output=105 cache_read=0 cache_write=0 tokens -> about $0.00
-
-[triage] 1/5 “Come to Arsenal, Vini!”. 🔴⚪️😁  Aman Fly Fc on Instagram 🎥 https://t.co/Nzr4LlPlbT  - Banter/fan video with no transfer substance; not a credible report of Arsenal interest.
-[watcher] nothing big enough for a breaking post.
-[done] posts today: 6/30, Claude spend today: ~$0.55/4.00
-
 ===== 2026-12-10 07:25 autopilot watch =====
 [x_reader] 0 new source post(s) on X
 [watcher] 2 new headline(s)
@@ -3034,4 +2997,13 @@ They believe a €60m offer would be enough, as his contract enters its final 18
 [run total] 2 request(s), 0 searches, input=26,427 output=683 cache_read=0 cache_write=0 tokens -> about $0.06
 
 [autopost] posted: https://x.com/GunnerFanNews/status/2133446029148348514
+[done] posts today: 1/30, Claude spend today: ~$0.06/4.00
+
+===== 2026-12-17 07:10 autopilot watch =====
+[x_reader] 0 new source post(s) on X
+[watcher] 1 new headline(s)
+[run total] 1 request(s), 0 searches, input=3,292 output=83 cache_read=0 cache_write=0 tokens -> about $0.00
+
+[triage] 2/5 Mikel Arteta is about to do something unusual with his Arsenal starting XI vs Man Utd  - Predicted line-up / preview piece; filler per guidelines.
+[watcher] nothing big enough for a breaking post.
 [done] posts today: 1/30, Claude spend today: ~$0.06/4.00
