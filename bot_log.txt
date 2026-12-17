@@ -1,14 +1,4 @@
 
-[1] (reaction, 262 chars) 🗣️ Carragher slams Arsenal's short corner set-up after Real Madrid loss
-
-On CBS Sports: "A one-on-one against any defender is a worry. Against the fastest player on the planet, it just absolute madness."
-
-(via Evening Standard) https://www.standard.co.uk/sport/football/carragher-arsenal-fc-ridiculous-tactic-real-madrid-b1308464.html
-#Arsenal
-
-
-=== EDITOR REVIEW ===
-
 [1] FIX: Quote is copied exactly from the article, but it was said at full time on Wednesday, so the post should say who said it and when; the date is added without any new facts. [code: shortened from 298 chars]
     -> 🗣️ Carragher slams Arsenal's short corner after Real Madrid loss
 
@@ -3006,5 +2996,14 @@ FIFA agreed a £195m deal on Club World Cup solidarity funds
 [run total] 1 request(s), 0 searches, input=3,467 output=111 cache_read=0 cache_write=0 tokens -> about $0.00
 
 [triage] 1/5 Another special signing day ❤️   Shot on Google Pixel 🤳 https://t.co/DoJFWMCF1O  - Club marketing/content post with no confirmed signing details; rated 1 per scale for marketing posts. Vague tease, no news content.
+[watcher] nothing big enough for a breaking post.
+[done] posts today: 2/30, Claude spend today: ~$0.13/4.00
+
+===== 2026-12-17 09:45 autopilot watch =====
+[x_reader] 0 new source post(s) on X
+[watcher] 1 new headline(s)
+[run total] 1 request(s), 0 searches, input=3,441 output=111 cache_read=0 cache_write=0 tokens -> about $0.00
+
+[triage] 1/5 Ex-Arsenal and Chelsea star Jorginho handed ban after failed drugs test  - Former player, not about current Arsenal first team; other club and ban news is not Arsenal news, so it rates as 1.
 [watcher] nothing big enough for a breaking post.
 [done] posts today: 2/30, Claude spend today: ~$0.13/4.00
