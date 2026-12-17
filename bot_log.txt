@@ -1,13 +1,4 @@
 
-===== 2026-12-10 08:20 autopilot watch =====
-[x_reader] 0 new source post(s) on X
-[watcher] 1 new headline(s)
-[run total] 1 request(s), 0 searches, input=3,690 output=96 cache_read=0 cache_write=0 tokens -> about $0.00
-
-[triage] 1/5 CL: Who makes the top eight? Premier League clubs' route to the last 16  - General Champions League standings piece about multiple clubs, not really Arsenal-specific news.
-[watcher] nothing big enough for a breaking post.
-[done] posts today: 6/30, Claude spend today: ~$0.55/4.00
-
 ===== 2026-12-10 08:45 autopilot watch =====
 [x_reader] 0 new source post(s) on X
 [watcher] 1 new headline(s)
@@ -3007,3 +2998,42 @@ They believe a €60m offer would be enough, as his contract enters its final 18
 [triage] 2/5 The evolution of Arsenal - what is the next step for Arteta?  - Opinion/analysis piece about tactics with no new facts or quotes; closer to filler than news.
 [watcher] nothing big enough for a breaking post.
 [done] posts today: 1/30, Claude spend today: ~$0.06/4.00
+
+===== 2026-12-17 08:55 autopilot watch =====
+[x_reader] 0 new source post(s) on X
+[watcher] 1 new headline(s)
+[run total] 1 request(s), 0 searches, input=3,266 output=118 cache_read=0 cache_write=0 tokens -> about $0.00
+
+[triage] 3/5 Arsenal handed huge pay out from FIFA as Premier League clubs strike £195m deal  - Official-ish club finance news about a FIFA payout to Arsenal and other PL clubs; notable club news worth a post, not already covered.
+
+[news] 3/5 Arsenal handed huge pay out from FIFA as Premier League clubs strike £195m deal
+[memory] 57 post(s) from the last week
+
+=== WRITER DRAFTS ===
+
+[1] (confirmed, 222 chars) 💰 Arsenal set for a FIFA windfall
+
+FIFA agreed a £195m deal on Club World Cup solidarity funds
+• Arsenal get £502,000
+• Liverpool £670k, Man Utd £633k, Spurs £452k
+
+(via football.london) https://www.football.london/arsenal-fc/news/arsenal-fifa-club-world-cup-35067375
+#Arsenal
+
+
+=== EDITOR REVIEW ===
+
+[1] APPROVE: All figures, the source and the link match the digest, the layout is fine, and the story is new and under 280 characters.
+    -> 💰 Arsenal set for a FIFA windfall
+
+FIFA agreed a £195m deal on Club World Cup solidarity funds
+• Arsenal get £502,000
+• Liverpool £670k, Man Utd £633k, Spurs £452k
+
+(via football.london) https://www.football.london/arsenal-fc/news/arsenal-fifa-club-world-cup-35067375
+#Arsenal  (222 chars)
+
+[run total] 2 request(s), 0 searches, input=25,679 output=423 cache_read=0 cache_write=0 tokens -> about $0.06
+
+[autopost] posted: https://x.com/GunnerFanNews/status/2133486240854925378
+[done] posts today: 2/30, Claude spend today: ~$0.12/4.00
