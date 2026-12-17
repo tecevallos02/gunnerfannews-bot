@@ -1,12 +1,3 @@
-
-The striker says they "could have easily won a few of those", with Bournemouth up on Sunday: "a game to win."
-
-(via football.london) https://www.football.london/arsenal-fc/news/viktor-gyokeres-champions-league-arsenal-35036867
-#Arsenal  (246 chars)
-
-[run total] 2 request(s), 0 searches, input=12,789 output=478 cache_read=0 cache_write=0 tokens -> about $0.03
-
-[autopost] posted: https://x.com/GunnerFanNews/status/2131009928315982097
 [done] posts today: 9/30, Claude spend today: ~$0.64/4.00
 
 ===== 2026-12-10 13:50 autopilot watch =====
@@ -3005,5 +2996,14 @@ But Leipzig don't want to sell and have no financial need to
 [run total] 1 request(s), 0 searches, input=3,884 output=93 cache_read=0 cache_write=0 tokens -> about $0.00
 
 [triage] 2/5 Manchester United XI vs Arsenal: Confirmed team news, predicted lineup, injury latest for Premier League  - Predicted line-ups are filler per the scale, and the account posts its own line-up posts.
+[watcher] nothing big enough for a breaking post.
+[done] posts today: 4/30, Claude spend today: ~$0.89/4.00
+
+===== 2026-12-17 13:40 autopilot watch =====
+[x_reader] 0 new source post(s) on X
+[watcher] 1 new headline(s)
+[run total] 1 request(s), 0 searches, input=3,875 output=125 cache_read=0 cache_write=0 tokens -> about $0.00
+
+[triage] 1/5 Three alternatives to Antonio Nusa as Arsenal weigh up £108m transfer decision  - Speculative listicle-style piece about alternatives to a rumoured target; clickbait-adjacent and recycled Nusa rumour already heavily covered.
 [watcher] nothing big enough for a breaking post.
 [done] posts today: 4/30, Claude spend today: ~$0.89/4.00
