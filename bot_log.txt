@@ -1,14 +1,5 @@
 [done] posts today: 9/30, Claude spend today: ~$0.64/4.00
 
-===== 2026-12-10 13:50 autopilot watch =====
-[x_reader] 0 new source post(s) on X
-[watcher] 1 new headline(s)
-[run total] 1 request(s), 0 searches, input=4,177 output=114 cache_read=0 cache_write=0 tokens -> about $0.00
-
-[triage] 2/5 'We knew how to exploit their DNA' - how Mourinho undid Arsenal's press  - Tactics analysis piece about the Real Madrid match; no new facts, mostly analysis, a filler-level item rather than a new post-match quote or update.
-[watcher] nothing big enough for a breaking post.
-[done] posts today: 9/30, Claude spend today: ~$0.64/4.00
-
 ===== 2026-12-10 16:25 autopilot watch =====
 [x_reader] 0 new source post(s) on X
 [watcher] 1 new headline(s)
@@ -3005,5 +2996,14 @@ But Leipzig don't want to sell and have no financial need to
 [run total] 1 request(s), 0 searches, input=3,875 output=125 cache_read=0 cache_write=0 tokens -> about $0.00
 
 [triage] 1/5 Three alternatives to Antonio Nusa as Arsenal weigh up £108m transfer decision  - Speculative listicle-style piece about alternatives to a rumoured target; clickbait-adjacent and recycled Nusa rumour already heavily covered.
+[watcher] nothing big enough for a breaking post.
+[done] posts today: 4/30, Claude spend today: ~$0.89/4.00
+
+===== 2026-12-17 14:30 autopilot watch =====
+[x_reader] 0 new source post(s) on X
+[watcher] 1 new headline(s)
+[run total] 1 request(s), 0 searches, input=3,879 output=98 cache_read=0 cache_write=0 tokens -> about $0.00
+
+[triage] 2/5 Man Utd will hate the history Arsenal have created ahead of Premier League meeting  - Opinion/preview piece with stats framing; no new facts or news, generic preview at most.
 [watcher] nothing big enough for a breaking post.
 [done] posts today: 4/30, Claude spend today: ~$0.89/4.00
