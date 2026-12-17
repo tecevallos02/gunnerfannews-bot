@@ -1,38 +1,3 @@
-
-[news] 3/5 Five players set to miss Arsenal vs Bournemouth
-[memory] 17 post(s) from the last week
-
-=== WRITER DRAFTS ===
-
-[1] (confirmed, 279 chars) 🩹 Arsenal v Bournemouth injury news (Sunday, 2pm KO)
-
-• Saka still out with the thigh injury from Bayern in October, a few weeks from returning to training
-• Zubimendi could miss out after returning to training this week
-
-(via football.london) https://www.football.london/arsenal-fc/news/arsenal-injury-news-bournemouth-zubimendi-35036496
-#Arsenal
-
-
-=== EDITOR REVIEW ===
-
-[1] APPROVE: Facts, timing and link match the digest, it is new injury news ahead of Bournemouth, and layout and length are fine.
-    -> 🩹 Arsenal v Bournemouth injury news (Sunday, 2pm KO)
-
-• Saka still out with the thigh injury from Bayern in October, a few weeks from returning to training
-• Zubimendi could miss out after returning to training this week
-
-(via football.london) https://www.football.london/arsenal-fc/news/arsenal-injury-news-bournemouth-zubimendi-35036496
-#Arsenal  (279 chars)
-
-[run total] 2 request(s), 0 searches, input=10,210 output=435 cache_read=0 cache_write=0 tokens -> about $0.02
-
-[autopost] X error, not posted (Injury news ahead of Arsenal vs Bournemouth): 403 Forbidden
-This account cannot create Posts longer than 280 characters. Shorten the text, or subscribe to X Premium to create longer Posts. A link counts as 23 characters and an emoji as 2.
-[done] posts today: 0/30, Claude spend today: ~$0.03/4.00
-
-===== 2026-12-11 06:19 autopilot daily =====
-[run total] 1 request(s), 7 searches, input=105,633 output=3,987 cache_read=0 cache_write=0 tokens -> about $0.57
-
 [memory] 17 post(s) from the last week
 
 === WRITER DRAFTS ===
@@ -3033,3 +2998,39 @@ Sky Sports video: Timber is eager to win more with Arsenal after renewing his co
 
 [autopost] posted: https://x.com/GunnerFanNews/status/2133639815727853980
 [done] posts today: 5/30, Claude spend today: ~$0.95/4.00
+
+===== 2026-12-17 19:20 autopilot watch =====
+[x_reader] read 1 post(s), 1 account(s) -> $0.015
+[x_reader] 1 new source post(s) on X
+[watcher] 1 new headline(s)
+[run total] 1 request(s), 0 searches, input=4,136 output=129 cache_read=0 cache_write=0 tokens -> about $0.00
+
+[triage] 3/5 🚨 RB Leipzig director Schafer announces Antonio Nusa will not leave the club in January.  “We will keep Antonio at RB Leipzig beyond the winter transfer window. We need him and the plan is clear”, tol  - Credible club-side statement from Leipzig director directly affects Arsenal's Nusa pursuit; new information beyond prior rumour posts, though only relayed via a reporter's X post.
+
+[news] 3/5 RB Leipzig director Schafer says Antonio Nusa will not leave in January
+[memory] 61 post(s) from the last week
+
+=== WRITER DRAFTS ===
+
+[1] (confirmed, 256 chars) 🚨 RB Leipzig say Antonio Nusa is staying in January
+
+Director Schafer told Sky Sport DE: "We will keep Antonio at RB Leipzig beyond the winter transfer window. We need him and the plan is clear"
+
+(via @FabrizioRomano on X) https://x.com/FabrizioRomano/status/2133643171162972258
+#Arsenal
+
+
+=== EDITOR REVIEW ===
+
+[1] APPROVE: Quote matches the digest exactly, Schafer, Sky Sport DE and Romano are correctly credited, the link is exact, and it is a new development on Nusa that is under 280 characters.
+    -> 🚨 RB Leipzig say Antonio Nusa is staying in January
+
+Director Schafer told Sky Sport DE: "We will keep Antonio at RB Leipzig beyond the winter transfer window. We need him and the plan is clear"
+
+(via @FabrizioRomano on X) https://x.com/FabrizioRomano/status/2133643171162972258
+#Arsenal  (256 chars)
+
+[run total] 2 request(s), 0 searches, input=25,485 output=444 cache_read=0 cache_write=0 tokens -> about $0.06
+
+[autopost] posted: https://x.com/GunnerFanNews/status/2133643544308895813
+[done] posts today: 6/30, Claude spend today: ~$1.02/4.00
