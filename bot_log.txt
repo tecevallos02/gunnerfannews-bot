@@ -1,57 +1,3 @@
-After the Champions League loss to Real Madrid, which extended the winless run to six games.
-
-(via BBC Sport) https://www.bbc.co.uk/sport/football/videos/cxyvd0q1zvz1o?at_medium=RSS&at_campaign=rss
-#Arsenal
-
-
-=== EDITOR REVIEW ===
-
-[1] FIX: The quote and six-game run are supported, but the score is omitted and the loss is in the article text as 4-2, which conflicts with the 2-4 result already posted; the draft avoids stating a score, so only the layout and attribution need tightening.
-    -> 🎥 Arteta: Arsenal must "improve immediately"
-
-Arteta after the Champions League loss to Real Madrid, which extended Arsenal's winless run to six games.
-
-(via BBC Sport) https://www.bbc.co.uk/sport/football/videos/cxyvd0q1zvz1o?at_medium=RSS&at_campaign=rss
-#Arsenal  (202 chars)
-
-[run total] 2 request(s), 0 searches, input=10,127 output=439 cache_read=0 cache_write=0 tokens -> about $0.02
-
-[autopost] posted: https://x.com/GunnerFanNews/status/2130991048872579276
-[done] posts today: 8/30, Claude spend today: ~$0.61/4.00
-
-===== 2026-12-10 12:15 autopilot watch =====
-[x_reader] 0 new source post(s) on X
-[watcher] 1 new headline(s)
-[run total] 1 request(s), 0 searches, input=4,025 output=143 cache_read=0 cache_write=0 tokens -> about $0.00
-
-[triage] 1/5 Mourinho couldn't help himself!  - Banter/gossip about Mourinho's gaffe involving a past Arsenal reference; not really Arsenal news and refers to an old match, not a worthwhile current Arsenal story.
-[watcher] nothing big enough for a breaking post.
-[done] posts today: 8/30, Claude spend today: ~$0.61/4.00
-
-===== 2026-12-10 12:55 autopilot watch =====
-[x_reader] 0 new source post(s) on X
-[watcher] 1 new headline(s)
-[run total] 1 request(s), 0 searches, input=4,035 output=118 cache_read=0 cache_write=0 tokens -> about $0.00
-
-[triage] 3/5 Viktor Gyokeres issues brutally honest verdict on Arsenal's worst run in seven years  - Player quotes on the winless run are notable and distinct from the Arteta press conference posts; no existing post covers Gyokeres's comments.
-
-[news] 3/5 Viktor Gyokeres brutally honest verdict on Arsenal's worst run in seven years
-[memory] 16 post(s) from the last week
-
-=== WRITER DRAFTS ===
-
-[1] (reaction, 241 chars) 🗣️ Gyökeres on Arsenal's winless run: "It's no point to stress about things."
-
-The striker says they could have won a few of the draws, with Bournemouth up on Sunday: "a game to win."
-
-(via football.london) https://www.football.london/arsenal-fc/news/viktor-gyokeres-champions-league-arsenal-35036867
-#Arsenal
-
-
-=== EDITOR REVIEW ===
-
-[1] FIX: Quotes match the article, but the quote punctuation is cut off and the post lacks a date for when Gyökeres spoke; the quote "a game to win" is actually "a game to win" within a longer sentence, so wording is kept, and the source should be credited as football.london with Gyökeres's quote attributed correctly.
-    -> 🗣️ Gyokeres on Arsenal's winless run: "It's no point to stress about things."
 
 The striker says they "could have easily won a few of those", with Bournemouth up on Sunday: "a game to win."
 
@@ -3051,4 +2997,13 @@ But Leipzig don't want to sell and have no financial need to
 [autopost] posted: https://x.com/GunnerFanNews/status/2133548232987079073
 [x_reader] 0 new source post(s) on X
 [watcher] 0 new headline(s)
+[done] posts today: 4/30, Claude spend today: ~$0.89/4.00
+
+===== 2026-12-17 13:20 autopilot watch =====
+[x_reader] 0 new source post(s) on X
+[watcher] 1 new headline(s)
+[run total] 1 request(s), 0 searches, input=3,884 output=93 cache_read=0 cache_write=0 tokens -> about $0.00
+
+[triage] 2/5 Manchester United XI vs Arsenal: Confirmed team news, predicted lineup, injury latest for Premier League  - Predicted line-ups are filler per the scale, and the account posts its own line-up posts.
+[watcher] nothing big enough for a breaking post.
 [done] posts today: 4/30, Claude spend today: ~$0.89/4.00
