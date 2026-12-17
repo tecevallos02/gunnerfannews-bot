@@ -1,15 +1,6 @@
 [watcher] nothing big enough for a breaking post.
 [done] posts today: 9/30, Claude spend today: ~$0.66/4.00
 
-===== 2026-12-10 19:10 autopilot watch =====
-[x_reader] 0 new source post(s) on X
-[watcher] 1 new headline(s)
-[run total] 1 request(s), 0 searches, input=4,211 output=108 cache_read=0 cache_write=0 tokens -> about $0.00
-
-[triage] 1/5 PL Predictions: How will your team fare this weekend?  - Generic predictions column with no new facts about Arsenal; filler at best, closer to clickbait/generic preview.
-[watcher] nothing big enough for a breaking post.
-[done] posts today: 9/30, Claude spend today: ~$0.66/4.00
-
 ===== 2026-12-11 06:05 autopilot watch =====
 [x_reader] 0 new source post(s) on X
 [watcher] 1 new headline(s)
@@ -3005,5 +2996,14 @@ But Leipzig don't want to sell and have no financial need to
 [run total] 1 request(s), 0 searches, input=3,902 output=102 cache_read=0 cache_write=0 tokens -> about $0.00
 
 [triage] 2/5 PL Predictions: How will your team fare this weekend?  - Generic predictions column across the league, not Arsenal-specific news with new facts; filler at most.
+[watcher] nothing big enough for a breaking post.
+[done] posts today: 4/30, Claude spend today: ~$0.89/4.00
+
+===== 2026-12-17 17:30 autopilot watch =====
+[x_reader] 0 new source post(s) on X
+[watcher] 1 new headline(s)
+[run total] 1 request(s), 0 searches, input=3,842 output=147 cache_read=0 cache_write=0 tokens -> about $0.00
+
+[triage] 2/5 Fernandes sums up Man Utd's shot problem as White unlocks Arsenal  - Appears to be a post-match-style piece about a different match (Man Utd comments on Arsenal game) with no new Arsenal-specific facts; not a major story and no injury, quote from Arteta, or confirmed news, so filler-level.
 [watcher] nothing big enough for a breaking post.
 [done] posts today: 4/30, Claude spend today: ~$0.89/4.00
