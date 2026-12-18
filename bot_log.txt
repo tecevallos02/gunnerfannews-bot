@@ -1,12 +1,3 @@
-
-[triage] 1/5 Premier League sides are falling short in the Champions League  - Generic league-wide story, not really about Arsenal specifically; only tangential.
-[triage] 2/5 Arsenal XI vs Bournemouth: Confirmed team news, predicted lineup, injury latest for Premier League  - Predicted line-up and preview content is filler; confirmed XI would be a team news post, but this is a preview with the lineup headline, and the account posts its own line-up posts.
-[watcher] nothing big enough for a breaking post.
-[done] posts today: 3/30, Claude spend today: ~$0.77/4.00
-
-===== 2026-12-11 12:45 autopilot watch =====
-[x_reader] 0 new source post(s) on X
-[watcher] 1 new headline(s)
 [run total] 1 request(s), 0 searches, input=4,780 output=122 cache_read=0 cache_write=0 tokens -> about $0.00
 
 [triage] 1/5 Arsenal discover Alex Baena asking price as transfer shortlist is ‘revealed’  - Recycled transfer rumour/clickbait-style headline from Evening Standard with no concrete new confirmed facts; low credibility and not a credible reporter report.
@@ -3005,5 +2996,14 @@ This account cannot create Posts longer than 280 characters. Shorten the text, o
 [run total] 1 request(s), 0 searches, input=3,193 output=147 cache_read=0 cache_write=0 tokens -> about $0.00
 
 [triage] 2/5 Thierry Henry issues Mauricio Pochettino warning ahead of Arsenal vs Manchester United  - Legend comment about Arsenal could be worth a post, but the headline is vague and the item is a teaser with little detail; it concerns a non-Arsenal manager angle and no new facts are given, so rated as filler.
+[watcher] nothing big enough for a breaking post.
+[done] posts today: 0/30, Claude spend today: ~$0.06/4.00
+
+===== 2026-12-18 11:00 autopilot watch =====
+[x_reader] 0 new source post(s) on X
+[watcher] 1 new headline(s)
+[run total] 1 request(s), 0 searches, input=3,213 output=101 cache_read=0 cache_write=0 tokens -> about $0.00
+
+[triage] 2/5 'You might think I'm crazy' - Arsenal v Man Utd predictions  - Fan predictions piece from BBC Sport; generic preview with no new facts, filler at best.
 [watcher] nothing big enough for a breaking post.
 [done] posts today: 0/30, Claude spend today: ~$0.06/4.00
