@@ -1,12 +1,3 @@
-7pm KO, live on Sky Sports
-Melissa Clarke-Reed's first game as interim boss
-"as of right now, it's for these three games"
-
-(via Sky Sports) https://www.skysports.com/football/news/13622411/arsenal-dust-has-settled-on-renee-slegers-departure-from-the-emirates-but-the-same-problems-remain
-#Arsenal #AWFC  (221 chars)
-
-[3] FIX: The rumour is labelled and sourced correctly, but the link was missing '/football' and has been replaced with the exact digest URL.
-    -> RUMOUR: Arsenal have ended their pursuit of Vinícius Júnior
 
 The Athletic (via Sky's Paper Talk) says Arsenal will look for a different left winger in January.
 
@@ -3007,3 +2998,43 @@ Director Schafer told Sky Sport DE: "We will keep Antonio at RB Leipzig beyond t
 [triage] 2/5 (covered) RB Leipzig's 'worst season in five years' has given Arsenal another Antonio Nusa transfer problem  - Nusa transfer story already posted via Ornstein and Schafer items; this is a rehash with no genuinely new fact.
 [watcher] nothing big enough for a breaking post.
 [done] posts today: 0/30, Claude spend today: ~$0.00/4.00
+
+===== 2026-12-18 06:00 autopilot watch =====
+[x_reader] 0 new source post(s) on X
+[watcher] 1 new headline(s)
+[run total] 1 request(s), 0 searches, input=3,186 output=125 cache_read=0 cache_write=0 tokens -> about $0.00
+
+[triage] 3/5 The five players set to miss Arsenal vs Man Utd as Mikel Arteta gets welcome news  - Team news and injury/availability update for Sunday's match; notable and not yet posted, though it overlaps partly with the Saka and Zubimendi injury update already posted.
+
+[news] 3/5 Five players set to miss Arsenal vs Man Utd, Arteta gets welcome news
+[memory] 53 post(s) from the last week
+
+=== WRITER DRAFTS ===
+
+[1] (fixture, 268 chars) 🩹 Arsenal team news v Man Utd (Sun)
+
+• Zubimendi expected back, likely among the subs
+• Saka definitely out, but Arteta is hopeful of a return later this month
+• Man Utd without Baleba, Ugarte, Yoro and Sesko
+
+(via football.london) https://www.football.london/arsenal-fc/news/arsenal-injury-news-man-utd-35067816
+#Arsenal
+
+
+=== EDITOR REVIEW ===
+
+[1] FIX: Facts match the digest, but the Zubimendi/Saka updates were already posted on 17 Dec and Arteta's Saka quote was used earlier; the new part is the confirmed Man Utd absentees, and Saka's "later this month" is the article's wording; I tightened the layout and kept it accurate, noting Man Utd absentees are 'expected'. [code: shortened from 283 chars]
+    -> 🩹 Arsenal team news v Man Utd (Sun)
+
+• Zubimendi expected back, likely among subs
+• Saka definitely out, but Arteta hopeful of a return later this month
+• Man Utd expected to be without Baleba, Ugarte, Yoro and Sesko
+
+(via football.london) https://www.football.london/arsenal-fc/news/arsenal-injury-news-man-utd-35067816
+#Arsenal  (276 chars)
+
+[run total] 2 request(s), 0 searches, input=24,365 output=703 cache_read=0 cache_write=0 tokens -> about $0.06
+
+[autopost] X error, not posted (Arsenal injury news ahead of Man Utd: Zubimendi expected back, Saka out): 403 Forbidden
+This account cannot create Posts longer than 280 characters. Shorten the text, or subscribe to X Premium to create longer Posts. A link counts as 23 characters and an emoji as 2.
+[done] posts today: 0/30, Claude spend today: ~$0.06/4.00
