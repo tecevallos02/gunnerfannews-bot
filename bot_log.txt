@@ -1,50 +1,3 @@
-
-[1] APPROVE: All facts (six games without a win, Bournemouth at Emirates, Rose replacing Iraola) and the link match the digest, and the layout and credit are fine.
-    -> 🎙️ Arteta's pre-Bournemouth press conference is under way
-
-Arsenal are six games without a win and host Bournemouth at the Emirates. Marco Rose now leads the Cherries after Iraola's exit.
-
-(via football.london) https://www.football.london/arsenal-fc/news/arsenal-press-conference-live-mikel-35040771
-#Arsenal  (245 chars)
-
-[run total] 2 request(s), 0 searches, input=11,173 output=411 cache_read=0 cache_write=0 tokens -> about $0.03
-
-[autopost] posted: https://x.com/GunnerFanNews/status/2131373649110479285
-[done] posts today: 4/30, Claude spend today: ~$0.80/4.00
-
-===== 2026-12-11 13:45 autopilot watch =====
-[x_reader] 0 new source post(s) on X
-[watcher] 1 new headline(s)
-[run total] 1 request(s), 0 searches, input=4,976 output=123 cache_read=0 cache_write=0 tokens -> about $0.00
-
-[triage] 3/5 Arsenal boss Mikel Arteta issues Bukayo Saka update and answers Antonio Nusa transfer question  - Press conference quotes on Saka injury update and transfer question are notable and on a different topic from the already-posted live blog; Saka return update is new detail.
-
-[news] 3/5 Arteta issues Saka update and answers Nusa transfer question at pre-Bournemouth press conference
-[memory] 21 post(s) from the last week
-
-=== WRITER DRAFTS ===
-
-[1] (confirmed, 266 chars) 🗣️ Arteta on Saka's return: "He is doing really well, I think he is a week or 10 days before he starts with the team to train."
-
-Arteta also says Zubimendi is expected to be available v Bournemouth on Sunday.
-
-(via football.london) https://www.football.london/arsenal-fc/news/bukayo-saka-injury-antonio-nusa-35043474
-#Arsenal
-
-
-=== EDITOR REVIEW ===
-
-[1] REJECT: too long (286 chars)
-
-[run total] 2 request(s), 0 searches, input=13,981 output=630 cache_read=0 cache_write=0 tokens -> about $0.03
-
-[done] posts today: 4/30, Claude spend today: ~$0.84/4.00
-
-===== 2026-12-11 13:50 autopilot watch =====
-[x_reader] 0 new source post(s) on X
-[watcher] 1 new headline(s)
-[run total] 1 request(s), 0 searches, input=4,960 output=156 cache_read=0 cache_write=0 tokens -> about $0.00
-
 [triage] 3/5 Arsenal: Mikel Arteta issues encouraging Bukayo Saka injury update ahead of Bournemouth clash  - Injury/fitness update from manager's pre-match press conference; new detail on Saka beyond the earlier arsenal.com injury update (Saka still out, no date), so worth a post, though it overlaps with the existing Saka injury post and the pre-Bournemouth presser live post.
 
 [news] 3/5 Arteta encouraging Saka injury update ahead of Bournemouth
@@ -3045,3 +2998,23 @@ United sit joint bottom after losing at Crystal Palace.
 
 [autopost] posted: https://x.com/GunnerFanNews/status/2133910520310686089
 [done] posts today: 1/30, Claude spend today: ~$0.72/4.00
+
+===== 2026-12-18 13:45 autopilot watch =====
+[x_reader] 0 new source post(s) on X
+[watcher] 1 new headline(s)
+[run total] 1 request(s), 0 searches, input=3,401 output=155 cache_read=0 cache_write=0 tokens -> about $0.00
+
+[triage] 4/5 Mikel Arteta drops Martin Odegaard contract bombshell and issues Bukayo Saka injury update  - Odegaard contract news from Arteta's pre-match press conference is a new topic (contract, not just injury), and a Saka injury update is a distinct angle; the already-posted pre-Man United press conference item is a fixture post, so this adds genuinely new substance.
+
+[news] 4/5 Arteta drops Odegaard contract bombshell and Saka injury update (football.london)
+[run total] 1 request(s), 4 searches, input=93,826 output=3,242 cache_read=0 cache_write=0 tokens -> about $0.48
+
+[memory] 54 post(s) from the last week
+
+=== WRITER DRAFTS ===
+
+(no drafts - nothing new worth posting today)
+
+[run total] 1 request(s), 0 searches, input=15,614 output=174 cache_read=0 cache_write=0 tokens -> about $0.07
+
+[done] posts today: 1/30, Claude spend today: ~$1.27/4.00
