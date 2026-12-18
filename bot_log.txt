@@ -1,12 +1,3 @@
-[1] (fixture, 245 chars) 🎙️ Arteta's pre-Bournemouth press conference is under way
-
-Arsenal are six games without a win and host Bournemouth at the Emirates. Marco Rose now leads the Cherries after Iraola's exit.
-
-(via football.london) https://www.football.london/arsenal-fc/news/arsenal-press-conference-live-mikel-35040771
-#Arsenal
-
-
-=== EDITOR REVIEW ===
 
 [1] APPROVE: All facts (six games without a win, Bournemouth at Emirates, Rose replacing Iraola) and the link match the digest, and the layout and credit are fine.
     -> 🎙️ Arteta's pre-Bournemouth press conference is under way
@@ -3007,3 +2998,50 @@ This account cannot create Posts longer than 280 characters. Shorten the text, o
 [triage] 1/5 (covered) Arsenal given new transfer option by second bombshell interview after Antonio Nusa claim  - Recycled Nusa rumour already covered by Ornstein and Schafer posts; clickbait-style framing with no new facts.
 [watcher] nothing big enough for a breaking post.
 [done] posts today: 0/30, Claude spend today: ~$0.06/4.00
+
+===== 2026-12-18 13:00 autopilot watch =====
+[run total] 1 request(s), 6 searches, input=100,679 output=3,566 cache_read=0 cache_write=0 tokens -> about $0.53
+
+[memory] 53 post(s) from the last week
+
+=== WRITER DRAFTS ===
+
+(no drafts - nothing new worth posting today)
+
+[run total] 1 request(s), 0 searches, input=16,637 output=485 cache_read=0 cache_write=0 tokens -> about $0.08
+
+[x_reader] 0 new source post(s) on X
+[watcher] 1 new headline(s)
+[run total] 1 request(s), 0 searches, input=3,223 output=150 cache_read=0 cache_write=0 tokens -> about $0.00
+
+[triage] 3/5 Arsenal press conference LIVE: Mikel Arteta on Manchester United, Saka return and Pochettino  - Arteta pre-match press conference with notable topics (Saka return, Pochettino) is worth a post; not yet covered by already_posted, though Saka return partly overlaps the injury update, the press conference itself is a distinct angle.
+
+[news] 3/5 Arsenal press conference LIVE: Arteta on Manchester United, Saka return and Pochettino
+[memory] 53 post(s) from the last week
+
+=== WRITER DRAFTS ===
+
+[1] (fixture, 285 chars) 🎙️ Arteta's pre-Man United press conference is under way
+
+Saka's return and Pochettino's United are the big topics. Arsenal come in off the 4-1 win over Bournemouth, while United sit joint bottom after losing at Crystal Palace.
+
+(via football.london) https://www.football.london/arsenal-fc/news/arsenal-press-conference-live-mikel-35073115
+#Arsenal
+
+
+=== EDITOR REVIEW ===
+
+[1] FIX: Facts match the digest, but 'is under way' is unsupported (the live blog only says Arteta faces the media) and the post is too long a paragraph; trimmed wording and fixed layout.
+    -> 🎙️ Arteta's pre-Man United press conference
+
+Saka's return and Pochettino's United are the big topics.
+Arsenal come in off the 4-1 win over Bournemouth.
+United sit joint bottom after losing at Crystal Palace.
+
+(via football.london) https://www.football.london/arsenal-fc/news/arsenal-press-conference-live-mikel-35073115
+#Arsenal  (266 chars)
+
+[run total] 2 request(s), 0 searches, input=23,198 output=442 cache_read=0 cache_write=0 tokens -> about $0.05
+
+[autopost] posted: https://x.com/GunnerFanNews/status/2133910520310686089
+[done] posts today: 1/30, Claude spend today: ~$0.72/4.00
