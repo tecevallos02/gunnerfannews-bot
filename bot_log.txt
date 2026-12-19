@@ -1,39 +1,3 @@
-[run total] 1 request(s), 2 searches, input=88,440 output=4,627 cache_read=0 cache_write=0 tokens -> about $0.47
-
-[memory] 27 post(s) from the last week
-
-=== WRITER DRAFTS ===
-
-[1] (fixture, 258 chars) ⚽ TODAY: Arsenal v Bournemouth
-
-Premier League · Emirates · 2pm UK / 9am ET
-Top of the table but six games without a win
-Zubimendi could return, Saka still out
-Cherries won their last two visits here
-
-(via arsenal.com) https://www.arsenal.com/news/preview-arsenal-v-bournemouth-adIcP1V5i97u
-#Arsenal #COYG
-
-
-=== EDITOR REVIEW ===
-
-[1] APPROVE: Every fact matches the arsenal.com preview, 'TODAY' is right for a 2pm kick-off today, the link supports the post, the layout is clean and it is about 258 characters.
-    -> ⚽ TODAY: Arsenal v Bournemouth
-
-Premier League · Emirates · 2pm UK / 9am ET
-Top of the table but six games without a win
-Zubimendi could return, Saka still out
-Cherries won their last two visits here
-
-(via arsenal.com) https://www.arsenal.com/news/preview-arsenal-v-bournemouth-adIcP1V5i97u
-#Arsenal #COYG  (258 chars)
-
-[run total] 2 request(s), 0 searches, input=19,923 output=1,367 cache_read=0 cache_write=0 tokens -> about $0.11
-
-[autopost] posted: https://x.com/GunnerFanNews/status/2132068441104547914
-[x_reader] 0 new source post(s) on X
-[watcher] 0 new headline(s)
-[done] posts today: 1/30, Claude spend today: ~$0.57/4.00
 
 ===== 2026-12-13 11:35 autopilot watch =====
 [matchday] AFC Bournemouth at Arsenal (Premier League) KO 2pm UK / 9am ET
@@ -3034,3 +2998,13 @@ Henry was speaking to Betway
 
 [autopost] posted: https://x.com/GunnerFanNews/status/2134289071258411349
 [done] posts today: 4/30, Claude spend today: ~$0.92/4.00
+
+===== 2026-12-19 16:35 autopilot watch =====
+[x_reader] read 1 post(s), 1 account(s) -> $0.015
+[x_reader] 1 new source post(s) on X
+[watcher] 1 new headline(s)
+[run total] 1 request(s), 0 searches, input=4,269 output=89 cache_read=0 cache_write=0 tokens -> about $0.00
+
+[triage] 1/5 🤖🇳🇴 Erling Haaland has scored against every single Premier League club he has faced — total 26. 🌪️  ✅ West Ham United ✅ Newcastle United ✅ Crystal Palace ✅ Nottingham Forest ✅ Aston Villa ✅ Wolverhamp  - Not about Arsenal; other club stat, not relevant to the account's Arsenal focus
+[watcher] nothing big enough for a breaking post.
+[done] posts today: 4/30, Claude spend today: ~$0.94/4.00
