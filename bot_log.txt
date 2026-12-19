@@ -1,32 +1,3 @@
-[x_reader] 0 new source post(s) on X
-[watcher] 0 new headline(s)
-[done] posts today: 3/30, Claude spend today: ~$0.77/4.00
-
-===== 2026-12-12 13:15 autopilot watch =====
-[x_reader] read 1 post(s), 1 account(s) -> $0.015
-[x_reader] 1 new source post(s) on X
-[watcher] 1 new headline(s)
-[run total] 1 request(s), 0 searches, input=4,922 output=98 cache_read=0 cache_write=0 tokens -> about $0.00
-
-[triage] 1/5 🚨⚪️ José Mourinho on Vinícius Jr: “He will play tomorrow, not because I want to do him a favor, but because he deserves it. He didn't play against Arsenal because the match didn't call for any substit  - Not about Arsenal; other club's manager quote about his player, only tangentially linked to Arsenal.
-[watcher] nothing big enough for a breaking post.
-[done] posts today: 3/30, Claude spend today: ~$0.79/4.00
-
-===== 2026-12-12 17:45 autopilot watch =====
-[x_reader] 0 new source post(s) on X
-[watcher] 1 new headline(s)
-[run total] 1 request(s), 0 searches, input=4,835 output=104 cache_read=0 cache_write=0 tokens -> about $0.00
-
-[triage] 1/5 Alex Scott has told Mikel Arteta not what he wanted to hear ahead of Arsenal vs Bournemouth  - Clickbait-style preview comment from a Bournemouth-side pundit with no new Arsenal facts; filler at best.
-[watcher] nothing big enough for a breaking post.
-[done] posts today: 3/30, Claude spend today: ~$0.79/4.00
-
-===== 2026-12-12 19:00 autopilot watch =====
-[x_reader] read 1 post(s), 1 account(s) -> $0.015
-[x_reader] 1 new source post(s) on X
-[watcher] 1 new headline(s)
-[run total] 1 request(s), 0 searches, input=4,997 output=126 cache_read=0 cache_write=0 tokens -> about $0.00
-
 [triage] 1/5 🤖🇳🇴 5 goals in his last 5 games for Erling Haaland:  ⚽️ vs Chelsea  ⚽️ vs Barcelona  ⚽️ vs Brentford  ⚽️ vs Leeds  ⚽️ vs Arsenal https://t.co/bch4svFDr4  - Stat mostly about Haaland and Man City, not really Arsenal; a notable stat only tangentially involving Arsenal, rated as filler-level clickbait-ish stat recycle.
 [watcher] nothing big enough for a breaking post.
 [done] posts today: 3/30, Claude spend today: ~$0.80/4.00
@@ -3027,3 +2998,65 @@ Leipzig reportedly consider him untouchable in January, but may listen to offers
 [run total] 2 request(s), 0 searches, input=24,811 output=698 cache_read=0 cache_write=0 tokens -> about $0.06
 
 [done] posts today: 1/30, Claude spend today: ~$0.12/4.00
+
+===== 2026-12-19 13:00 autopilot watch =====
+[run total] 1 request(s), 7 searches, input=96,870 output=4,521 cache_read=0 cache_write=0 tokens -> about $0.55
+
+[memory] 52 post(s) from the last week
+
+=== WRITER DRAFTS ===
+
+[1] (confirmed, 237 chars) ✅ OFFICIAL: Nick Cushing is Arsenal Women's new head coach
+
+Joins from Denver Summit, signed until the end of 2028/29
+Takes charge after the winter break, replacing Renée Slegers
+
+(via arsenal.com) https://arsenal.com/news/nick-cushing-appointed-arsenal-women-head-coach-abCBG9C5mLjq
+#Arsenal #AWFC
+
+[2] (fixture, 164 chars) ⚽ TOMORROW: Arsenal v Man United
+
+Premier League · Emirates · Sunday 4.30pm UK
+Moved from Saturday for TV
+
+(via arsenal.com) https://www.arsenal.com/news/four-premier-league-games-in-december-rearranged-aEZa13B0GnMw
+#Arsenal #COYG
+
+[3] (rumour, 235 chars) RUMOUR: Arsenal turn to a five-man winger shortlist after Nusa blow 👀
+
+The Daily Mirror says Leipzig quoted €120m and won't sell in January
+Names: Ezzalzouli, Kroupi, Kofane, Cissè, Varela
+
+(via ESPN) https://www.espn.co.uk/football/story/_/id/50816453/transfer-rumors-news-arsenal-winger-shortlist-nusa
+#Arsenal
+
+
+=== EDITOR REVIEW ===
+
+[1] APPROVE: Official club confirmation is a genuinely new development after the earlier rumour post, and every detail matches the arsenal.com item.
+    -> ✅ OFFICIAL: Nick Cushing is Arsenal Women's new head coach
+
+Joins from Denver Summit, signed until the end of 2028/29
+Takes charge after the winter break, replacing Renée Slegers
+
+(via arsenal.com) https://arsenal.com/news/nick-cushing-appointed-arsenal-women-head-coach-abCBG9C5mLjq
+#Arsenal #AWFC  (237 chars)
+
+[2] REJECT: It repeats the 15 Dec post (Sunday, 4.30pm, Emirates, moved for TV) and adds nothing new.
+
+[3] APPROVE: The five-man shortlist and the €120m quote are new, the post is correctly labelled as a rumour with the Mirror named, and it matches the ESPN roundup.
+    -> RUMOUR: Arsenal turn to a five-man winger shortlist after Nusa blow 👀
+
+The Daily Mirror says Leipzig quoted €120m and won't sell in January
+Names: Ezzalzouli, Kroupi, Kofane, Cissè, Varela
+
+(via ESPN) https://www.espn.co.uk/football/story/_/id/50816453/transfer-rumors-news-arsenal-winger-shortlist-nusa
+#Arsenal  (235 chars)
+
+[run total] 2 request(s), 0 searches, input=34,998 output=2,771 cache_read=0 cache_write=0 tokens -> about $0.20
+
+[autopost] posted: https://x.com/GunnerFanNews/status/2134272989034398105
+[autopost] posted: https://x.com/GunnerFanNews/status/2134272989940318472
+[x_reader] 0 new source post(s) on X
+[watcher] 0 new headline(s)
+[done] posts today: 3/30, Claude spend today: ~$0.86/4.00
