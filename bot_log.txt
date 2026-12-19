@@ -1,12 +1,3 @@
-=== WRITER DRAFTS ===
-
-[1] (confirmed, 220 chars) 🚨 FT: Everton 1-4 Arsenal Women
-
-A win in Clarke-Reed's first game as interim boss
-⚽ Hinds, Russo x2, Foord
-Arsenal stay 6th, five points behind 4th-placed Spurs
-
-(via Sky Sports) https://skysports.com/football/news/13622624/everton-1-4-arsenal-the-gunners-dominate-in-first-wsl-game-since-renee-slegers-sacking
 #Arsenal #AWFC
 
 [2] (fixture, 246 chars) ⚽ TOMORROW: Arsenal v Bournemouth
@@ -3005,5 +2996,15 @@ Not yet confirmed by the club
 [run total] 1 request(s), 0 searches, input=3,405 output=158 cache_read=0 cache_write=0 tokens -> about $0.00
 
 [triage] 2/5 Transfer news LIVE: Arsenal plot £67m bid; Alvarez wants Chelsea; new Man Utd target; Liverpool latest  - Generic multi-club live blog; the Arsenal £67m bid is a vague, unsourced headline with no clear reporter or detail, so it is at most filler-level and not a standalone Arsenal story.
+[watcher] nothing big enough for a breaking post.
+[done] posts today: 0/30, Claude spend today: ~$0.00/4.00
+
+===== 2026-12-19 09:10 autopilot watch =====
+[x_reader] 0 new source post(s) on X
+[watcher] 2 new headline(s)
+[run total] 1 request(s), 0 searches, input=3,477 output=183 cache_read=0 cache_write=0 tokens -> about $0.00
+
+[triage] 2/5 Arsenal XI vs Manchester United: Predicted lineup, confirmed team news, injury latest for Premier League  - Predicted line-ups are filler per the desk guidelines; team news is only generic here, and the account posts its own line-up.
+[triage] 2/5 Manchester United XI vs Arsenal: Predicted lineup, confirmed team news, injury latest for Premier League  - Opposition predicted line-up is filler and about another club's selection; generic preview content.
 [watcher] nothing big enough for a breaking post.
 [done] posts today: 0/30, Claude spend today: ~$0.00/4.00
