@@ -1,42 +1,3 @@
-
-Live coverage after Arsenal's strong win, which gives them back control in the title race
-Two of the midfield three scored, and Guimarães' box presence was key to the third goal
-
-(via football.london) https://www.football.london/arsenal-fc/news/arsenal-press-conference-live-mikel-35049525
-#Arsenal
-
-
-=== EDITOR REVIEW ===
-
-[1] FIX: Facts match the digest, but 'give them back control' and 'Guimarães' box presence' are the outlet's own opinion/framing, so attribute them to football.london; also 'Bruno Guimaraes' spelling and 'is under way' is unconfirmed, so reword to 'live coverage' only.
-    -> 🎙️ Arteta's post-Bournemouth press conference: live coverage
-
-football.london says the win gives Arsenal back control in the title race
-Two of the midfield three scored, with Guimarães' box presence key to the third goal
-
-(via football.london) https://www.football.london/arsenal-fc/news/arsenal-press-conference-live-mikel-35049525
-#Arsenal  (278 chars)
-
-[run total] 2 request(s), 0 searches, input=18,198 output=468 cache_read=0 cache_write=0 tokens -> about $0.04
-
-[autopost] X error, not posted (Arteta post-Bournemouth press conference live): 403 Forbidden
-This account cannot create Posts longer than 280 characters. Shorten the text, or subscribe to X Premium to create longer Posts. A link counts as 23 characters and an emoji as 2.
-[done] posts today: 14/30, Claude spend today: ~$2.04/4.00
-
-===== 2026-12-13 16:15 autopilot watch =====
-[matchday] AFC Bournemouth at Arsenal (Premier League) KO 2pm UK / 9am ET
-[matchday] full time - waiting for fan reaction before the post-match thread
-[x_reader] 0 new source post(s) on X
-[watcher] 1 new headline(s)
-[run total] 1 request(s), 0 searches, input=5,567 output=102 cache_read=0 cache_write=0 tokens -> about $0.00
-
-[triage] 2/5 (covered) Odegaard double leads Arsenal to victory over Bournemouth  - Match result and Odegaard goals already posted; highlights add nothing new and are a repeat of the score.
-[watcher] nothing big enough for a breaking post.
-[done] posts today: 14/30, Claude spend today: ~$2.04/4.00
-
-===== 2026-12-13 16:35 autopilot watch =====
-[matchday] AFC Bournemouth at Arsenal (Premier League) KO 2pm UK / 9am ET
-[matchday] -> post-match thread
 [run total] 1 request(s), 3 searches, input=55,723 output=3,907 cache_read=0 cache_write=0 tokens -> about $0.33
 
 [x_reader] read 100 post(s), 0 account(s) -> $0.500
@@ -3037,3 +2998,67 @@ Football.london has live coverage, with the VAR call and the defensive errors am
 
 [autopost] posted: https://x.com/GunnerFanNews/status/2134721923762287080
 [done] posts today: 8/30, Claude spend today: ~$2.24/4.00
+
+===== 2026-12-20 19:05 autopilot watch =====
+[matchday] Manchester United at Arsenal (Premier League) KO 4:30pm UK / 11:30am ET
+[matchday] -> post-match thread
+[run total] 1 request(s), 2 searches, input=62,674 output=4,148 cache_read=0 cache_write=0 tokens -> about $0.35
+
+[x_reader] read 100 post(s), 0 account(s) -> $0.500
+[memory] 60 post(s) from the last week
+
+=== WRITER DRAFTS ===
+
+[1] (reaction, 251 chars) Fans' verdict: relieved, but rattled 😮‍💨
+
+Happy with the win, frustrated it got so tense after leading 3-1
+Talking points: Konsa's place, White v Timber, the penalty call, United bottom at Christmas
+
+(via NBC Sports) https://www.nbcsports.com/soccer/live/arsenal-vs-manchester-united-live-updates-score-goals-highlights-stats-2026-december-20
+#Arsenal
+
+[2] (reaction, 253 chars) 📊 Fans' best & worst
+
+Best: White, ahead of Tzolis, Hincapié & Havertz
+Worst: Konsa, slated for the stray pass behind Fernandes' second
+Also criticised: Madueke's missed tap-in, Gabriel's penalty
+
+(via Football Insider) https://footballinsider247.com/arsenal/ezri-konsa-awful-810-undroppable-quartet-get-510-arsenal-player-ratings-vs-man-united
+#Arsenal
+
+
+=== EDITOR REVIEW ===
+
+[1] APPROVE: The mood and talking points match the digest, opinions are framed as fans' views, the NBC link is credited correctly and the post is under the limit.
+    -> Fans' verdict: relieved, but rattled 😮‍💨
+
+Happy with the win, frustrated it got so tense after leading 3-1
+Talking points: Konsa's place, White v Timber, the penalty call, United bottom at Christmas
+
+(via NBC Sports) https://www.nbcsports.com/soccer/live/arsenal-vs-manchester-united-live-updates-score-goals-highlights-stats-2026-december-20
+#Arsenal  (251 chars)
+
+[2] FIX: The draft was accurate but gave no reason why fans picked White as best, so I added his two assists, which are in the digest.
+    -> 📊 Fans' best & worst
+
+Best: White, with two assists, ahead of Tzolis, Hincapié & Havertz
+Worst: Konsa, slated for the stray pass behind Fernandes' second
+Also criticised: Madueke's missed tap-in, Gabriel's penalty
+
+(via Football Insider) https://footballinsider247.com/arsenal/ezri-konsa-awful-810-undroppable-quartet-get-510-arsenal-player-ratings-vs-man-united
+#Arsenal  (271 chars)
+
+[run total] 2 request(s), 0 searches, input=53,687 output=2,803 cache_read=0 cache_write=0 tokens -> about $0.27
+
+[autopost] posted: https://x.com/GunnerFanNews/status/2134727193624244523
+[autopost] posted: https://x.com/GunnerFanNews/status/2134727194651877660
+[autopost] posted: https://x.com/GunnerFanNews/status/2134727195960504401
+[x_reader] read 1 post(s), 1 account(s) -> $0.015
+[x_reader] 1 new source post(s) on X
+[watcher] 2 new headline(s)
+[run total] 1 request(s), 0 searches, input=5,126 output=192 cache_read=0 cache_write=0 tokens -> about $0.00
+
+[triage] 1/5 'Relegation WON'T happen to Man Utd' - Keane reacts to Bruno's bold statement  - Other club's manager-adjacent banter about Man Utd relegation; not really about Arsenal and not a new Arsenal fact.
+[triage] 2/5 🚨 Mauricio Pochettino: "Our performance was very good”.  “In the second half, we dominated Arsenal, the Premier League champions”. https://t.co/HuNrsBFoUN  - Opposing manager's post-match comment about the match; it's a quote from the opposition, low relevance to Arsenal news and filler-level.
+[watcher] nothing big enough for a breaking post.
+[done] posts today: 11/30, Claude spend today: ~$3.38/4.00
