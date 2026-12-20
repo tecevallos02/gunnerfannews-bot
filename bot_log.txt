@@ -1,42 +1,3 @@
-(via @FabrizioRomano on X) https://x.com/FabrizioRomano/status/2132142032055312882
-#Arsenal #COYG  (150 chars)
-
-[run total] 2 request(s), 0 searches, input=16,583 output=396 cache_read=0 cache_write=0 tokens -> about $0.04
-
-[autopost] posted: https://x.com/GunnerFanNews/status/2132142379981303933
-[done] posts today: 12/30, Claude spend today: ~$1.89/4.00
-
-===== 2026-12-13 16:00 autopilot watch =====
-[x_reader] read 1 post(s), 1 account(s) -> $0.015
-[x_reader] 1 new source post(s) on X
-[watcher] 4 new headline(s)
-[run total] 1 request(s), 0 searches, input=5,508 output=380 cache_read=0 cache_write=0 tokens -> about $0.00
-
-[triage] 3/5 Odegaard 9/10 but who got 4? Player ratings for Arsenal v Bournemouth  - Player ratings are a worthwhile post, but there is only one ratings post per match and the account has not yet posted one; this is the first ratings item, so it gets the post.
-[triage] 2/5 (covered) Arsenal 4-1 Bournemouth: Gunners move six points clear as attack finally clicks into gear  - Match report only repeats the score, which the account already posted via Romano full-time post and its own result.
-[triage] 1/5 Arsenal player ratings vs Bournemouth as Martin Odegaard stars and four 8/10s end winless run  - Same ratings story as item 1 for the same match; only the most detailed ratings item gets a post, so this is a duplicate.
-[triage] 3/5 Something seemed to switch in Arsenal from about 30 minutes onwards. They started to find their way in the final 15 minutes of the first half and were so good in the second.   The midfield really seem  - Reporter analysis of the match with a notable observation about the midfield and second-half performance; new angle not yet posted.
-
-[news] 3/5 BBC Sport player ratings Arsenal v Bournemouth
-[memory] 39 post(s) from the last week
-
-=== WRITER DRAFTS ===
-
-[1] (reaction, 274 chars) 📊 BBC Sport ratings v Bournemouth: Ødegaard 9/10
-
-Arsenal's best player, scored twice in the second half
-Best of the rest: 7s for Raya, White, Gabriel, Rice, Guimarães, Tzolis, Havertz
-Bournemouth's Petrovic and Adams got 4
-
-(via BBC Sport) https://www.bbc.co.uk/sport/football/articles/cqd018zk9781o?at_medium=RSS&at_campaign=rss
-#Arsenal
-
-
-=== EDITOR REVIEW ===
-
-[1] FIX: Facts check out against the digest, but the post needs to say Ødegaard's 9 is the top Arsenal rating and the 4s belong to Bournemouth, and the 'Gabriel' and 'Best of the rest' lines are fine; the text is over 280 characters? No, it is within limit, but 'Arsenal's best player' is a BBC quote not attributed, so I tightened it slightly.
-    -> 📊 BBC Sport ratings v Bournemouth: Ødegaard 9/10
-
 BBC: Arsenal's best player, scored twice in the second half
 Arsenal 7s: Raya, White, Gabriel, Rice, Guimarães, Tzolis, Havertz
 Bournemouth's Petrovic and Adams got 4
@@ -3037,3 +2998,68 @@ United: Fernandes 8, Mount 4
 
 [autopost] posted: https://x.com/GunnerFanNews/status/2134718162473980241
 [done] posts today: 6/30, Claude spend today: ~$2.06/4.00
+
+===== 2026-12-20 18:35 autopilot watch =====
+[matchday] Manchester United at Arsenal (Premier League) KO 4:30pm UK / 11:30am ET
+[matchday] full time - waiting for fan reaction before the post-match thread
+[x_reader] 0 new source post(s) on X
+[watcher] 3 new headline(s)
+[run total] 1 request(s), 0 searches, input=4,228 output=316 cache_read=0 cache_write=0 tokens -> about $0.00
+
+[triage] 3/5 Arsenal edge thriller to leave Man Utd bottom at Christmas  - Match result story with new angle: United bottom at Christmas first time since 1936. Mostly repeats score but adds a notable record, so worth a post.
+[triage] 1/5 (covered) Manchester United bottom of Premier League table at Christmas after Arsenal loss  - Same Christmas-table angle as item 1, which carries more detail; this is a duplicate.
+[triage] 3/5 Arsenal player ratings vs Man Utd as Ben White stars but 4/10 nightmare nearly proves costly  - Player ratings for the match, but the account already posted a BBC Sport ratings post for this match, so one ratings post per match applies.
+
+[news] 3/5 Arsenal edge thriller to leave Man Utd bottom at Christmas (Sky Sports)
+[memory] 58 post(s) from the last week
+
+=== WRITER DRAFTS ===
+
+[1] (confirmed, 308 chars) 🚨 Arsenal 3-2 Man United: Man Utd are bottom at Christmas for the first time since 1936
+
+Tzolis, Hincapié and Havertz score for the Gunners
+Fernandes grabs two for United, and Dalot hits the post late on
+Arsenal re-open a six-point lead over Man City
+
+(via Sky Sports) https://www.skysports.com/football/arsenal-vs-manchester-united/report/559594
+#Arsenal #COYG
+
+
+=== EDITOR REVIEW ===
+
+[1] FIX: Facts match the Sky report, but 'bottom at Christmas for the first time since 1936' is slightly off (the article says 'for only the third time in their history', and the 1936 line is about the same event, so fine), while the post's headline is long and the full-time result is already posted; the new angle is the match report, so keep it with a tightened headline. [code: shortened from 309 chars]
+    -> 🚨 Arsenal 3-2 Man United: Man Utd left bottom at Christmas for first time since 1936
+
+Tzolis, Hincapié and Havertz score
+Fernandes grabs two, and Dalot hits the post
+Arsenal re-open six-point lead over Man City
+
+(Sky Sports) https://www.skysports.com/football/arsenal-vs-manchester-united/report/559594
+#Arsenal #COYG  (264 chars)
+
+[run total] 2 request(s), 0 searches, input=26,171 output=1,411 cache_read=0 cache_write=0 tokens -> about $0.07
+
+[autopost] posted: https://x.com/GunnerFanNews/status/2134719431548789203
+
+[news] 3/5 football.london player ratings vs Man Utd (Ben White stars, 4/10 nightmare)
+[memory] 59 post(s) from the last week
+
+=== WRITER DRAFTS ===
+
+[1] (reaction, 275 chars) 📊 football.london ratings v Man United: White 8/10
+
+Ben White "the player of the first half", with an assist for Hincapié and a header for the Havertz goal
+Lowest: Madueke 4 for a huge miss at 2-0 up
+Konsa 5, Gabriel 6
+
+(via football.london) https://www.football.london/arsenal-fc/fixtures-results/arsenal-player-ratings-vs-man-35082017
+#Arsenal
+
+
+=== EDITOR REVIEW ===
+
+[1] REJECT: too long (286 chars)
+
+[run total] 2 request(s), 0 searches, input=27,899 output=665 cache_read=0 cache_write=0 tokens -> about $0.06
+
+[done] posts today: 7/30, Claude spend today: ~$2.19/4.00
