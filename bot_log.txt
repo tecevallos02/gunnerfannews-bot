@@ -1,13 +1,3 @@
-[matchday] AFC Bournemouth at Arsenal (Premier League) KO 2pm UK / 9am ET
-[x_reader] 0 new source post(s) on X
-[watcher] 1 new headline(s)
-[run total] 1 request(s), 0 searches, input=6,101 output=164 cache_read=0 cache_write=0 tokens -> about $0.00
-
-[triage] 3/5 Mikel Arteta post match interview - Arsenal v Bournemouth  - Post-match interview from Arteta saying something notable is worth a post (importance 3), and it's a different angle from the pre-match press conference and fan verdicts already posted. The BBC item is only a headline, with no quotes visible, so it is not a duplicate of the already-posted content.
-
-[news] 3/5 Mikel Arteta post match interview - Arsenal v Bournemouth (BBC Sport)
-[memory] 44 post(s) from the last week
-
 === WRITER DRAFTS ===
 
 [1] (reaction, 249 chars) 🎥 Arteta reacts after Arsenal's 4-1 win over Bournemouth
@@ -3006,5 +2996,15 @@ Also criticised: Madueke's missed tap-in, Gabriel's penalty
 [run total] 1 request(s), 0 searches, input=4,907 output=94 cache_read=0 cache_write=0 tokens -> about $0.00
 
 [triage] 2/5 Arsenal survive after losing super strength as champions must address concerning theme  - Generic opinion column on the Man United match with no new facts, a filler-level analysis piece.
+[watcher] nothing big enough for a breaking post.
+[done] posts today: 11/30, Claude spend today: ~$3.39/4.00
+
+===== 2026-12-20 19:35 autopilot watch =====
+[safety] spend cap: $3.39 spent today, cap $4.00. Skipping.
+[x_reader] 0 new source post(s) on X
+[watcher] 1 new headline(s)
+[run total] 1 request(s), 0 searches, input=4,929 output=93 cache_read=0 cache_write=0 tokens -> about $0.00
+
+[triage] 1/5 'Cool your jets!' Micah & Keane's HEATED debate over Rashford!  - Clickbait banter about Man United's Rashford, not really about Arsenal.
 [watcher] nothing big enough for a breaking post.
 [done] posts today: 11/30, Claude spend today: ~$3.39/4.00
