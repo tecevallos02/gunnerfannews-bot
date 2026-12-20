@@ -1,15 +1,3 @@
-[memory] 36 post(s) from the last week
-
-=== WRITER DRAFTS ===
-
-[1] (confirmed, 186 chars) 🔄 SUBS: Arsenal make a double change v Bournemouth (72')
-
-↩️ Calafiori, Madueke off
-🔛 Hincapié, Dowman on
-Arsenal lead 3-1
-
-(via @Arsenal on X) https://x.com/Arsenal/status/2132135697171562832
-#Arsenal #COYG
 
 
 === EDITOR REVIEW ===
@@ -3008,5 +2996,16 @@ You are not allowed to create a Tweet with duplicate content.
 [run total] 1 request(s), 0 searches, input=3,639 output=144 cache_read=0 cache_write=0 tokens -> about $0.00
 
 [triage] 2/5 🚨 Marcus Rashford arrives to make his first Premier League start in three months.  Mauricio Pochettino trusts Rashford and gives him a big chance v Arsenal. https://t.co/ejIojloIFT  - Opposition team news from a reporter on today's match; useful but opposition-side and largely a line-up detail, so modest importance. Not a repeat of the preview's content since it is a confirmed XI detail for United, though the preview already flagged Arsenal's late call-ups.
+[watcher] nothing big enough for a breaking post.
+[done] posts today: 3/30, Claude spend today: ~$1.88/4.00
+
+===== 2026-12-20 16:15 autopilot watch =====
+[matchday] Manchester United at Arsenal (Premier League) KO 4:30pm UK / 11:30am ET
+[matchday] XI unchanged
+[x_reader] 0 new source post(s) on X
+[watcher] 1 new headline(s)
+[run total] 1 request(s), 0 searches, input=3,535 output=93 cache_read=0 cache_write=0 tokens -> about $0.00
+
+[triage] 2/5 What Manchester United need against Arsenal to avoid being bottom of Premier League table at Christmas  - Generic match preview with no new facts; the account already posted a preview of the fixture.
 [watcher] nothing big enough for a breaking post.
 [done] posts today: 3/30, Claude spend today: ~$1.88/4.00
