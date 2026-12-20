@@ -1,41 +1,3 @@
-
-He had his own talk with them too: "I'm more convinced than ever that this is the way we have to go."
-
-(via Evening Standard) https://www.standard.co.uk/sport/football/arsenal-fc-mikel-arteta-meeting-b1308856.html
-#Arsenal
-
-
-=== EDITOR REVIEW ===
-
-[1] APPROVE: The quote and the meeting claim match the Evening Standard article, and Arteta's own talk with the players with the 'more convinced than ever' quote is new compared with earlier posts.
-    -> 🗣️ Arteta: players held a team meeting before the Bournemouth win
-
-He had his own talk with them too: "I'm more convinced than ever that this is the way we have to go."
-
-(via Evening Standard) https://www.standard.co.uk/sport/football/arsenal-fc-mikel-arteta-meeting-b1308856.html
-#Arsenal  (227 chars)
-
-[run total] 2 request(s), 0 searches, input=22,014 output=1,314 cache_read=0 cache_write=0 tokens -> about $0.06
-
-[autopost] posted: https://x.com/GunnerFanNews/status/2132166324545552718
-[done] posts today: 20/30, Claude spend today: ~$3.28/4.00
-
-===== 2026-12-13 17:50 autopilot watch =====
-[matchday] AFC Bournemouth at Arsenal (Premier League) KO 2pm UK / 9am ET
-[x_reader] 0 new source post(s) on X
-[watcher] 1 new headline(s)
-[run total] 1 request(s), 0 searches, input=6,590 output=93 cache_read=0 cache_write=0 tokens -> about $0.00
-
-[triage] 1/5 Arsenal’s next five Premier League fixtures compared to Man City after first twist in title race  - Generic title-race fixture comparison with no new facts about Arsenal news; filler at best.
-[watcher] nothing big enough for a breaking post.
-[done] posts today: 20/30, Claude spend today: ~$3.28/4.00
-
-===== 2026-12-13 18:25 autopilot watch =====
-[matchday] AFC Bournemouth at Arsenal (Premier League) KO 2pm UK / 9am ET
-[x_reader] 0 new source post(s) on X
-[watcher] 1 new headline(s)
-[run total] 1 request(s), 0 searches, input=6,593 output=88 cache_read=0 cache_write=0 tokens -> about $0.00
-
 [triage] 2/5 Title feels like a formality for Arsenal side yet to hit top gear  - Generic opinion/analysis piece with no new facts; filler-level content.
 [watcher] nothing big enough for a breaking post.
 [done] posts today: 20/30, Claude spend today: ~$3.28/4.00
@@ -3036,3 +2998,42 @@ Arteta on the Maguire penalty: "I haven't seen it and I hope I don't see it agai
 
 [autopost] posted: https://x.com/GunnerFanNews/status/2134744541777301852
 [done] posts today: 13/30, Claude spend today: ~$3.61/4.00
+
+===== 2026-12-20 20:20 autopilot watch =====
+[safety] spend cap: $3.61 spent today, cap $4.00. Skipping.
+[x_reader] 0 new source post(s) on X
+[watcher] 2 new headline(s)
+[run total] 1 request(s), 0 searches, input=5,458 output=268 cache_read=0 cache_write=0 tokens -> about $0.00
+
+[triage] 2/5 Arsenal need to be more like Mourinho's Chelsea - Neville's blueprint for Arsenal success  - Opinion column from a pundit with no new facts about Arsenal; mostly generic commentary, though notable comments from a big name about Arsenal rate a 3 at most. Rated as filler since it is a general opinion piece.
+[triage] 3/5 Mikel Arteta issues Manchester United penalty verdict as Arsenal manager slams ‘really sad incident’  - Post-match press conference quote with a new angle (pre-match warning about Maguire) not in already_posted, which only covers his 'haven't seen it' quote and the penalty remark in the every-word and Pochettino posts.
+
+[news] 3/5 Arteta on Maguire penalty: warned players about Harry Maguire before the game
+[memory] 65 post(s) from the last week
+
+=== WRITER DRAFTS ===
+
+[1] (reaction, 273 chars) 🗣️ Arteta says he warned his players about Maguire before the Man United game
+
+He showed them "seven clips" so they wouldn't risk a penalty:
+"don't grab him, don't hold him because it's coming, something is coming"
+
+(via Evening Standard) https://www.standard.co.uk/sport/football/arsenal-fc-arteta-penalty-man-utd-b1309715.html
+#Arsenal
+
+
+=== EDITOR REVIEW ===
+
+[1] FIX: Quote is accurate but the opening line should say it was after the Man United win, and the 'seven clips' wording is a paraphrase; it also overlaps with the already-posted Arteta penalty quote, though this warning angle is new.
+    -> 🗣️ Arteta after the Man United win: he warned his players about Maguire
+
+He showed them "seven clips" before the game.
+"don't grab him, don't hold him because it's coming, something is coming"
+
+(via Evening Standard) https://www.standard.co.uk/sport/football/arsenal-fc-arteta-penalty-man-utd-b1309715.html
+#Arsenal  (251 chars)
+
+[run total] 2 request(s), 0 searches, input=29,332 output=682 cache_read=0 cache_write=0 tokens -> about $0.07
+
+[autopost] posted: https://x.com/GunnerFanNews/status/2134745827570491700
+[done] posts today: 14/30, Claude spend today: ~$3.68/4.00
