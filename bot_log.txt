@@ -1,13 +1,3 @@
-=== WRITER DRAFTS ===
-
-[1] (confirmed, 212 chars) ⚽ GOAL: Arsenal 1-1 Bournemouth
-
-James Hill equalises from a free-kick into the box
-Charles Watts: Saliba "completely loses Hill who has a free header"
-
-(via @charles_watts on X) https://x.com/charles_watts/status/2132121586589467017
-#Arsenal
-
 
 === EDITOR REVIEW ===
 
@@ -3007,4 +2997,10 @@ Henry was speaking to Betway
 
 [triage] 1/5 Another huge line-up 😮‍💨  Watch them all in action from 3.30pm (UK) 🍿  - Generic matchday marketing post from the official account with no new news; the account posts its own line-up, so this is filler/marketing.
 [watcher] nothing big enough for a breaking post.
+[done] posts today: 1/30, Claude spend today: ~$0.16/4.00
+
+===== 2026-12-20 12:30 autopilot watch =====
+[matchday] Manchester United at Arsenal (Premier League) KO 4:30pm UK / 11:30am ET
+[x_reader] 0 new source post(s) on X
+[watcher] 0 new headline(s)
 [done] posts today: 1/30, Claude spend today: ~$0.16/4.00
