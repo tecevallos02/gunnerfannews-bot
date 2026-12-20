@@ -1,13 +1,3 @@
-[1] (confirmed, 155 chars) ⚽ GOAL: Arsenal 3-1 Bournemouth
-
-Bruno Guimarães pounces to score Arsenal's third at the Emirates
-
-(via Sky Sports) https://www.skysports.com/watch/video/13623365/bruno-guimaraes-pounces-to-score-arsenal-third
-#Arsenal #COYG
-
-
-=== EDITOR REVIEW ===
-
 [1] REJECT: The digest only gives the headline that Guimaraes scored Arsenal's third, not the 3-1 scoreline or that the match is at the Emirates, and Bournemouth's score is unsupported.
 
 [run total] 2 request(s), 0 searches, input=16,548 output=289 cache_read=0 cache_write=0 tokens -> about $0.04
@@ -3008,3 +2998,14 @@ Zubimendi a late call, Saka likely out
 [triage] 2/5 Arsenal vs Manchester United LIVE: Premier League match stream, latest team news, lineups, TV, prediction  - Live match blog that only previews the match and repeats team news already covered; generic live-blog filler with no new facts.
 [watcher] nothing big enough for a breaking post.
 [done] posts today: 3/30, Claude spend today: ~$1.85/4.00
+
+===== 2026-12-20 14:30 autopilot watch =====
+[matchday] Manchester United at Arsenal (Premier League) KO 4:30pm UK / 11:30am ET
+[x_reader] read 1 post(s), 1 account(s) -> $0.015
+[x_reader] 1 new source post(s) on X
+[watcher] 1 new headline(s)
+[run total] 1 request(s), 0 searches, input=3,656 output=152 cache_read=0 cache_write=0 tokens -> about $0.00
+
+[triage] 1/5 🚨 BREAKING: Marcus Rashford starts for Manchester United at Arsenal. 29yo attacker returns to #MUFC line-up v #AFC for 1st time in Premier League since September 20 due to hip injury; England int’l wa  - Opposition team news about Man United starting XI; it's a reporter post on a minor angle about the opposition, not an Arsenal story, and the Arsenal XI and line-up posts cover matchday team news. Rated as filler for the opponent's selection.
+[watcher] nothing big enough for a breaking post.
+[done] posts today: 3/30, Claude spend today: ~$1.86/4.00
