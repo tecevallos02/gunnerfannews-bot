@@ -1,9 +1,3 @@
-
-=== EDITOR REVIEW ===
-
-[1] FIX: Facts match the digest, but the quote is not word for word (digest says 'Saliba completely loses Hill who has a free header' without quote marks around a clipped phrase, and wording was altered), so I paraphrased it and credited Watts without quote marks.
-    -> ⚽ GOAL: Arsenal 1-1 Bournemouth
-
 James Hill equalises from a free-kick into the box
 Watts: Saliba completely loses Hill, who has a free header and makes no mistake
 
@@ -3004,3 +2998,40 @@ Henry was speaking to Betway
 [x_reader] 0 new source post(s) on X
 [watcher] 0 new headline(s)
 [done] posts today: 1/30, Claude spend today: ~$0.16/4.00
+
+===== 2026-12-20 13:00 autopilot watch =====
+[run total] 1 request(s), 8 searches, input=124,367 output=4,005 cache_read=0 cache_write=0 tokens -> about $0.66
+
+[memory] 53 post(s) from the last week
+
+=== WRITER DRAFTS ===
+
+[1] (fixture, 266 chars) 📅 After Man United, Arsenal's festive run is all on the road
+
+• Sun 27 Dec: Crystal Palace v Arsenal (PL)
+• Wed 30 Dec: Fulham v Arsenal (PL), Craven Cottage
+• FA Cup R3: Bradford City v Arsenal, date TBC
+
+(via arsenal.com) https://www.arsenal.com/news/four-premier-league-games-in-december-rearranged-aEZa13B0GnMw
+#Arsenal #COYG
+
+
+=== EDITOR REVIEW ===
+
+[1] FIX: Fixtures match the digest, but the digest only says no FA Cup date was found, not that it is 'TBC', so that claim is removed.
+    -> 📅 After Man United, Arsenal's festive run is all on the road
+
+• Sun 27 Dec: Crystal Palace v Arsenal (PL)
+• Wed 30 Dec: Fulham v Arsenal (PL), Craven Cottage
+• FA Cup R3: Bradford City v Arsenal
+
+(via arsenal.com) https://www.arsenal.com/news/four-premier-league-games-in-december-rearranged-aEZa13B0GnMw
+#Arsenal #COYG  (256 chars)
+
+[run total] 2 request(s), 0 searches, input=34,809 output=1,747 cache_read=0 cache_write=0 tokens -> about $0.17
+
+[autopost] posted: https://x.com/GunnerFanNews/status/2134635338685464742
+[matchday] Manchester United at Arsenal (Premier League) KO 4:30pm UK / 11:30am ET
+[x_reader] 0 new source post(s) on X
+[watcher] 0 new headline(s)
+[done] posts today: 2/30, Claude spend today: ~$0.99/4.00
