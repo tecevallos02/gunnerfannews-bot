@@ -1,68 +1,3 @@
-BBC: Arsenal's best player, scored twice in the second half
-Arsenal 7s: Raya, White, Gabriel, Rice, Guimarães, Tzolis, Havertz
-Bournemouth's Petrovic and Adams got 4
-
-(via BBC Sport) https://www.bbc.co.uk/sport/football/articles/cqd018zk9781o?at_medium=RSS&at_campaign=rss
-#Arsenal  (266 chars)
-
-[run total] 2 request(s), 0 searches, input=21,699 output=608 cache_read=0 cache_write=0 tokens -> about $0.05
-
-[autopost] posted: https://x.com/GunnerFanNews/status/2132143698582683798
-
-[news] 3/5 Charles Watts comment on Arsenal's midfield and turnaround after 30 minutes
-[memory] 40 post(s) from the last week
-
-=== WRITER DRAFTS ===
-
-[1] (reaction, 280 chars) 🗣️ Watts on Arsenal v Bournemouth: "Something seemed to switch in Arsenal from about 30 minutes onwards."
-
-The midfield "really seemed to get to grips with things", with Rice, Bruno and Ødegaard rotating and combining.
-
-(via @charles_watts on X) https://x.com/charles_watts/status/2132142532553249069
-#Arsenal
-
-
-=== EDITOR REVIEW ===
-
-[1] FIX: Facts and quotes match the digest, but 'Bruno' appears only as the reporter's wording and the opponent isn't named in the digest text, so I removed the Bournemouth claim and tightened the wording to what the post says.
-    -> 🗣️ Watts on Arsenal: "Something seemed to switch in Arsenal from about 30 minutes onwards."
-
-The midfield "really seemed to get to grips with things", with Rice, Bruno and Odegaard rotating and combining.
-
-(via @charles_watts on X) https://x.com/charles_watts/status/2132142532553249069
-#Arsenal  (266 chars)
-
-[run total] 2 request(s), 0 searches, input=17,466 output=459 cache_read=0 cache_write=0 tokens -> about $0.04
-
-[autopost] posted: https://x.com/GunnerFanNews/status/2132143717226295781
-[done] posts today: 14/30, Claude spend today: ~$1.99/4.00
-
-===== 2026-12-13 16:05 autopilot watch =====
-[x_reader] 0 new source post(s) on X
-[watcher] 1 new headline(s)
-[run total] 1 request(s), 0 searches, input=5,588 output=84 cache_read=0 cache_write=0 tokens -> about $0.00
-
-[triage] 2/5 (covered) Arsenal thrash Bournemouth to go six points clear  - Result already covered by the full-time score post; only repeats the score and league position.
-[watcher] nothing big enough for a breaking post.
-[done] posts today: 14/30, Claude spend today: ~$1.99/4.00
-
-===== 2026-12-13 16:10 autopilot watch =====
-[matchday] AFC Bournemouth at Arsenal (Premier League) KO 2pm UK / 9am ET
-[matchday] full time - waiting for fan reaction before the post-match thread
-[x_reader] 0 new source post(s) on X
-[watcher] 3 new headline(s)
-[run total] 1 request(s), 0 searches, input=5,806 output=318 cache_read=0 cache_write=0 tokens -> about $0.00
-
-[triage] 3/5 (covered) Arsenal player ratings vs Bournemouth: 9/10 ‘key to dominance’ as midfielder returns to form  - Player ratings for this match already posted via BBC Sport; one ratings post per match, so this duplicates it.
-[triage] 2/5 Bruno Guimaraes' angry four-word message and the unsung Arsenal player that makes team better  - Mostly match-report style and opinion framing; the Bruno message could be a notable quote but the article is largely analysis with little new fact.
-[triage] 3/5 Arsenal press conference LIVE: Mikel Arteta on Bournemouth, Odegaard, White and vital victory  - Post-match press conference from Arteta is a distinct angle from the ratings and Watts comments, and has not been posted yet; quotes on Odegaard and White could be notable.
-
-[news] 3/5 Arteta post-match press conference live on Bournemouth, Odegaard, White and vital victory
-[memory] 41 post(s) from the last week
-
-=== WRITER DRAFTS ===
-
-[1] (reaction, 295 chars) 🎙️ Arteta's post-Bournemouth press conference is under way
 
 Live coverage after Arsenal's strong win, which gives them back control in the title race
 Two of the midfield three scored, and Guimarães' box presence was key to the third goal
@@ -3063,3 +2998,42 @@ Konsa 5, Gabriel 6
 [run total] 2 request(s), 0 searches, input=27,899 output=665 cache_read=0 cache_write=0 tokens -> about $0.06
 
 [done] posts today: 7/30, Claude spend today: ~$2.19/4.00
+
+===== 2026-12-20 18:45 autopilot watch =====
+[matchday] Manchester United at Arsenal (Premier League) KO 4:30pm UK / 11:30am ET
+[matchday] full time - waiting for fan reaction before the post-match thread
+[x_reader] 0 new source post(s) on X
+[watcher] 3 new headline(s)
+[run total] 1 request(s), 0 searches, input=4,426 output=281 cache_read=0 cache_write=0 tokens -> about $0.00
+
+[triage] 1/5 (covered) Arsenal hold on to victory despite relentless Man Utd pressure  - Highlights video of the same match already covered by the match report and FT posts; adds nothing new.
+[triage] 1/5 (covered) Arsenal player ratings vs Manchester United: 9/10 duo immense but 5/10 defender miles off it  - One ratings post per match already posted (BBC Sport ratings); this is a duplicate ratings post.
+[triage] 3/5 Arsenal press conference LIVE: Mikel Arteta on Man Utd, VAR call and defensive errors  - Post-match press conference from Arteta with notable comments on VAR and defensive errors; a different topic from the pre-match presser already posted.
+
+[news] 3/5 Arteta post-match press conference live: Man Utd, VAR call and defensive errors
+[memory] 59 post(s) from the last week
+
+=== WRITER DRAFTS ===
+
+[1] (reaction, 218 chars) 🎙️ Arteta's post-match press conference after Arsenal 3-2 Man United is under way
+
+Topics: the VAR call and the defensive errors after Arsenal looked in control
+
+(via football.london) https://www.football.london/arsenal-fc/news/arsenal-press-conference-live-mikel-35082019
+#Arsenal
+
+
+=== EDITOR REVIEW ===
+
+[1] FIX: The digest has no scoreline or confirmation the press conference is under way (the live blog only says Arteta faces the press), so I removed the score and softened the claim.
+    -> 🎙️ Arteta's post-match press conference after Arsenal's win over Man United
+
+Football.london has live coverage, with the VAR call and the defensive errors among the topics
+
+(via football.london) https://www.football.london/arsenal-fc/news/arsenal-press-conference-live-mikel-35082019
+#Arsenal  (229 chars)
+
+[run total] 2 request(s), 0 searches, input=24,878 output=386 cache_read=0 cache_write=0 tokens -> about $0.05
+
+[autopost] posted: https://x.com/GunnerFanNews/status/2134721923762287080
+[done] posts today: 8/30, Claude spend today: ~$2.24/4.00
