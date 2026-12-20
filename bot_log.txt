@@ -1,42 +1,3 @@
-[triage] 2/5 Title feels like a formality for Arsenal side yet to hit top gear  - Generic opinion/analysis piece with no new facts; filler-level content.
-[watcher] nothing big enough for a breaking post.
-[done] posts today: 20/30, Claude spend today: ~$3.28/4.00
-
-===== 2026-12-13 20:05 autopilot watch =====
-[x_reader] 0 new source post(s) on X
-[watcher] 1 new headline(s)
-[run total] 1 request(s), 0 searches, input=6,577 output=132 cache_read=0 cache_write=0 tokens -> about $0.00
-
-[triage] 2/5 Guimaraes and Odegaard 'silence the haters' for Arsenal  - Fan opinion column with hype about the title; no new facts about the match or team beyond what is already posted, so it is filler.
-[watcher] nothing big enough for a breaking post.
-[done] posts today: 20/30, Claude spend today: ~$3.29/4.00
-
-===== 2026-12-13 21:30 autopilot watch =====
-[x_reader] 0 new source post(s) on X
-[watcher] 1 new headline(s)
-[run total] 1 request(s), 0 searches, input=6,602 output=113 cache_read=0 cache_write=0 tokens -> about $0.00
-
-[triage] 2/5 (covered) Arsenal thrash Bournemouth to extend lead at top of table  - Match report repeating the score and result already covered by the result post; adds no new facts beyond what is posted.
-[watcher] nothing big enough for a breaking post.
-[done] posts today: 20/30, Claude spend today: ~$3.29/4.00
-
-===== 2026-12-13 22:10 autopilot watch =====
-[x_reader] 0 new source post(s) on X
-[watcher] 1 new headline(s)
-[run total] 1 request(s), 0 searches, input=6,626 output=130 cache_read=0 cache_write=0 tokens -> about $0.00
-
-[triage] 1/5 (covered) Arsenal lift the mood at the Emirates as Villa finally flex their muscles  - Generic roundup of all Sunday PL action; Arsenal win and its reactions are already posted, and it adds no new Arsenal facts.
-[watcher] nothing big enough for a breaking post.
-[done] posts today: 20/30, Claude spend today: ~$3.29/4.00
-
-===== 2026-12-13 22:20 autopilot watch =====
-[x_reader] 0 new source post(s) on X
-[watcher] 1 new headline(s)
-[run total] 1 request(s), 0 searches, input=6,606 output=305 cache_read=0 cache_write=0 tokens -> about $0.00
-
-[triage] 3/5 Arsenal boss Mikel Arteta shares true feelings on explosive Bruno Guimaraes celebration  - Arteta quote on a clearly different topic (Bruno's celebration) from the already-posted press conference items about player ownership and the team meeting, so it adds a new angle worth a post.
-
-[news] 3/5 Arteta shares his true feelings on Bruno Guimaraes' explosive goal celebration
 [memory] 47 post(s) from the last week
 
 === WRITER DRAFTS ===
@@ -3037,3 +2998,40 @@ He showed them "seven clips" before the game.
 
 [autopost] posted: https://x.com/GunnerFanNews/status/2134745827570491700
 [done] posts today: 14/30, Claude spend today: ~$3.68/4.00
+
+===== 2026-12-20 21:35 autopilot watch =====
+[safety] spend cap: $3.68 spent today, cap $4.00. Skipping.
+[x_reader] 0 new source post(s) on X
+[watcher] 2 new headline(s)
+[run total] 1 request(s), 0 searches, input=5,599 output=204 cache_read=0 cache_write=0 tokens -> about $0.00
+
+[triage] 3/5 (covered) Arsenal eye winger Nusa as Arteta bids to boost attack  - Nusa January wishlist story already covered by the 2026-12-19 Daily Mirror via ESPN Nusa €120m rumour post.
+[triage] 3/5 Gary Neville explains Arsenal ‘wake-up call’ as Gunners accused of ‘disrespecting’ Manchester United  - Notable comment from a big-name pundit about Arsenal after the match; not previously posted.
+
+[news] 3/5 Gary Neville says Arsenal 'wake-up call' and accused of disrespecting Man United
+[memory] 66 post(s) from the last week
+
+=== WRITER DRAFTS ===
+
+[1] (reaction, 298 chars) 🗣️ Gary Neville on Arsenal after the Man United win: "They look a little stale right now, even though they are getting over the line."
+
+He says it must be a "wake-up call". Micah Richards felt they "disrespected" United in the second half.
+
+(via Evening Standard) https://www.standard.co.uk/sport/football/gary-neville-arsenal-fc-wake-up-man-utd-b1309722.html
+#Arsenal
+
+
+=== EDITOR REVIEW ===
+
+[1] FIX: Neville's quote is cut mid-sentence and the 'wake-up call' wording is the article's paraphrase, not his words; the full quote from the digest is safer, and the Richards quote needs his actual words.
+    -> 🗣️ Gary Neville on Arsenal after the Man United win (Sky Sports): "They look a little stale right now, even though they are getting over the line."
+
+Micah Richards: "I think they disrespected Man United a little bit"
+
+(via Evening Standard) https://www.standard.co.uk/sport/football/gary-neville-arsenal-fc-wake-up-man-utd-b1309722.html
+#Arsenal  (275 chars)
+
+[run total] 2 request(s), 0 searches, input=28,841 output=483 cache_read=0 cache_write=0 tokens -> about $0.06
+
+[autopost] posted: https://x.com/GunnerFanNews/status/2134764686117638315
+[done] posts today: 15/30, Claude spend today: ~$3.74/4.00
