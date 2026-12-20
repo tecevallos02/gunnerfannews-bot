@@ -1,14 +1,3 @@
-=== EDITOR REVIEW ===
-
-[1] APPROVE: All facts (4-1 win, six points clear, BBC Sport video) match the digest, the link is exact, and the layout and length are fine with no repeat of an already posted story.
-    -> 🎥 Arteta reacts after Arsenal's 4-1 win over Bournemouth
-
-BBC Sport video: the manager gives his post-match interview after a win that puts Arsenal six points clear at the top of the Premier League.
-
-(via BBC Sport) https://www.bbc.co.uk/sport/football/videos/cm2d982gd0k0o?at_medium=RSS&at_campaign=rss
-#Arsenal  (249 chars)
-
-[run total] 2 request(s), 0 searches, input=20,481 output=462 cache_read=0 cache_write=0 tokens -> about $0.05
 
 [autopost] posted: https://x.com/GunnerFanNews/status/2132156225945035207
 [done] posts today: 18/30, Claude spend today: ~$3.16/4.00
@@ -3009,3 +2998,39 @@ Also criticised: Madueke's missed tap-in, Gabriel's penalty
 [triage] 1/5 That second half has got to be one of the most stupid halves of football I’ve seen from Arsenal in a long, long time. Absolutely baffling.  Important win obviously, the goals were quality, but wow tha  - Opinion/reaction from a reporter with no new facts; banter-level comment about the match, low value for a standalone post.
 [watcher] nothing big enough for a breaking post.
 [done] posts today: 11/30, Claude spend today: ~$3.40/4.00
+
+===== 2026-12-20 19:55 autopilot watch =====
+[safety] spend cap: $3.40 spent today, cap $4.00. Skipping.
+[x_reader] 0 new source post(s) on X
+[watcher] 1 new headline(s)
+[run total] 1 request(s), 0 searches, input=4,957 output=164 cache_read=0 cache_write=0 tokens -> about $0.00
+
+[triage] 3/5 Every word Mikel Arteta said on Arsenal vs Man Utd, Tzolis, Maguire penalty and 'creepy' game  - Post-match Arteta press conference quotes are notable, but the already-posted post-match press conference live blog covers the same press conference; this full transcript adds the quotes on the penalty and Tzolis, which is a clearly different topic angle, so it is worth a post.
+
+[news] 3/5 Every word Arteta said post-match v Man Utd, Tzolis, Maguire penalty and 'creepy' game
+[memory] 63 post(s) from the last week
+
+=== WRITER DRAFTS ===
+
+[1] (reaction, 297 chars) 🗣️ Arteta after the Man United win on the Maguire penalty: "in 24 years that I've been in this league I haven't seen it and I hope I don't see it again."
+
+He also called Tzolis's finish "unbelievable" and said Bruno "looks freer and freer"
+
+(via football.london) https://www.football.london/arsenal-fc/news/every-word-mikel-arteta-said-35082622
+#Arsenal
+
+
+=== EDITOR REVIEW ===
+
+[1] FIX: Quotes match the article and it's a new story, but the draft is about 300 characters, so I trimmed the second line to get under 280.
+    -> 🗣️ Arteta after the Man United win on the Maguire penalty: "in 24 years that I've been in this league I haven't seen it and I hope I don't see it again."
+
+On Bruno: "looks freer and freer"
+
+(via football.london) https://www.football.london/arsenal-fc/news/every-word-mikel-arteta-said-35082622
+#Arsenal  (246 chars)
+
+[run total] 2 request(s), 0 searches, input=31,030 output=1,669 cache_read=0 cache_write=0 tokens -> about $0.08
+
+[autopost] posted: https://x.com/GunnerFanNews/status/2134739544305959200
+[done] posts today: 12/30, Claude spend today: ~$3.48/4.00
