@@ -1,13 +1,3 @@
-
-Ødegaard fires Arsenal back in front from the spot after VAR intervenes to award a penalty
-
-(via Sky Sports) https://www.skysports.com/watch/video/13623363/goal-m-odegaard-pen-arsenal-3-1-bournemouth
-#Arsenal #COYG
-
-
-=== EDITOR REVIEW ===
-
-[1] FIX: Headline says Arsenal 'back in front' and the URL says 3-1, but the 'Guimaraes pounces to score Arsenal third' item suggests a prior goal, so 3-1 is plausible; however 'back in front' is wrong as Arsenal were already 2-1 up, so the wording is changed to match the digest headline.
     -> ⚽ GOAL: Arsenal 3-1 Bournemouth
 
 Ødegaard scores from the spot after VAR intervenes to award a penalty
@@ -3006,5 +2996,18 @@ Zubimendi a late call, Saka likely out
 [run total] 1 request(s), 0 searches, input=3,502 output=114 cache_read=0 cache_write=0 tokens -> about $0.00
 
 [triage] 1/5 Arsenal vs Man Utd build-up LIVE on Sky!  - Generic broadcast promotion with no new facts; the account already posted the match preview and pre-match press conference.
+[watcher] nothing big enough for a breaking post.
+[done] posts today: 3/30, Claude spend today: ~$1.86/4.00
+
+===== 2026-12-20 15:25 autopilot watch =====
+[matchday] Manchester United at Arsenal (Premier League) KO 4:30pm UK / 11:30am ET
+[matchday] -> starting XI
+[matchday] line-up not announced yet
+[x_reader] 0 new source post(s) on X
+[watcher] 2 new headline(s)
+[run total] 1 request(s), 0 searches, input=3,629 output=204 cache_read=0 cache_write=0 tokens -> about $0.00
+
+[triage] 2/5 Manchester United XI vs Arsenal: Starting lineup, confirmed team news, injury latest for Premier League today  - Predicted or live team news blog, only generic team news; minor, and lineup posts already covered by the account's own fixture preview and line-up posts.
+[triage] 2/5 Arsenal XI vs Manchester United: Starting lineup, confirmed team news, injury latest for Premier League today  - Same type of generic lineup blog; the account posts its own line-up, so this is filler and duplicates the same matchday team news story.
 [watcher] nothing big enough for a breaking post.
 [done] posts today: 3/30, Claude spend today: ~$1.86/4.00
