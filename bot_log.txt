@@ -1,12 +1,3 @@
-Sky: Saka expected in full training by next weekend, which could put him in contention v Man United on 20 Dec
-
-(via Sky Sports) https://www.skysports.com/football/live-blog/13025486/arsenal-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts
-#Arsenal
-
-[2] (confirmed, 229 chars) ⚽ U18s: Birmingham City 2-3 Arsenal
-
-The young Gunners came from behind to win
-⚽ Bernard, Hamill, Joseph (late winner)
 Eight wins in the last nine league games, 26 pts from 13
 
 (via arsenal.com) https://arsenal.com/news/u18s-report-birmingham-city-2-3-arsenal-a4dZJ6B6NDq0
@@ -3007,3 +2998,38 @@ Henry was speaking to Betway
 [triage] 2/5 How to watch Arsenal vs Manchester United: TV channel and live stream for Premier League today  - Generic how-to-watch item with no new facts; filler at best, not worth a post.
 [watcher] nothing big enough for a breaking post.
 [done] posts today: 0/30, Claude spend today: ~$0.02/4.00
+
+===== 2026-12-20 07:10 autopilot watch =====
+[x_reader] 0 new source post(s) on X
+[watcher] 1 new headline(s)
+[run total] 1 request(s), 0 searches, input=2,971 output=130 cache_read=0 cache_write=0 tokens -> about $0.00
+
+[triage] 3/5 Mikel Arteta admits Arsenal 'fear' and how he's changed in seven years as manager  - Reflective interview from Arteta marking seven years in charge; notable quotes about his own development, worth a post, and clearly a different topic from the pre-match press conference already posted.
+
+[news] 3/5 Mikel Arteta admits Arsenal 'fear' and how he's changed in seven years as manager
+[memory] 52 post(s) from the last week
+
+=== WRITER DRAFTS ===
+
+[1] (reaction, 226 chars) 🗣️ Arteta on seven years as Arsenal boss, on his fear when he took the job:
+
+"My fear was, if I don't do it, am I going to be able to live with myself in the best way?"
+
+(via football.london) https://www.football.london/arsenal-fc/news/mikel-arteta-seven-years-arsenal-35078987
+#Arsenal
+
+
+=== EDITOR REVIEW ===
+
+[1] APPROVE: Quote matches the article word for word, the source and link match the digest, the layout is fine, the post is under 280 characters and it is a new story.
+    -> 🗣️ Arteta on seven years as Arsenal boss, on his fear when he took the job:
+
+"My fear was, if I don't do it, am I going to be able to live with myself in the best way?"
+
+(via football.london) https://www.football.london/arsenal-fc/news/mikel-arteta-seven-years-arsenal-35078987
+#Arsenal  (226 chars)
+
+[run total] 2 request(s), 0 searches, input=24,977 output=390 cache_read=0 cache_write=0 tokens -> about $0.05
+
+[autopost] posted: https://x.com/GunnerFanNews/status/2134547008983560281
+[done] posts today: 1/30, Claude spend today: ~$0.07/4.00
