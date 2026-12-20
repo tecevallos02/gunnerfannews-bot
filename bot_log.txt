@@ -1,13 +1,3 @@
-=== WRITER DRAFTS ===
-
-[1] (reaction, 249 chars) 🎥 Arteta reacts after Arsenal's 4-1 win over Bournemouth
-
-BBC Sport video: the manager gives his post-match interview after a win that puts Arsenal six points clear at the top of the Premier League.
-
-(via BBC Sport) https://www.bbc.co.uk/sport/football/videos/cm2d982gd0k0o?at_medium=RSS&at_campaign=rss
-#Arsenal
-
-
 === EDITOR REVIEW ===
 
 [1] APPROVE: All facts (4-1 win, six points clear, BBC Sport video) match the digest, the link is exact, and the layout and length are fine with no repeat of an already posted story.
@@ -3008,3 +2998,14 @@ Also criticised: Madueke's missed tap-in, Gabriel's penalty
 [triage] 1/5 'Cool your jets!' Micah & Keane's HEATED debate over Rashford!  - Clickbait banter about Man United's Rashford, not really about Arsenal.
 [watcher] nothing big enough for a breaking post.
 [done] posts today: 11/30, Claude spend today: ~$3.39/4.00
+
+===== 2026-12-20 19:40 autopilot watch =====
+[safety] spend cap: $3.39 spent today, cap $4.00. Skipping.
+[x_reader] read 1 post(s), 1 account(s) -> $0.015
+[x_reader] 1 new source post(s) on X
+[watcher] 1 new headline(s)
+[run total] 1 request(s), 0 searches, input=4,998 output=96 cache_read=0 cache_write=0 tokens -> about $0.00
+
+[triage] 1/5 That second half has got to be one of the most stupid halves of football I’ve seen from Arsenal in a long, long time. Absolutely baffling.  Important win obviously, the goals were quality, but wow tha  - Opinion/reaction from a reporter with no new facts; banter-level comment about the match, low value for a standalone post.
+[watcher] nothing big enough for a breaking post.
+[done] posts today: 11/30, Claude spend today: ~$3.40/4.00
