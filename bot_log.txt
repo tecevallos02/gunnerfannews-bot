@@ -1,42 +1,3 @@
-[watcher] 2 new headline(s)
-[run total] 1 request(s), 0 searches, input=5,240 output=199 cache_read=0 cache_write=0 tokens -> about $0.00
-
-[triage] 2/5 Petrovic denies Gyokeres from point blank range after a quick Arsenal break. Excellent run and cross from Rice.  - Minor in-match chance commentary from a reporter; a live moment without a goal or major consequence, so only filler-level for the account's feed.
-[triage] 2/5 Final change of the day...  ↩️ Guimarães 🔛 Lewis-Skelly  🔴 4-1 🟣 (85) https://t.co/94t9GQrFSF  - Routine late substitution while the score is 4-1; a brief official update with little significance beyond the match already covered by sub posts.
-[watcher] nothing big enough for a breaking post.
-[done] posts today: 11/30, Claude spend today: ~$1.82/4.00
-
-===== 2026-12-13 15:55 autopilot watch =====
-[matchday] AFC Bournemouth at Arsenal (Premier League) KO 2pm UK / 9am ET
-[matchday] full time - waiting for fan reaction before the post-match thread
-[x_reader] read 2 post(s), 2 account(s) -> $0.030
-[x_reader] 2 new source post(s) on X
-[watcher] 2 new headline(s)
-[run total] 1 request(s), 0 searches, input=5,287 output=244 cache_read=0 cache_write=0 tokens -> about $0.00
-
-[triage] 3/5 🚨 FT: Arsenal-Bournemouth 4-1. 🔴⚪️ https://t.co/t6pEUKn0Re  - Final score post from a top reporter; the account already posted the goals, so only the result is repeated, which is filler, but the final whistle is a new confirmed update for the match result post.
-[triage] 2/5 (covered) F/T: 4-1 Arsenal. Odegaard with two, Bruno and Havertz with the others.  Arsenal's six-game winless run comes to an end and the champions go six points clear at the top of the table. https://t.co/3ejt  - Full-time score and scorers repeat goals already posted; the result post is the account's own job, and the winless-run note is minor.
-
-[news] 3/5 Fabrizio Romano FT: Arsenal-Bournemouth 4-1
-[memory] 38 post(s) from the last week
-
-=== WRITER DRAFTS ===
-
-[1] (confirmed, 187 chars) 🚨 FT: Arsenal 4-1 Bournemouth
-
-A win at the Emirates ends the six-game winless run, as reported by Fabrizio Romano on X
-
-(via @FabrizioRomano on X) https://x.com/FabrizioRomano/status/2132142032055312882
-#Arsenal #COYG
-
-
-=== EDITOR REVIEW ===
-
-[1] FIX: The 4-1 score is in the digest, but the Emirates venue and the end of the winless run are not in Romano's post; the winless run is only inferred from the earlier posts, so I removed both and kept the text to what the digest supports.
-    -> 🚨 FT: Arsenal 4-1 Bournemouth
-
-Full-time score as reported by Fabrizio Romano on X
-
 (via @FabrizioRomano on X) https://x.com/FabrizioRomano/status/2132142032055312882
 #Arsenal #COYG  (150 chars)
 
@@ -3037,3 +2998,42 @@ Full-time score as reported by Fabrizio Romano on X
 
 [autopost] posted: https://x.com/GunnerFanNews/status/2134716860557885455
 [done] posts today: 5/30, Claude spend today: ~$2.00/4.00
+
+===== 2026-12-20 18:30 autopilot watch =====
+[x_reader] 0 new source post(s) on X
+[watcher] 1 new headline(s)
+[run total] 1 request(s), 0 searches, input=3,859 output=96 cache_read=0 cache_write=0 tokens -> about $0.00
+
+[triage] 3/5 Guimaraes shines but off day for Mount - Arsenal v Man Utd player ratings  - Player ratings are a standard post-match item worth a post; no ratings post for this match has been made yet.
+
+[news] 3/5 Arsenal v Man Utd player ratings (BBC Sport)
+[memory] 57 post(s) from the last week
+
+=== WRITER DRAFTS ===
+
+[1] (reaction, 220 chars) 📊 BBC Sport ratings v Man United: Guimarães & White 9/10
+
+Bruno: "arguably his best performance for the Gunners"
+Hincapié, Tzolis, Havertz 8
+United: Fernandes 8, Mount 4
+
+(via BBC Sport) https://www.bbc.co.uk/sport/football/articles/c65yylxwvyl5o?at_medium=RSS&at_campaign=rss
+#Arsenal
+
+
+=== EDITOR REVIEW ===
+
+[1] FIX: Facts and ratings match the digest, but the draft only gives Arsenal's worst-rated player implicitly and the quote's wording is slightly altered from 'arguably his best performance for the Gunners' (it matches exactly, so it is fine); the main fix is that Madueke's 6 is the lowest Arsenal starter, and the Mount 4 is the lowest overall, so the post is acceptable once the layout is tidied and Madueke added.
+    -> 📊 BBC Sport ratings v Man United: Guimarães & White 9/10
+
+Bruno: "arguably his best performance for the Gunners"
+Hincapié, Tzolis, Havertz 8; Madueke lowest starter on 6
+United: Fernandes 8, Mount 4
+
+(via BBC Sport) https://www.bbc.co.uk/sport/football/articles/c65yylxwvyl5o?at_medium=RSS&at_campaign=rss
+#Arsenal  (249 chars)
+
+[run total] 2 request(s), 0 searches, input=28,621 output=587 cache_read=0 cache_write=0 tokens -> about $0.06
+
+[autopost] posted: https://x.com/GunnerFanNews/status/2134718162473980241
+[done] posts today: 6/30, Claude spend today: ~$2.06/4.00
