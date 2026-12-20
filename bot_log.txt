@@ -1,12 +1,3 @@
-Tzolis is tripped by Adams in the box, Havertz takes the penalty and scores
-
-(via @charles_watts on X) https://x.com/charles_watts/status/2132115480919904501
-#Arsenal #COYG
-
-
-=== EDITOR REVIEW ===
-
-[1] APPROVE: Matches @charles_watts' post (Tzolis tripped by Adams, Havertz to take, 1-0 Arsenal), and Bournemouth as the opponent is confirmed by today's earlier fixture posts; source credited, link correct, layout and length fine, and it's a new development.
     -> ⚽ GOAL: Arsenal 1-0 Bournemouth
 
 Tzolis is tripped by Adams in the box, Havertz takes the penalty and scores
@@ -3005,5 +2996,14 @@ Henry was speaking to Betway
 [run total] 1 request(s), 0 searches, input=3,129 output=122 cache_read=0 cache_write=0 tokens -> about $0.00
 
 [triage] 2/5 Arsenal XI vs Manchester United: Predicted lineup, confirmed team news, injury latest for Premier League today  - Predicted lineup and generic team news preview; it is a predicted line-up type item rated as filler, and it is not an official confirmed team sheet.
+[watcher] nothing big enough for a breaking post.
+[done] posts today: 1/30, Claude spend today: ~$0.14/4.00
+
+===== 2026-12-20 09:00 autopilot watch =====
+[x_reader] 0 new source post(s) on X
+[watcher] 1 new headline(s)
+[run total] 1 request(s), 0 searches, input=3,134 output=110 cache_read=0 cache_write=0 tokens -> about $0.00
+
+[triage] 2/5 Alan Shearer and Jamie Carragher agree on Arsenal vs Man Utd score as title race prediction made  - Predicted score and generic preview with no new facts; filler at best, though notable pundit comments about Arsenal could be argued as 3.
 [watcher] nothing big enough for a breaking post.
 [done] posts today: 1/30, Claude spend today: ~$0.14/4.00
