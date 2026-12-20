@@ -1,12 +1,3 @@
-[matchday] line-up not announced yet
-[x_reader] 0 new source post(s) on X
-[watcher] 1 new headline(s)
-[run total] 1 request(s), 0 searches, input=3,431 output=104 cache_read=0 cache_write=0 tokens -> about $0.00
-
-[triage] 2/5 Arsenal XI vs Bournemouth: Starting lineup, confirmed team news, injury latest for Premier League today  - Predicted or generic line-up style item; account posts its own line-up, and it's a generic matchday preview with no new facts.
-[watcher] nothing big enough for a breaking post.
-[done] posts today: 1/30, Claude spend today: ~$0.59/4.00
-
 ===== 2026-12-13 13:00 autopilot watch =====
 [run total] 1 request(s), 6 searches, input=120,212 output=5,227 cache_read=0 cache_write=0 tokens -> about $0.65
 
@@ -3007,3 +2998,13 @@ Henry was speaking to Betway
 [triage] 2/5 Arsenal predicted line-up vs Man Utd as Christos Tzolis decision among four big calls  - Predicted line-ups are filler per the desk guidelines.
 [watcher] nothing big enough for a breaking post.
 [done] posts today: 0/30, Claude spend today: ~$0.00/4.00
+
+===== 2026-12-20 07:00 autopilot watch =====
+[x_reader] read 1 post(s), 1 account(s) -> $0.015
+[x_reader] 1 new source post(s) on X
+[watcher] 1 new headline(s)
+[run total] 1 request(s), 0 searches, input=3,091 output=110 cache_read=0 cache_write=0 tokens -> about $0.00
+
+[triage] 1/5 🔴🔥 Matheus Cunha on facing Arsenal: “It’s a game you always deeam of playing in…  …and anything positive we take from it could completely CHANGE our season”, told ESPN Br. https://t.co/l8Jbs0VlTb  - Pre-match quote from a Man United player about the opponent; minor, not a notable Arsenal development, low-value filler at best.
+[watcher] nothing big enough for a breaking post.
+[done] posts today: 0/30, Claude spend today: ~$0.02/4.00
