@@ -1,39 +1,3 @@
-
-[autopost] posted: https://x.com/GunnerFanNews/status/2132156225945035207
-[done] posts today: 18/30, Claude spend today: ~$3.16/4.00
-
-===== 2026-12-13 17:00 autopilot watch =====
-[matchday] AFC Bournemouth at Arsenal (Premier League) KO 2pm UK / 9am ET
-[x_reader] 0 new source post(s) on X
-[watcher] 2 new headline(s)
-[run total] 1 request(s), 0 searches, input=6,346 output=268 cache_read=0 cache_write=0 tokens -> about $0.00
-
-[triage] 2/5 Revealed: What Bruno Guimaraes said to the cameras after Arsenal goal in Bournemouth win  - Celebration-focused angle, mostly a quote-of-the-moment piece; the Bruno celebration debate was already mentioned in fan verdict, so this is minor filler-level content.
-[triage] 3/5 Every word Mikel Arteta said on Bournemouth win, White's messages, team meetings and Odegaard  - Full post-match press conference quotes from Arteta with notable comments on White, team meetings and Odegaard; this is a new post-match press conference angle not yet posted (only the video interview was posted).
-
-[news] 3/5 Every word Mikel Arteta said on Bournemouth win, White's messages, team meetings and Odegaard
-[memory] 45 post(s) from the last week
-
-=== WRITER DRAFTS ===
-
-[1] (reaction, 265 chars) 🗣️ Arteta after the Bournemouth win: "they took ownership and they really wanted to do something between them"
-
-On the players-only talk after Real Madrid: "Between them they have this ownership to do that."
-
-(via football.london) https://www.football.london/arsenal-fc/news/every-word-mikel-arteta-said-35049649
-#Arsenal
-
-
-=== EDITOR REVIEW ===
-
-[1] FIX: The second quote is slightly misquoted: the digest has "Yeah, between them they have this ownership to do that." and the first quote is accurate, so I removed the capital B and the mismatch by quoting the digest wording exactly.
-    -> 🗣️ Arteta after the Bournemouth win: "they took ownership and they really wanted to do something between them"
-
-On the players-only talk after Real Madrid: "between them they have this ownership to do that."
-
-(via football.london) https://www.football.london/arsenal-fc/news/every-word-mikel-arteta-said-35049649
-#Arsenal  (265 chars)
-
 [run total] 2 request(s), 0 searches, input=23,659 output=443 cache_read=0 cache_write=0 tokens -> about $0.05
 
 [autopost] posted: https://x.com/GunnerFanNews/status/2132158787083542865
@@ -3034,3 +2998,33 @@ On Bruno: "looks freer and freer"
 
 [autopost] posted: https://x.com/GunnerFanNews/status/2134739544305959200
 [done] posts today: 12/30, Claude spend today: ~$3.48/4.00
+
+===== 2026-12-20 20:05 autopilot watch =====
+[safety] spend cap: $3.48 spent today, cap $4.00. Skipping.
+[x_reader] 0 new source post(s) on X
+[watcher] 2 new headline(s)
+[run total] 1 request(s), 0 searches, input=5,198 output=223 cache_read=0 cache_write=0 tokens -> about $0.00
+
+[triage] 2/5 (covered) Arsenal edge out five-goal contest to leave Man Utd bottom at Christmas  - Same match report angle already covered by the Sky Sports match report post; the score and bottom-at-Christmas point are repeated.
+[triage] 3/5 Mikel Arteta accuses Arsenal player of ignoring him with boss left angry after Man Utd win  - Post-match Arteta touchline/mood story with a player-related angle not covered by the existing press conference posts; notable comment about a player.
+
+[news] 3/5 Arteta accuses Arsenal player of ignoring him, angry after Man Utd win (football.london)
+[memory] 64 post(s) from the last week
+
+=== WRITER DRAFTS ===
+
+[1] (reaction, 264 chars) 🗣️ Arteta on Gabriel's penalty v Man United: "I showed them seven clips and said don't touch him because it could happen. I had a feeling."
+
+He says Gabriel ignored his clear instructions before the 3-2 win
+
+(via football.london) https://www.football.london/arsenal-fc/news/arsenal-man-utd-mikel-arteta-35082756
+#Arsenal
+
+
+=== EDITOR REVIEW ===
+
+[1] REJECT: too long (291 chars)
+
+[run total] 2 request(s), 0 searches, input=27,864 output=630 cache_read=0 cache_write=0 tokens -> about $0.06
+
+[done] posts today: 12/30, Claude spend today: ~$3.54/4.00
