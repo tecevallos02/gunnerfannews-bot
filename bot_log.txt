@@ -1,12 +1,3 @@
-[x_reader] 1 new source post(s) on X
-[watcher] 1 new headline(s)
-[run total] 1 request(s), 0 searches, input=4,402 output=126 cache_read=0 cache_write=0 tokens -> about $0.00
-
-[triage] 4/5 Not long after Tzolis should have made it 2-0, James Hill makes it 1-1.  Awful goal for Arsenal to concede. Free-kick into the box, Saliba completely loses Hill who has a free header and makes no mist  - Live goal conceded during an Arsenal match; a goal in a match is significant news for the account, and the reporter is credible, so it deserves its own post as a live update.
-
-[news] 4/5 Bournemouth equalise 1-1 through James Hill after a Saliba-marked free-kick header
-[memory] 33 post(s) from the last week
-
 === WRITER DRAFTS ===
 
 [1] (confirmed, 212 chars) ⚽ GOAL: Arsenal 1-1 Bournemouth
@@ -3007,3 +2998,13 @@ Henry was speaking to Betway
 [triage] 1/5 ‘He is the one’: Arsenal tipped to make £100m signing after ‘terrifying’ display  - Vague transfer speculation based on a performance, no credible reporter or official confirmation; clickbait-style headline, low importance.
 [watcher] nothing big enough for a breaking post.
 [done] posts today: 1/30, Claude spend today: ~$0.14/4.00
+
+===== 2026-12-20 11:30 autopilot watch =====
+[x_reader] read 1 post(s), 1 account(s) -> $0.015
+[x_reader] 1 new source post(s) on X
+[watcher] 1 new headline(s)
+[run total] 1 request(s), 0 searches, input=3,143 output=117 cache_read=0 cache_write=0 tokens -> about $0.00
+
+[triage] 1/5 Another huge line-up 😮‍💨  Watch them all in action from 3.30pm (UK) 🍿  - Generic matchday marketing post from the official account with no new news; the account posts its own line-up, so this is filler/marketing.
+[watcher] nothing big enough for a breaking post.
+[done] posts today: 1/30, Claude spend today: ~$0.16/4.00
