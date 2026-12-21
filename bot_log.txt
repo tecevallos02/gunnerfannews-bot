@@ -1,13 +1,4 @@
 
-(via ESPN) https://espn.com/soccer/story/_/id/50768278/transfer-rumors-news-manchester-united-verbruggen-brighton-lammens
-#Arsenal
-
-
-=== EDITOR REVIEW ===
-
-[1] APPROVE: The digest supports the guaranteed top spot at Christmas, which is a new angle not covered in earlier posts, and the link and timing are correct.
-    -> 🎄 Arsenal will be top of the Premier League at Christmas
-
 Sunday's 4-1 win over Bournemouth guarantees top spot, with the Gunners six points clear
 
 (via Sky Sports) https://www.skysports.com/football/arsenal-vs-bournemouth/4668588711014480232
@@ -3007,3 +2998,32 @@ The Daily Mirror says Arsenal have discussed whether to pursue the striker in th
 [triage] 3/5 (covered) Myles-Lewis Skelly update emerges after Arsenal star omitted from Man Utd squad  - Lewis-Skelly and Mosquera absence/no-injury status already covered by the 21 Dec team news post; this adds nothing genuinely new.
 [watcher] nothing big enough for a breaking post.
 [done] posts today: 5/30, Claude spend today: ~$1.17/4.00
+
+===== 2026-12-21 15:05 autopilot watch =====
+[x_reader] 0 new source post(s) on X
+[watcher] 2 new headline(s)
+[run total] 1 request(s), 0 searches, input=5,875 output=262 cache_read=0 cache_write=0 tokens -> about $0.00
+
+[triage] 1/5 Tottenham fans fume after Arsenal star avoids punishment in Manchester United win  - Spurs fan reaction and a Havertz incident about punishment is at best minor banter; not a clearly worthwhile Arsenal news item, and it is about other club fans.
+[triage] 3/5 Kai Havertz points finger of blame at Arsenal team-mates and demands immediate change  - Player quote with notable comments about team-mates and a notable stat (eight games without keeping a clean sheet) not covered in already_posted.
+
+[news] 3/5 Kai Havertz points finger of blame at Arsenal team-mates and demands immediate change; Arsenal conceded twice, eight consecutive games without a clean sheet
+[memory] 50 post(s) from the last week
+
+=== WRITER DRAFTS ===
+
+[1] (reaction, 284 chars) 🗣️ Havertz after the Man United win: "Our aim is always to keep a clean sheet and at the moment we are not doing that, and we definitely have to improve on that."
+
+Arsenal have now gone eight league games without a clean sheet
+
+(via football.london) https://www.football.london/arsenal-fc/news/kai-havertz-premier-league-demand-35086232
+#Arsenal
+
+
+=== EDITOR REVIEW ===
+
+[1] REJECT: too long (285 chars)
+
+[run total] 2 request(s), 0 searches, input=24,181 output=582 cache_read=0 cache_write=0 tokens -> about $0.05
+
+[done] posts today: 5/30, Claude spend today: ~$1.22/4.00
