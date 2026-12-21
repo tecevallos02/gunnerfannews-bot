@@ -1,32 +1,4 @@
 
-[triage] 2/5 Should VAR have overturned Tzolis penalty against Bournemouth?  - Referee analysis piece on a match already covered; it is a discussion of the penalty decision with no new confirmed facts, so it is filler at best, though it is a slightly different angle than the goal posts already made.
-[watcher] nothing big enough for a breaking post.
-[done] posts today: 2/30, Claude spend today: ~$0.29/4.00
-
-===== 2026-12-14 11:40 autopilot watch =====
-[x_reader] 0 new source post(s) on X
-[watcher] 2 new headline(s)
-[run total] 1 request(s), 0 searches, input=6,059 output=230 cache_read=0 cache_write=0 tokens -> about $0.00
-
-[triage] 2/5 Should VAR have overturned Arsenal's first penalty against Bournemouth?  - Post-match officiating discussion with no new facts; a generic opinion/analysis piece about the Havertz penalty, not a major story.
-[triage] 3/5 Arsenal get Man City appeal update as Premier League decision timeline confirmed  - Relevant to Arsenal's title race via Man City's appeal against financial rule breaches and a decision timeline; credible club-adjacent league news with useful detail.
-
-[news] 3/5 Arsenal get Man City appeal update as Premier League decision timeline confirmed
-[memory] 51 post(s) from the last week
-
-=== WRITER DRAFTS ===
-
-[1] (confirmed, 252 chars) ⚖️ Man City's appeal against their 114 Premier League financial breaches begins today
-
-Three-person panel in Central London, five days, must finish by December 24
-Decision expected in early 2027
-
-(via football.london) https://www.football.london/arsenal-fc/news/arsenal-man-city-appeal-premier-35052352
-#Arsenal
-
-
-=== EDITOR REVIEW ===
-
 [1] APPROVE: All facts (114 breaches, today, three-person panel, five days, December 24 deadline, early 2027 decision) match the digest, source and link are correct, layout is fine and it is under 280 characters.
     -> ⚖️ Man City's appeal against their 114 Premier League financial breaches begins today
 
@@ -3025,4 +2997,13 @@ The former referee told Sky Sports he'd be "very surprised" if many thought it w
 
 [run total] 2 request(s), 0 searches, input=24,526 output=748 cache_read=0 cache_write=0 tokens -> about $0.06
 
+[done] posts today: 3/30, Claude spend today: ~$0.28/4.00
+
+===== 2026-12-21 12:20 autopilot watch =====
+[x_reader] 0 new source post(s) on X
+[watcher] 1 new headline(s)
+[run total] 1 request(s), 0 searches, input=5,316 output=102 cache_read=0 cache_write=0 tokens -> about $0.00
+
+[triage] 1/5 WATCH and VOTE: Best PL saves and assists of 2026  - Sky Sports video/vote content about the league generally, not a substantive Arsenal news item; clickbait-style content.
+[watcher] nothing big enough for a breaking post.
 [done] posts today: 3/30, Claude spend today: ~$0.28/4.00
