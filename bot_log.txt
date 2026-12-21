@@ -1,13 +1,4 @@
 
-[1] APPROVE: All facts (114 breaches, today, three-person panel, five days, December 24 deadline, early 2027 decision) match the digest, source and link are correct, layout is fine and it is under 280 characters.
-    -> ⚖️ Man City's appeal against their 114 Premier League financial breaches begins today
-
-Three-person panel in Central London, five days, must finish by December 24
-Decision expected in early 2027
-
-(via football.london) https://www.football.london/arsenal-fc/news/arsenal-man-city-appeal-premier-35052352
-#Arsenal  (252 chars)
-
 [run total] 2 request(s), 0 searches, input=23,793 output=402 cache_read=0 cache_write=0 tokens -> about $0.05
 
 [autopost] posted: https://x.com/GunnerFanNews/status/2132440583859732511
@@ -3007,3 +2998,53 @@ The former referee told Sky Sports he'd be "very surprised" if many thought it w
 [triage] 1/5 WATCH and VOTE: Best PL saves and assists of 2026  - Sky Sports video/vote content about the league generally, not a substantive Arsenal news item; clickbait-style content.
 [watcher] nothing big enough for a breaking post.
 [done] posts today: 3/30, Claude spend today: ~$0.28/4.00
+
+===== 2026-12-21 13:00 autopilot watch =====
+[run total] 1 request(s), 8 searches, input=131,867 output=4,992 cache_read=0 cache_write=0 tokens -> about $0.71
+
+[memory] 48 post(s) from the last week
+
+=== WRITER DRAFTS ===
+
+[1] (fixture, 240 chars) 📅 Crystal Palace v Arsenal will be the club's 6,000th game
+
+Premier League · Sunday 27 December
+Then Fulham away on Wed 30 Dec to close out 2026, before Ipswich at home on Sat 2 Jan
+
+(via arsenal.com) https://www.arsenal.com/news/report-arsenal-3-2-manchester-united-aLYwk7K6HFnq
+#Arsenal #COYG
+
+[2] (rumour, 209 chars) RUMOUR: Arsenal weighing a January move for Ollie Watkins 👀
+
+The Daily Mirror says Arsenal have discussed whether to pursue the striker in the January window
+
+(via Sky Sports) https://skysports.com/football/transfer-paper-talk/13626330/transfer-news-federico-chiesa-to-leave-liverpool-in-january-as-spurs-outcast-richarlison-nears-move-to-turkey-paper-talk
+#Arsenal
+
+
+=== EDITOR REVIEW ===
+
+[1] APPROVE: The 6,000th-game milestone and Ipswich date are new, digest-supported details beyond the earlier fixture post, and the dates, link and layout are correct.
+    -> 📅 Crystal Palace v Arsenal will be the club's 6,000th game
+
+Premier League · Sunday 27 December
+Then Fulham away on Wed 30 Dec to close out 2026, before Ipswich at home on Sat 2 Jan
+
+(via arsenal.com) https://www.arsenal.com/news/report-arsenal-3-2-manchester-united-aLYwk7K6HFnq
+#Arsenal #COYG  (240 chars)
+
+[2] APPROVE: A new rumour, correctly labelled, names the Daily Mirror, matches the digest and uses the exact Sky Sports Paper Talk link.
+    -> RUMOUR: Arsenal weighing a January move for Ollie Watkins 👀
+
+The Daily Mirror says Arsenal have discussed whether to pursue the striker in the January window
+
+(via Sky Sports) https://skysports.com/football/transfer-paper-talk/13626330/transfer-news-federico-chiesa-to-leave-liverpool-in-january-as-spurs-outcast-richarlison-nears-move-to-turkey-paper-talk
+#Arsenal  (209 chars)
+
+[run total] 2 request(s), 0 searches, input=33,673 output=2,044 cache_read=0 cache_write=0 tokens -> about $0.18
+
+[autopost] posted: https://x.com/GunnerFanNews/status/2134997796704977332
+[autopost] posted: https://x.com/GunnerFanNews/status/2134997797824811290
+[x_reader] 0 new source post(s) on X
+[watcher] 0 new headline(s)
+[done] posts today: 5/30, Claude spend today: ~$1.17/4.00
