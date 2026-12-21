@@ -1,39 +1,3 @@
-
-[1] (reaction, 279 chars) 🗣️ Bournemouth boss Marco Rose on Arsenal: "Arsenal have everything. They can be nasty, they can play rondos, the decision-making, the set pieces, long balls, first balls, second balls"
-
-"You can enjoy watching them"
-
-(via @FabrizioRomano on X) https://x.com/FabrizioRomano/status/2132296215572197631
-#Arsenal
-
-
-=== EDITOR REVIEW ===
-
-[1] FIX: Quotes match the digest and the link is correct, but the first quote is cut off at 'second balls' without the closing quote mark, and the post needs to say when Rose spoke (after the Bournemouth game, per the digest context is not stated), so I kept it to the digest wording and fixed the attribution and layout. [code: shortened from 282 chars]
-    -> 🗣️ Marco Rose on Arsenal: "Arsenal have everything. They can be nasty, they can play rondos, the decision-making, the set pieces, long balls, first balls, second balls"
-
-"You can enjoy watching them"
-
-(via @FabrizioRomano on X) https://x.com/FabrizioRomano/status/2132296215572197631
-#Arsenal  (262 chars)
-
-[run total] 2 request(s), 0 searches, input=20,991 output=983 cache_read=0 cache_write=0 tokens -> about $0.05
-
-[autopost] posted: https://x.com/GunnerFanNews/status/2132297189518885273
-[done] posts today: 1/30, Claude spend today: ~$0.07/4.00
-
-===== 2026-12-14 06:05 autopilot watch =====
-[x_reader] 0 new source post(s) on X
-[watcher] 1 new headline(s)
-[run total] 1 request(s), 0 searches, input=5,806 output=157 cache_read=0 cache_write=0 tokens -> about $0.00
-
-[triage] 3/5 Arsenal injury update: Bukayo Saka and Martin Zubimendi latest news and return dates  - Injury and fitness updates on Saka and Zubimendi are worth a post, but the Saka return timeline and Zubimendi availability were already posted, so this mainly repeats known information; still a modest update on near-clean bill of health ahead of Man United.
-
-[news] 3/5 Arsenal injury update: Bukayo Saka and Martin Zubimendi latest news and return dates
-[memory] 50 post(s) from the last week
-
-=== WRITER DRAFTS ===
-
 [1] (confirmed, 332 chars) 🩹 Injury update: Saka & Zubimendi, with Man United up next
 
 • Saka has missed 12 games in a row. Arteta on Friday: "A week or 10 days before he starts to train with the team. He is quite close"
@@ -3034,3 +2998,64 @@ BBC headline: "What have we got VAR for?"
 
 [autopost] posted: https://x.com/GunnerFanNews/status/2134802430986490166
 [done] posts today: 1/30, Claude spend today: ~$0.05/4.00
+
+===== 2026-12-21 06:10 autopilot watch =====
+[x_reader] 0 new source post(s) on X
+[watcher] 3 new headline(s)
+[run total] 1 request(s), 0 searches, input=5,174 output=311 cache_read=0 cache_write=0 tokens -> about $0.00
+
+[triage] 3/5 Arsenal team news update: Bukayo Saka, Myles Lewis-Skelly, Cristhian Mosquera latest news and return dates  - Team news and injury/fitness updates are worth a post; not previously covered in already_posted.
+[triage] 2/5 Arsenal should have buried Man United but will take victory after VAR tried to ruin Christmas  - Opinion-style talking points column from a post-match piece; mostly repeats covered match topics with little new fact, so filler level.
+[triage] 3/5 Arsenal have been given four transfer green lights worth £376m  - Transfer-related report with a specific valuation; credible-enough transfer report from a mainstream outlet, worth a post.
+
+[news] 3/5 Arsenal team news update: Saka, Lewis-Skelly, Mosquera latest news and return dates
+[memory] 46 post(s) from the last week
+
+=== WRITER DRAFTS ===
+
+[1] (confirmed, 357 chars) 🩹 Arsenal team news: Saka, Lewis-Skelly & Mosquera
+
+• Saka: 13 games out with a quad injury. Arteta says he'll be training "pretty soon". Evening Standard lists a potential return v Crystal Palace on Sun 27 Dec
+• Lewis-Skelly & Mosquera missed the Man United squad but aren't thought to be injured
+
+(via Evening Standard) https://www.standard.co.uk/sport/football/arsenal-fc-injury-update-saka-lewis-skelly-mosquera-latest-news-return-dates-b1309724.html
+#Arsenal
+
+
+=== EDITOR REVIEW ===
+
+[1] FIX: The quote "pretty soon" is accurate but the draft is over 280 characters, so it needs trimming without adding facts; the 'Soon' update on Saka was also already posted on 18 Dec, but this adds new items (Lewis-Skelly, Mosquera, 13 games). [code: shortened from 294 chars]
+    -> 🩹 Arsenal team news: Saka, Lewis-Skelly & Mosquera
+
+• Saka: 13 games out, quad injury. Evening Standard lists potential return v Palace on 27 Dec
+• Lewis-Skelly & Mosquera missed Man United squad but not thought injured
+
+(via Evening Standard) https://www.standard.co.uk/sport/football/arsenal-fc-injury-update-saka-lewis-skelly-mosquera-latest-news-return-dates-b1309724.html
+#Arsenal  (279 chars)
+
+[run total] 2 request(s), 0 searches, input=22,866 output=816 cache_read=0 cache_write=0 tokens -> about $0.05
+
+[autopost] posted: https://x.com/GunnerFanNews/status/2134894348324237684
+
+[news] 3/5 Arsenal have been given four transfer green lights worth £376m
+[memory] 47 post(s) from the last week
+
+=== WRITER DRAFTS ===
+
+[1] (rumour, 300 chars) RUMOUR: Arsenal's transfer wishlist, per football.london 👀
+
+• Nusa tops the list, but a January move could need £108m
+• Kroupi (Bournemouth) would cost approaching £100m
+• Porto's Froholdt: Correio da Manha say Arsenal are "leading the way"
+
+(via football.london) https://www.football.london/arsenal-fc/news/arsenal-been-given-four-transfer-35082630
+#Arsenal
+
+
+=== EDITOR REVIEW ===
+
+[1] REJECT: too long (292 chars)
+
+[run total] 2 request(s), 0 searches, input=22,914 output=727 cache_read=0 cache_write=0 tokens -> about $0.05
+
+[done] posts today: 2/30, Claude spend today: ~$0.16/4.00
