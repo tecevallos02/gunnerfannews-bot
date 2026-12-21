@@ -1,14 +1,5 @@
 [done] posts today: 6/30, Claude spend today: ~$1.77/4.00
 
-===== 2026-12-14 23:35 autopilot watch =====
-[x_reader] 0 new source post(s) on X
-[watcher] 1 new headline(s)
-[run total] 1 request(s), 0 searches, input=6,633 output=109 cache_read=0 cache_write=0 tokens -> about $0.00
-
-[triage] 1/5 Papers: PSG join race for Arsenal target Nusa  - Recycled transfer rumour roundup about Nusa, which the desk already posted as a rumour; another paper rumour with no new confirmed facts.
-[watcher] nothing big enough for a breaking post.
-[done] posts today: 6/30, Claude spend today: ~$1.77/4.00
-
 ===== 2026-12-15 06:05 autopilot watch =====
 [x_reader] 0 new source post(s) on X
 [watcher] 1 new headline(s)
@@ -3007,3 +2998,40 @@ On the defending: "that's not Arsenal's identity."
 [triage] 1/5 Gary Neville and Jamie Carragher name teams of the season as only TWO Arsenal stars picked  - Listicle-style team of the season picks, not really new Arsenal news; clickbait-like framing.
 [watcher] nothing big enough for a breaking post.
 [done] posts today: 5/30, Claude spend today: ~$1.28/4.00
+
+===== 2026-12-21 21:30 autopilot watch =====
+[x_reader] 0 new source post(s) on X
+[watcher] 1 new headline(s)
+[run total] 1 request(s), 0 searches, input=5,777 output=101 cache_read=0 cache_write=0 tokens -> about $0.00
+
+[triage] 3/5 Walcott: Arsenal wrong to let Martinelli go  - Legend comment about Arsenal from a big name (former player/pundit), notable enough to post; no prior post covers it.
+
+[news] 3/5 Walcott says Arsenal were wrong to let Martinelli go
+[memory] 50 post(s) from the last week
+
+=== WRITER DRAFTS ===
+
+[1] (reaction, 215 chars) 🗣️ Theo Walcott on Martinelli: Arsenal were wrong to let him go
+
+The former Arsenal winger says the club shouldn't have let Martinelli leave
+BBC Sport video, 1m25s
+
+(via BBC Sport) https://www.bbc.co.uk/sport/football/videos/c32ll158eg17o?at_medium=RSS&at_campaign=rss
+#Arsenal
+
+
+=== EDITOR REVIEW ===
+
+[1] APPROVE: Headline, summary, 1m25s duration and link all match the digest; BBC Sport is credited, the layout is correct, it is under 280 characters and not a repeat.
+    -> 🗣️ Theo Walcott on Martinelli: Arsenal were wrong to let him go
+
+The former Arsenal winger says the club shouldn't have let Martinelli leave
+BBC Sport video, 1m25s
+
+(via BBC Sport) https://www.bbc.co.uk/sport/football/videos/c32ll158eg17o?at_medium=RSS&at_campaign=rss
+#Arsenal  (215 chars)
+
+[run total] 2 request(s), 0 searches, input=23,938 output=450 cache_read=0 cache_write=0 tokens -> about $0.05
+
+[autopost] posted: https://x.com/GunnerFanNews/status/2135125934609244665
+[done] posts today: 6/30, Claude spend today: ~$1.34/4.00
