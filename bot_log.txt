@@ -1,32 +1,4 @@
 
-[triage] 3/5 (covered) How Arsenal proved critics wrong in style as team meeting works wonders  - Team meeting before Bournemouth win already posted via Evening Standard Arteta quote item.
-[triage] 2/5 Arsenal learn new penalty verdict amid Christos Tzolis ‘diving’ accusation  - Penalty decision controversy is a minor post-match talking point; the penalties were already covered by goal posts, and the diving accusation is opinion-level with little new fact.
-[watcher] nothing big enough for a breaking post.
-[done] posts today: 6/30, Claude spend today: ~$1.19/4.00
-
-===== 2026-12-14 15:50 autopilot watch =====
-[x_reader] skipped: 402 Payment Required
-credits depleted
-[watcher] 1 new headline(s)
-[run total] 1 request(s), 0 searches, input=6,660 output=90 cache_read=0 cache_write=0 tokens -> about $0.00
-
-[triage] 1/5 Arsenal fans race to get 50% off 26/27 away shirt before Christmas deal ends this week  - Merchandise/clickbait-style retail item, not worthwhile Arsenal news.
-[watcher] nothing big enough for a breaking post.
-[done] posts today: 6/30, Claude spend today: ~$1.19/4.00
-
-===== 2026-12-14 16:45 autopilot watch =====
-[x_reader] skipped: 402 Payment Required
-credits depleted
-[watcher] 1 new headline(s)
-[run total] 1 request(s), 0 searches, input=6,648 output=154 cache_read=0 cache_write=0 tokens -> about $0.00
-
-[triage] 4/5 Bukayo Saka return from injury to be delayed after Manchester United update  - Saka injury/fitness update is significant news, but already_posted had a Sky timeline saying he could be available v Man United on 20 Dec; this football.london item is a new update that Saka will miss that match, which contradicts and updates the prior post, so it adds genuinely new information.
-
-[news] 4/5 Bukayo Saka return from injury to be delayed after Manchester United update
-[run total] 1 request(s), 4 searches, input=81,768 output=2,800 cache_read=0 cache_write=0 tokens -> about $0.42
-
-[memory] 55 post(s) from the last week
-
 === WRITER DRAFTS ===
 
 [1] (rumour, 244 chars) RUMOUR: Saka set to miss Man United 🩹
@@ -3025,4 +2997,13 @@ On the defending: "that's not Arsenal's identity."
 
 [run total] 2 request(s), 0 searches, input=24,324 output=616 cache_read=0 cache_write=0 tokens -> about $0.05
 
+[done] posts today: 5/30, Claude spend today: ~$1.28/4.00
+
+===== 2026-12-21 15:55 autopilot watch =====
+[x_reader] 0 new source post(s) on X
+[watcher] 1 new headline(s)
+[run total] 1 request(s), 0 searches, input=5,806 output=132 cache_read=0 cache_write=0 tokens -> about $0.00
+
+[triage] 2/5 Ben White shows Arsenal class as Andrea Berta's £52m transfer decision comes into question  - Stats/analysis piece from football.london about the Man United win; mostly opinion-style commentary on White and a past transfer decision with no genuinely new official facts, so filler-level.
+[watcher] nothing big enough for a breaking post.
 [done] posts today: 5/30, Claude spend today: ~$1.28/4.00
