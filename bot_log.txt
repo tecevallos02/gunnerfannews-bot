@@ -1,12 +1,3 @@
-===== 2026-12-15 18:00 autopilot watch =====
-[x_reader] 0 new source post(s) on X
-[watcher] 1 new headline(s)
-[run total] 1 request(s), 0 searches, input=6,842 output=146 cache_read=0 cache_write=0 tokens -> about $0.00
-
-[triage] 3/5 (covered) VAR audio in full as Arsenal learn new verdict for Viktor Gyokeres handball vs Man City  - The VAR audio story was already posted via Sky Sports on 2026-12-15; this Evening Standard item is the same story with no genuinely new angle beyond the already-posted VAR audio and Webb comments.
-[watcher] nothing big enough for a breaking post.
-[done] posts today: 4/30, Claude spend today: ~$0.98/4.00
-
 ===== 2026-12-15 18:10 autopilot watch =====
 [x_reader] 0 new source post(s) on X
 [watcher] 1 new headline(s)
@@ -3007,3 +2998,33 @@ The Athletic's 'Ask the Ref' column. Dermot Gallagher also doubts it was a penal
 [triage] 2/5 Arsenal's clashes with Man Utd and Liverpool among games live on Sky in February  - TV scheduling listing for future fixtures; generic broadcast news with little significance for the account.
 [watcher] nothing big enough for a breaking post.
 [done] posts today: 2/30, Claude spend today: ~$1.00/4.00
+
+===== 2026-12-22 20:35 autopilot watch =====
+[x_reader] 0 new source post(s) on X
+[watcher] 1 new headline(s)
+[run total] 1 request(s), 0 searches, input=5,632 output=127 cache_read=0 cache_write=0 tokens -> about $0.00
+
+[triage] 3/5 Ian Wright pleads with Mikel Arteta to drop Arsenal star after what he saw  - Notable comment from a big name (legend Ian Wright) about Arsenal team selection, which is a new angle not already posted, though the specific player is unclear from the headline.
+
+[news] 3/5 Ian Wright pleads with Mikel Arteta to drop Arsenal star after what he saw
+[memory] 47 post(s) from the last week
+
+=== WRITER DRAFTS ===
+
+[1] (reaction, 288 chars) 🗣️ Ian Wright on Arsenal's midfield after the Man United win, on Stick to Football:
+
+"I'd probably go for Lewis-Skelly, Rice and Odegaard – it just feels a little bit more solid."
+
+He wants Lewis-Skelly back in for Bruno Guimarães
+
+(via football.london) https://www.football.london/arsenal-fc/news/ian-wright-pleads-mikel-arteta-35093659
+#Arsenal
+
+
+=== EDITOR REVIEW ===
+
+[1] REJECT: too long (281 chars)
+
+[run total] 2 request(s), 0 searches, input=23,369 output=730 cache_read=0 cache_write=0 tokens -> about $0.05
+
+[done] posts today: 2/30, Claude spend today: ~$1.06/4.00
