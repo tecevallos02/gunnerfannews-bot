@@ -1,13 +1,3 @@
-
-===== 2026-12-15 13:00 autopilot watch =====
-[run total] 1 request(s), 7 searches, input=125,950 output=4,402 cache_read=0 cache_write=0 tokens -> about $0.66
-
-[memory] 55 post(s) from the last week
-
-=== WRITER DRAFTS ===
-
-[1] (fixture, 234 chars) 📅 NEXT UP: Arsenal v Man United
-
 Premier League · Sunday 20 December · 4.30pm UK · Emirates
 Some fixture lists still say Saturday 19th, but the game was moved to Sunday for TV
 
@@ -3008,3 +2998,40 @@ BBC Sport video, 1m25s
 [triage] 1/5 🚨 Manchester United are set to recall 19 year old striker Chido Obi from Willem II loan.  He’s set for new exit in January, most likely another loan. Chido joined #MUFC in summer 2024 after turning do  - Concerns Man United player, not Arsenal; other club news is not really about Arsenal.
 [watcher] nothing big enough for a breaking post.
 [done] posts today: 0/30, Claude spend today: ~$0.02/4.00
+
+===== 2026-12-22 07:50 autopilot watch =====
+[x_reader] 0 new source post(s) on X
+[watcher] 1 new headline(s)
+[run total] 1 request(s), 0 searches, input=5,275 output=161 cache_read=0 cache_write=0 tokens -> about $0.00
+
+[triage] 3/5 Transfer news LIVE: Arsenal plot £84m midfielder bid; Man Utd want Fernandez; Kvaratskhelia to Chelsea latest  - Live transfer roundup with a reported £84m midfielder bid by Arsenal, which is a credible transfer report worth a post, though the item is a multi-club live blog with limited detail in the headline.
+
+[news] 3/5 Transfer news LIVE: Arsenal plot £84m midfielder bid; Man Utd want Fernandez; Kvaratskhelia to Chelsea latest
+[memory] 45 post(s) from the last week
+
+=== WRITER DRAFTS ===
+
+[1] (rumour, 274 chars) RUMOUR: Arsenal considering a bid for Porto's Victor Froholdt 👀
+
+Correio da Manhã says Arsenal are pondering an offer for the 20-year-old Dane, in January or next summer
+His release clause was raised to €100m (£84m)
+
+(via Evening Standard) https://www.standard.co.uk/sport/football/transfer-news-live-arsenal-fc-man-utd-chelsea-liverpool-froholdt-fernandez-kvaratskhelia-b1303142.html
+#Arsenal
+
+
+=== EDITOR REVIEW ===
+
+[1] FIX: Digest spells the outlet "Correio de Manha" (not "da Manhã"); also the post is a Standard live blog, so credit and attribution are otherwise supported, and the facts and layout are fine.
+    -> RUMOUR: Arsenal considering a bid for Porto's Victor Froholdt 👀
+
+Correio de Manha says Arsenal are pondering an offer for the 20-year-old Dane, in January or next summer
+His release clause was raised to €100m (£84m)
+
+(via Evening Standard) https://www.standard.co.uk/sport/football/transfer-news-live-arsenal-fc-man-utd-chelsea-liverpool-froholdt-fernandez-kvaratskhelia-b1303142.html
+#Arsenal  (274 chars)
+
+[run total] 2 request(s), 0 searches, input=26,780 output=555 cache_read=0 cache_write=0 tokens -> about $0.06
+
+[autopost] posted: https://x.com/GunnerFanNews/status/2135281851145076844
+[done] posts today: 1/30, Claude spend today: ~$0.08/4.00
