@@ -1,12 +1,3 @@
-[autopost] posted: https://x.com/GunnerFanNews/status/2132884782287605796
-[done] posts today: 3/30, Claude spend today: ~$0.91/4.00
-
-===== 2026-12-15 17:30 autopilot watch =====
-[x_reader] 0 new source post(s) on X
-[watcher] 1 new headline(s)
-[run total] 1 request(s), 0 searches, input=6,656 output=117 cache_read=0 cache_write=0 tokens -> about $0.00
-
-[triage] 3/5 (covered) Howard Webb admits Viktor Gyokeres handball was penalty as VAR audio released  - Same story as already posted VAR audio for Gyokeres handball; Webb's admission is the same VAR audio content, adds nothing genuinely new.
 [watcher] nothing big enough for a breaking post.
 [done] posts today: 3/30, Claude spend today: ~$0.92/4.00
 
@@ -3005,5 +2996,14 @@ Rest in peace, Ian
 [run total] 1 request(s), 0 searches, input=5,600 output=105 cache_read=0 cache_write=0 tokens -> about $0.00
 
 [triage] 1/5 Every Premier League club's January transfer plans revealed  - Listicle-style roundup covering all clubs; not really about Arsenal specifically and offers no concrete new Arsenal fact in the headline.
+[watcher] nothing big enough for a breaking post.
+[done] posts today: 2/30, Claude spend today: ~$0.93/4.00
+
+===== 2026-12-22 14:10 autopilot watch =====
+[x_reader] 0 new source post(s) on X
+[watcher] 1 new headline(s)
+[run total] 1 request(s), 0 searches, input=5,638 output=122 cache_read=0 cache_write=0 tokens -> about $0.00
+
+[triage] 1/5 Alysson gives Arsenal perfect transfer message ahead of £108m January mission  - Clickbait-style transfer speculation with no concrete new facts; vague headline about a 'transfer message' and a hypothetical gamble, not a reliable report.
 [watcher] nothing big enough for a breaking post.
 [done] posts today: 2/30, Claude spend today: ~$0.93/4.00
