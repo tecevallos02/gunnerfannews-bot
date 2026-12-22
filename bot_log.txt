@@ -1,32 +1,4 @@
 
-[news] 3/5 VAR made clear misjudgement on Gyokeres handball - Webb
-[memory] 58 post(s) from the last week
-
-=== WRITER DRAFTS ===
-
-[1] (reaction, 267 chars) 🗣️ Webb on the Gyökeres handball VAR call: "In the moment, under pressure, at that time, they misread it."
-
-"I don't think this is an issue of courage," the Premier League referees' chief said of VAR Darren England.
-
-(via BBC Sport) https://www.bbc.co.uk/sport/football/articles/cmgqxw3pl2xeo?at_medium=RSS&at_campaign=rss
-#Arsenal
-
-
-=== EDITOR REVIEW ===
-
-[1] FIX: Quotes match the article and the link is correct, but the Man City incident is already covered by the VAR audio post and this is a new Webb reaction, so it's fine; the final text just needs to name Webb's role as Premier League referees' chief and the Man City match for context, and the quoted "I don't think this is an issue of courage" must stay exact.
-    -> 🗣️ Webb on the Gyökeres handball VAR call v Man City: "In the moment, under pressure, at that time, they misread it."
-
-"I don't think this is an issue of courage," the Premier League referees' chief said of VAR Darren England.
-
-(via BBC Sport) https://www.bbc.co.uk/sport/football/articles/cmgqxw3pl2xeo?at_medium=RSS&at_campaign=rss
-#Arsenal  (278 chars)
-
-[run total] 2 request(s), 0 searches, input=26,527 output=847 cache_read=0 cache_write=0 tokens -> about $0.06
-
-[autopost] posted: https://x.com/GunnerFanNews/status/2132893630847422473
-[done] posts today: 4/30, Claude spend today: ~$0.98/4.00
-
 ===== 2026-12-15 17:50 autopilot watch =====
 [x_reader] 0 new source post(s) on X
 [watcher] 1 new headline(s)
@@ -3026,3 +2998,13 @@ The Athletic's 'Ask the Ref' column. Dermot Gallagher also doubts it was a penal
 [run total] 2 request(s), 0 searches, input=23,710 output=714 cache_read=0 cache_write=0 tokens -> about $0.05
 
 [done] posts today: 2/30, Claude spend today: ~$0.99/4.00
+
+===== 2026-12-22 16:10 autopilot watch =====
+[x_reader] read 1 post(s), 1 account(s) -> $0.015
+[x_reader] 1 new source post(s) on X
+[watcher] 1 new headline(s)
+[run total] 1 request(s), 0 searches, input=5,636 output=92 cache_read=0 cache_write=0 tokens -> about $0.00
+
+[triage] 2/5 Our February Premier League fixtures are confirmed 🔒  - Official club news, but fixture list confirmation is routine and of modest importance; worth a brief post at most.
+[watcher] nothing big enough for a breaking post.
+[done] posts today: 2/30, Claude spend today: ~$1.00/4.00
