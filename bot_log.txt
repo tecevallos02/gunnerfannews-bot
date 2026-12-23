@@ -1,13 +1,4 @@
 
-[triage] 1/5 🚨 Enzo Maresca on Cherki out vs Arsenal: “You always try to prioritise the team than one player. All the decisions I take every day, everything, every time, is about the team, team, team, team”.  “Ray  - Quote from Chelsea/other club manager about a player absence; not Arsenal news, and the headline is garbled and cut off, so it is not a real Arsenal story.
-[watcher] nothing big enough for a breaking post.
-[done] posts today: 0/30, Claude spend today: ~$0.02/4.00
-
-===== 2026-12-16 09:55 autopilot watch =====
-[x_reader] 0 new source post(s) on X
-[watcher] 1 new headline(s)
-[run total] 1 request(s), 0 searches, input=3,375 output=127 cache_read=0 cache_write=0 tokens -> about $0.00
-
 [triage] 2/5 What Victor Osimhen has said about Galatasaray exit amid Arsenal and Tottenham transfer talk  - Generic transfer-linked commentary from a secondary angle; Osimhen is only linked, no confirmed or credible reported move, so filler-level.
 [watcher] nothing big enough for a breaking post.
 [done] posts today: 0/30, Claude spend today: ~$0.02/4.00
@@ -3007,3 +2998,42 @@ He wants Lewis-Skelly back in for Bruno Guimarães
 [triage] 2/5 Cesc Fabregas plots Arsenal transfer swoop for player Mikel Arteta wants to keep  - Transfer-adjacent speculation from football.london about Mosquera being kept; it is a recycled-style angle with no confirmed news, and not clearly a credible reporter story, so it rates as low filler.
 [watcher] nothing big enough for a breaking post.
 [done] posts today: 0/30, Claude spend today: ~$0.00/4.00
+
+===== 2026-12-23 12:00 autopilot watch =====
+[x_reader] 0 new source post(s) on X
+[watcher] 1 new headline(s)
+[run total] 1 request(s), 0 searches, input=2,947 output=92 cache_read=0 cache_write=0 tokens -> about $0.00
+
+[triage] 4/5 Arsenal confirm new Piero Hincapie contract with two more stars in line for extensions  - New long-term contract confirmed by the club is a significant story, not yet posted.
+
+[news] 4/5 Arsenal confirm Piero Hincapie new contract, extending to 2032
+[run total] 1 request(s), 4 searches, input=65,111 output=2,733 cache_read=0 cache_write=0 tokens -> about $0.36
+
+[memory] 42 post(s) from the last week
+
+=== WRITER DRAFTS ===
+
+[1] (rumour, 245 chars) RUMOUR: Piero Hincapié signs new Arsenal deal to 2032 ✍️
+
+football.london reports the club have confirmed a new long-term contract, to at least summer 2032
+Not yet verified on arsenal.com
+
+(via football.london) https://www.football.london/arsenal-fc/news/arsenal-news-piero-hincapie-contract-35095787
+#Arsenal
+
+
+=== EDITOR REVIEW ===
+
+[1] APPROVE: The draft is correctly labelled as a rumour, credits football.london, matches the feed headline (2032), flags that it isn't verified on arsenal.com, links the supporting article and is under 280 characters.
+    -> RUMOUR: Piero Hincapié signs new Arsenal deal to 2032 ✍️
+
+football.london reports the club have confirmed a new long-term contract, to at least summer 2032
+Not yet verified on arsenal.com
+
+(via football.london) https://www.football.london/arsenal-fc/news/arsenal-news-piero-hincapie-contract-35095787
+#Arsenal  (245 chars)
+
+[run total] 2 request(s), 0 searches, input=24,871 output=1,061 cache_read=0 cache_write=0 tokens -> about $0.12
+
+[autopost] posted: https://x.com/GunnerFanNews/status/2135707362530922528
+[done] posts today: 1/30, Claude spend today: ~$0.48/4.00
