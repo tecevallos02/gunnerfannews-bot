@@ -1,13 +1,4 @@
 
-[triage] 2/5 Transfer news LIVE: Arsenal in £67m bid; Man Utd have Vinicius plan; Chelsea agree deal; Liverpool latest  - Live blog roundup mixing many clubs with vague headline; the Arsenal £67m bid is a credible-looking transfer report but unverified and buried in a live blog, so only filler-level for its own post.
-[watcher] nothing big enough for a breaking post.
-[done] posts today: 1/30, Claude spend today: ~$0.06/4.00
-
-===== 2026-12-17 08:05 autopilot watch =====
-[x_reader] 0 new source post(s) on X
-[watcher] 1 new headline(s)
-[run total] 1 request(s), 0 searches, input=3,249 output=108 cache_read=0 cache_write=0 tokens -> about $0.00
-
 [triage] 2/5 How Antonio Nusa would transform Arsenal in £100m transfer gamble  - Opinion/analysis piece about the Nusa target with no new facts; the transfer interest itself was already posted as rumour.
 [watcher] nothing big enough for a breaking post.
 [done] posts today: 1/30, Claude spend today: ~$0.06/4.00
@@ -3007,3 +2998,31 @@ Saka is expected to join first-team training in the coming days
 [triage] 2/5 Crystal Palace to be without SIX players against Arsenal as Thomas Frank delivers latest team news  - Opposition team news ahead of Palace v Arsenal; it is about Palace not Arsenal, and is a preview-style item with no major new Arsenal fact.
 [watcher] nothing big enough for a breaking post.
 [done] posts today: 7/30, Claude spend today: ~$2.78/4.00
+
+===== 2026-12-23 19:10 autopilot watch =====
+[x_reader] 0 new source post(s) on X
+[watcher] 1 new headline(s)
+[run total] 1 request(s), 0 searches, input=4,217 output=152 cache_read=0 cache_write=0 tokens -> about $0.00
+
+[triage] 3/5 Mikel Arteta makes Arsenal squad admission after leaving out Myles Lewis-Skelly  - Post-match press conference quote about squad selection; notable team news not previously posted, though related to the Lewis-Skelly/Mosquera team news already covered, the angle about a Premier League ruling excluding him is a distinct new topic.
+
+[news] 3/5 Mikel Arteta makes Arsenal squad admission after leaving out Myles Lewis-Skelly
+[memory] 49 post(s) from the last week
+
+=== WRITER DRAFTS ===
+
+[1] (reaction, 283 chars) 🗣️ Arteta on leaving players out of the matchday squad: "That's not a problem; that's the reality of the job and the rules that we have today"
+
+He says the squad is "not too big", after Lewis-Skelly was left out v Man United
+
+(via Evening Standard) https://www.standard.co.uk/sport/football/arsenal-fc-arteta-lewis-skelly-squad-b1310100.html
+#Arsenal
+
+
+=== EDITOR REVIEW ===
+
+[1] REJECT: too long (293 chars)
+
+[run total] 2 request(s), 0 searches, input=24,476 output=660 cache_read=0 cache_write=0 tokens -> about $0.06
+
+[done] posts today: 7/30, Claude spend today: ~$2.84/4.00
