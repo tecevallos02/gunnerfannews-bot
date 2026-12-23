@@ -1,32 +1,3 @@
-===== 2026-12-16 21:10 autopilot watch =====
-[x_reader] 0 new source post(s) on X
-[watcher] 1 new headline(s)
-[run total] 1 request(s), 0 searches, input=4,058 output=120 cache_read=0 cache_write=0 tokens -> about $0.00
-
-[triage] 2/5 (covered) How Arsenal overcame record-breaking hardship to secure Premier League title  - Same story as the already-posted BBC piece on Arsenal winning the title despite the most injuries in Europe; adds nothing genuinely new and is a generic feature.
-[watcher] nothing big enough for a breaking post.
-[done] posts today: 4/30, Claude spend today: ~$2.42/4.00
-
-===== 2026-12-17 05:05 autopilot watch =====
-[x_reader] 0 new source post(s) on X
-[watcher] 1 new headline(s)
-[run total] 1 request(s), 0 searches, input=3,053 output=79 cache_read=0 cache_write=0 tokens -> about $0.00
-
-[triage] 1/5 December 17th - Open door seventeen of the Sky Sports Advent Calendar  - Generic advent calendar promo, not about Arsenal news.
-[watcher] nothing big enough for a breaking post.
-[done] posts today: 0/30, Claude spend today: ~$0.00/4.00
-
-===== 2026-12-17 06:05 autopilot watch =====
-[x_reader] 0 new source post(s) on X
-[watcher] 1 new headline(s)
-[run total] 1 request(s), 0 searches, input=3,082 output=143 cache_read=0 cache_write=0 tokens -> about $0.00
-
-[triage] 2/5 Agreement reached over Antonio Nusa to Arsenal transfer ahead of January window  - Headline claims an agreement but the body is an opinion debate with no confirmed new facts; the Nusa interest is already covered by the Ornstein and PSG posts, so this adds little beyond a vague angle.
-[watcher] nothing big enough for a breaking post.
-[done] posts today: 0/30, Claude spend today: ~$0.00/4.00
-
-===== 2026-12-17 06:15 autopilot watch =====
-[x_reader] 0 new source post(s) on X
 [watcher] 1 new headline(s)
 [run total] 1 request(s), 0 searches, input=3,054 output=121 cache_read=0 cache_write=0 tokens -> about $0.00
 
@@ -3027,3 +2998,41 @@ On Nwaneri, who is on loan at Dortmund: "We have the ability, if we want to do s
 [run total] 2 request(s), 0 searches, input=23,726 output=353 cache_read=0 cache_write=0 tokens -> about $0.05
 
 [done] posts today: 6/30, Claude spend today: ~$2.71/4.00
+
+===== 2026-12-23 16:00 autopilot watch =====
+[x_reader] 0 new source post(s) on X
+[watcher] 2 new headline(s)
+[run total] 1 request(s), 0 searches, input=4,101 output=179 cache_read=0 cache_write=0 tokens -> about $0.00
+
+[triage] 3/5 Arsenal must 'minimise risk' to Saka - Arteta  - Press-conference quote on Saka's return with a new angle beyond the Sky Sports fitness update already posted; notable team news for a key player.
+[triage] 1/5 Arteta jokes about the challenges of becoming a manager  - Light banter about his own career transition; not newsworthy for the account.
+
+[news] 3/5 Arsenal must 'minimise risk' to Saka - Arteta
+[memory] 48 post(s) from the last week
+
+=== WRITER DRAFTS ===
+
+[1] (reaction, 280 chars) 🩹 Arteta on Saka: "We're not going to rush him back."
+
+"We want to be really, really certain when he's back that he's in a bright condition and minimise every risk."
+Saka is expected to join first-team training in the coming days
+
+(via BBC Sport) https://www.bbc.co.uk/sport/football/articles/cmvgglgjeln3o?at_medium=RSS&at_campaign=rss
+#Arsenal
+
+
+=== EDITOR REVIEW ===
+
+[1] FIX: Quotes and facts match the digest, but the headline quote lacks a time cue and the layout needs a blank line; the quote also should end with its full stop inside the quote as published, and the post is not a repeat since no BBC Saka 'minimise risk' story was posted.
+    -> 🩹 Arteta on Saka: "We're not going to rush him back."
+
+"We want to be really, really certain when he's back that he's in a bright condition and minimise every risk."
+Saka is expected to join first-team training in the coming days
+
+(via BBC Sport) https://www.bbc.co.uk/sport/football/articles/cmvgglgjeln3o?at_medium=RSS&at_campaign=rss
+#Arsenal  (280 chars)
+
+[run total] 2 request(s), 0 searches, input=23,951 output=508 cache_read=0 cache_write=0 tokens -> about $0.05
+
+[autopost] posted: https://x.com/GunnerFanNews/status/2135767628123918683
+[done] posts today: 7/30, Claude spend today: ~$2.77/4.00
