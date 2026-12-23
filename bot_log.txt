@@ -1,39 +1,3 @@
-[x_reader] 0 new source post(s) on X
-[watcher] 1 new headline(s)
-[run total] 1 request(s), 0 searches, input=3,910 output=121 cache_read=0 cache_write=0 tokens -> about $0.00
-
-[triage] 2/5 Fleetwood hero Haughey loves taking the last penalty  - Fleetwood defender talking about a shootout win over Arsenal in the EFL Cup; not a central Arsenal story and only tangentially about Arsenal, so filler at best.
-[watcher] nothing big enough for a breaking post.
-[done] posts today: 3/30, Claude spend today: ~$2.31/4.00
-
-===== 2026-12-16 14:05 autopilot watch =====
-[x_reader] 0 new source post(s) on X
-[watcher] 2 new headline(s)
-[run total] 1 request(s), 0 searches, input=3,961 output=156 cache_read=0 cache_write=0 tokens -> about $0.00
-
-[triage] 1/5 When is the EFL Cup semi-final draw?  - Competition scheduling filler, not a meaningful Arsenal news item.
-[triage] 1/5 How to buy Arsenal vs Man United tickets in last-minute sale for Premier League match  - Ticketing content, not news; the fixture itself was already posted.
-[watcher] nothing big enough for a breaking post.
-[done] posts today: 3/30, Claude spend today: ~$2.31/4.00
-
-===== 2026-12-16 15:00 autopilot watch =====
-[x_reader] read 1 post(s), 1 account(s) -> $0.015
-[x_reader] 1 new source post(s) on X
-[watcher] 2 new headline(s)
-[run total] 1 request(s), 0 searches, input=4,080 output=170 cache_read=0 cache_write=0 tokens -> about $0.00
-
-[triage] 3/5 Arsenal won title despite most injuries in Europe  - Notable stat/record about Arsenal's injury record from a major outlet, worth a post but not urgent.
-[triage] 1/5 🎬 All-time favourite film   🤣 Funniest team-mate  🇳🇱 Dutch hero   A new contract staple – it's time for quickfire questions with Jurrien Timber! 🎙️ https://t.co/PftKPqdQLA  - Club marketing/content post about a contract story already posted; low value.
-
-[news] 3/5 Arsenal won title despite most injuries in Europe (BBC Sport)
-[memory] 63 post(s) from the last week
-
-=== WRITER DRAFTS ===
-
-[1] (confirmed, 239 chars) 🩹 Arsenal won the title despite the most injuries in Europe's top five leagues
-
-• 102 separate injuries last season
-• Man City, runners-up, had 50
 • Ødegaard had seven separate lay-offs
 
 (via BBC Sport) https://www.bbc.co.uk/sport/football/articles/cqn4e9kmmd7ro?at_medium=RSS&at_campaign=rss
@@ -3034,3 +2998,43 @@ Mikel Arteta says he has 'no intention' of letting Cristhian Mosquera leave Arse
 
 [autopost] posted: https://x.com/GunnerFanNews/status/2135749990479974872
 [done] posts today: 5/30, Claude spend today: ~$2.53/4.00
+
+===== 2026-12-23 15:00 autopilot watch =====
+[x_reader] read 1 post(s), 1 account(s) -> $0.015
+[x_reader] 1 new source post(s) on X
+[watcher] 1 new headline(s)
+[run total] 1 request(s), 0 searches, input=4,002 output=134 cache_read=0 cache_write=0 tokens -> about $0.00
+
+[triage] 3/5 🏴󠁧󠁢󠁥󠁮󠁧󠁿 Mikel Arteta when asked about Ethan Nwaneri possibly returning to Arsenal: “I haven’t said yes or no. We have the ability to do that”.  “That’s something that was really important because we d  - Notable Arteta quote from a top-tier reporter about a possible return of a player; the story is new and not in already_posted, though it's partial and the quote is cut off.
+
+[news] 3/5 Arteta comments on possibly bringing back Ethan Nwaneri from loan (Fabrizio Romano on X)
+[memory] 47 post(s) from the last week
+
+=== WRITER DRAFTS ===
+
+[1] (reaction, 223 chars) 🗣️ Arteta on Ethan Nwaneri possibly returning to Arsenal:
+
+"I haven't said yes or no. We have the ability to do that"
+
+Quote as reported by Fabrizio Romano on X
+
+(via @FabrizioRomano on X) https://x.com/FabrizioRomano/status/2135751139211579680
+#Arsenal
+
+
+=== EDITOR REVIEW ===
+
+[1] APPROVE: Quote matches the digest word for word, source is credited, the link is the feed item's own, the layout is fine, it's under 280 characters, and the story hasn't been posted before.
+    -> 🗣️ Arteta on Ethan Nwaneri possibly returning to Arsenal:
+
+"I haven't said yes or no. We have the ability to do that"
+
+Quote as reported by Fabrizio Romano on X
+
+(via @FabrizioRomano on X) https://x.com/FabrizioRomano/status/2135751139211579680
+#Arsenal  (223 chars)
+
+[run total] 2 request(s), 0 searches, input=21,153 output=425 cache_read=0 cache_write=0 tokens -> about $0.05
+
+[autopost] posted: https://x.com/GunnerFanNews/status/2135752498803601673
+[done] posts today: 6/30, Claude spend today: ~$2.59/4.00
