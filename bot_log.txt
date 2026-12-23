@@ -1,38 +1,3 @@
-===== 2026-12-16 13:00 autopilot watch =====
-[run total] 1 request(s), 7 searches, input=137,332 output=5,263 cache_read=0 cache_write=0 tokens -> about $0.72
-
-[memory] 62 post(s) from the last week
-
-=== WRITER DRAFTS ===
-
-[1] (rumour, 268 chars) RUMOUR: Bayern considering a move for Kai Havertz 👀
-
-Bild says Bayern see him as short-term cover for the injured Harry Kane
-They believe a €60m offer would be enough, as his contract enters its final 18 months in January
-
-(via ESPN) https://www.espn.com/soccer/story/_/id/50787460/transfer-rumors-news-bayern-arsenal-havertz-kane
-#Arsenal
-
-
-=== EDITOR REVIEW ===
-
-[1] APPROVE: All facts and the link match the ESPN/Bild item in the digest. It is labelled as a rumour, has not been posted before, is laid out well and is under 280 characters.
-    -> RUMOUR: Bayern considering a move for Kai Havertz 👀
-
-Bild says Bayern see him as short-term cover for the injured Harry Kane
-They believe a €60m offer would be enough, as his contract enters its final 18 months in January
-
-(via ESPN) https://www.espn.com/soccer/story/_/id/50787460/transfer-rumors-news-bayern-arsenal-havertz-kane
-#Arsenal  (268 chars)
-
-[run total] 2 request(s), 0 searches, input=36,550 output=2,144 cache_read=0 cache_write=0 tokens -> about $0.19
-
-[autopost] posted: https://x.com/GunnerFanNews/status/2133185834543366285
-[x_reader] 0 new source post(s) on X
-[watcher] 0 new headline(s)
-[done] posts today: 3/30, Claude spend today: ~$2.31/4.00
-
-===== 2026-12-16 13:45 autopilot watch =====
 [x_reader] 0 new source post(s) on X
 [watcher] 1 new headline(s)
 [run total] 1 request(s), 0 searches, input=3,910 output=121 cache_read=0 cache_write=0 tokens -> about $0.00
@@ -3033,3 +2998,39 @@ Sky Sports video: Arteta gives a fresh update on Bukayo Saka's fitness ahead of 
 
 [autopost] posted: https://x.com/GunnerFanNews/status/2135747430444568923
 [done] posts today: 4/30, Claude spend today: ~$2.47/4.00
+
+===== 2026-12-23 14:50 autopilot watch =====
+[x_reader] read 1 post(s), 1 account(s) -> $0.015
+[x_reader] 1 new source post(s) on X
+[watcher] 1 new headline(s)
+[run total] 1 request(s), 0 searches, input=3,756 output=131 cache_read=0 cache_write=0 tokens -> about $0.00
+
+[triage] 3/5 Mikel Arteta says he has 'no intention' of letting Cristhian Mosquera leave Arsenal in January. https://t.co/9Es0h86rNG  - Press-conference quote from Arteta on a notable topic (Mosquera's January future), not previously posted; reliable reporter, so worth a post.
+
+[news] 3/5 Arteta says he has no intention of letting Cristhian Mosquera leave Arsenal in January (reported by Charles Watts)
+[memory] 46 post(s) from the last week
+
+=== WRITER DRAFTS ===
+
+[1] (confirmed, 234 chars) 🚨 Arteta on Mosquera: "no intention" of letting him leave in January
+
+Mikel Arteta says he has no intention of letting Cristhian Mosquera leave Arsenal in the January window
+
+(via @charles_watts on X) https://x.com/charles_watts/status/2135749506205417977
+#Arsenal
+
+
+=== EDITOR REVIEW ===
+
+[1] FIX: The digest only says Arteta has 'no intention' of letting Mosquera leave in January; 'in the January window' adds a small unsupported detail, and the 'Arteta on Mosquera:' framing should not imply a direct quote from a press conference. I tightened the wording to match the tweet.
+    -> 🚨 Arteta on Mosquera: "no intention" of letting him leave in January
+
+Mikel Arteta says he has 'no intention' of letting Cristhian Mosquera leave Arsenal in January
+
+(via @charles_watts on X) https://x.com/charles_watts/status/2135749506205417977
+#Arsenal  (225 chars)
+
+[run total] 2 request(s), 0 searches, input=20,568 output=441 cache_read=0 cache_write=0 tokens -> about $0.05
+
+[autopost] posted: https://x.com/GunnerFanNews/status/2135749990479974872
+[done] posts today: 5/30, Claude spend today: ~$2.53/4.00
