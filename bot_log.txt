@@ -1,43 +1,4 @@
 
-[triage] 2/5 What Victor Osimhen has said about Galatasaray exit amid Arsenal and Tottenham transfer talk  - Generic transfer-linked commentary from a secondary angle; Osimhen is only linked, no confirmed or credible reported move, so filler-level.
-[watcher] nothing big enough for a breaking post.
-[done] posts today: 0/30, Claude spend today: ~$0.02/4.00
-
-===== 2026-12-16 10:00 autopilot watch =====
-[x_reader] read 1 post(s), 1 account(s) -> $0.015
-[x_reader] 1 new source post(s) on X
-[watcher] 1 new headline(s)
-[run total] 1 request(s), 0 searches, input=3,424 output=129 cache_read=0 cache_write=0 tokens -> about $0.00
-
-[triage] 4/5 Arsenal have confirmed Jurrien Timber has signed his new contract. The new deal runs until the summer of 2031.  Talks began towards the end of last season and after progressing during the summer an in  - Confirmed by the club per reporter post; new contract for a key defender is a big story, though the item is a reporter post relaying club confirmation, so rated 4 and not previously posted.
-
-[news] 4/5 Jurrien Timber signs new contract until summer 2031, confirmed by Arsenal
-[run total] 1 request(s), 3 searches, input=59,890 output=2,630 cache_read=0 cache_write=0 tokens -> about $0.32
-
-[memory] 60 post(s) from the last week
-
-=== WRITER DRAFTS ===
-
-[1] (rumour, 219 chars) RUMOUR: Timber signs new Arsenal deal to 2031 ✍️
-
-Charles Watts says the club have confirmed it, after an initial agreement in October
-Not on arsenal.com yet
-
-(via @charles_watts on X) https://x.com/charles_watts/status/2133140102322794741
-#Arsenal
-
-
-=== EDITOR REVIEW ===
-
-[1] FIX: The draft is accurately labelled as a rumour and uses the exact link, but 'Not on arsenal.com yet' overstates the digest, which only says an announcement couldn't be found and may exist, so that line is softened.
-    -> RUMOUR: Timber signs new Arsenal deal to 2031 ✍️
-
-Charles Watts says the club have confirmed it, after an initial agreement in October
-We haven't been able to verify it on arsenal.com yet
-
-(via @charles_watts on X) https://x.com/charles_watts/status/2133140102322794741
-#Arsenal  (249 chars)
-
 [run total] 2 request(s), 0 searches, input=29,565 output=1,626 cache_read=0 cache_write=0 tokens -> about $0.15
 
 [autopost] posted: https://x.com/GunnerFanNews/status/2133140437926068502
@@ -3037,3 +2998,46 @@ Not yet verified on arsenal.com
 
 [autopost] posted: https://x.com/GunnerFanNews/status/2135707362530922528
 [done] posts today: 1/30, Claude spend today: ~$0.48/4.00
+
+===== 2026-12-23 12:15 autopilot watch =====
+[x_reader] read 1 post(s), 1 account(s) -> $0.015
+[x_reader] 1 new source post(s) on X
+[watcher] 2 new headline(s)
+[run total] 1 request(s), 0 searches, input=3,209 output=231 cache_read=0 cache_write=0 tokens -> about $0.00
+
+[triage] 4/5 (covered) Arsenal make latest major contract decision as new deal confirmed  - This is the Hincapie contract story already posted via football.london on 23 Dec; it is the same story and adds nothing genuinely new beyond the already-posted rumour.
+[triage] 4/5 Finding his home at Arsenal ❤️   Piero Hincapie has signed a new deal with the club 🇪🇨  - Official club confirmation of a new contract upgrades the earlier unverified football.london rumour to confirmed news, so it deserves its own post as the verified update.
+
+[news] 4/5 Official @Arsenal X account confirms Piero Hincapie has signed a new deal
+[run total] 1 request(s), 4 searches, input=79,694 output=2,670 cache_read=0 cache_write=0 tokens -> about $0.41
+
+[memory] 43 post(s) from the last week
+
+=== WRITER DRAFTS ===
+
+[1] (confirmed, 249 chars) ✅ OFFICIAL: Piero Hincapié signs a new deal with Arsenal
+
+Confirmed by the club's official X account
+Contract length not yet announced
+Made 39 appearances in last season's title-winning campaign
+
+(via @Arsenal on X) https://x.com/Arsenal/status/2135710763570569248
+#Arsenal
+
+
+=== EDITOR REVIEW ===
+
+[1] APPROVE: The official @Arsenal X post is a genuine new development after this morning's rumour post, the facts match the digest, no terms are invented, and the layout and length are fine.
+    -> ✅ OFFICIAL: Piero Hincapié signs a new deal with Arsenal
+
+Confirmed by the club's official X account
+Contract length not yet announced
+Made 39 appearances in last season's title-winning campaign
+
+(via @Arsenal on X) https://x.com/Arsenal/status/2135710763570569248
+#Arsenal  (249 chars)
+
+[run total] 2 request(s), 0 searches, input=24,811 output=1,126 cache_read=0 cache_write=0 tokens -> about $0.12
+
+[autopost] posted: https://x.com/GunnerFanNews/status/2135711105330602472
+[done] posts today: 2/30, Claude spend today: ~$1.03/4.00
