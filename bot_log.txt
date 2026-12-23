@@ -1,43 +1,3 @@
-• Ødegaard had seven separate lay-offs
-
-(via BBC Sport) https://www.bbc.co.uk/sport/football/articles/cqn4e9kmmd7ro?at_medium=RSS&at_campaign=rss
-#Arsenal
-
-
-=== EDITOR REVIEW ===
-
-[1] APPROVE: All facts (102 injuries, City's 50, Ødegaard's seven lay-offs) match the BBC article, the link is the feed item's own, it is not a repeat, and the layout and length are fine.
-    -> 🩹 Arsenal won the title despite the most injuries in Europe's top five leagues
-
-• 102 separate injuries last season
-• Man City, runners-up, had 50
-• Ødegaard had seven separate lay-offs
-
-(via BBC Sport) https://www.bbc.co.uk/sport/football/articles/cqn4e9kmmd7ro?at_medium=RSS&at_campaign=rss
-#Arsenal  (239 chars)
-
-[run total] 2 request(s), 0 searches, input=28,259 output=466 cache_read=0 cache_write=0 tokens -> about $0.06
-
-[autopost] posted: https://x.com/GunnerFanNews/status/2133215802103111884
-[done] posts today: 4/30, Claude spend today: ~$2.39/4.00
-
-===== 2026-12-16 15:35 autopilot watch =====
-[x_reader] 0 new source post(s) on X
-[watcher] 1 new headline(s)
-[run total] 1 request(s), 0 searches, input=4,078 output=131 cache_read=0 cache_write=0 tokens -> about $0.00
-
-[triage] 2/5 (covered) Arsenal willing to spend eight-figure transfer fee on player yet to make senior debut  - Same Breno Sales transfer story already posted via ESPN/Daily Mail rumour on 14 Dec; this adds only a fee detail and no new development, so it is a repeat of the same rumour.
-[watcher] nothing big enough for a breaking post.
-[done] posts today: 4/30, Claude spend today: ~$2.39/4.00
-
-===== 2026-12-16 16:15 autopilot watch =====
-[x_reader] 0 new source post(s) on X
-[watcher] 1 new headline(s)
-[run total] 1 request(s), 0 searches, input=4,071 output=111 cache_read=0 cache_write=0 tokens -> about $0.00
-
-[triage] 1/5 Arsenal and Chelsea boost but trouble for Tottenham as easiest festive fixture schedules ranked  - Listicle-style fixture ranking from Evening Standard, not really substantive Arsenal news.
-[watcher] nothing big enough for a breaking post.
-[done] posts today: 4/30, Claude spend today: ~$2.39/4.00
 
 ===== 2026-12-16 18:00 autopilot watch =====
 [x_reader] read 1 post(s), 1 account(s) -> $0.015
@@ -3038,3 +2998,31 @@ Quote as reported by Fabrizio Romano on X
 
 [autopost] posted: https://x.com/GunnerFanNews/status/2135752498803601673
 [done] posts today: 6/30, Claude spend today: ~$2.59/4.00
+
+===== 2026-12-23 15:30 autopilot watch =====
+[x_reader] 0 new source post(s) on X
+[watcher] 1 new headline(s)
+[run total] 1 request(s), 0 searches, input=4,042 output=170 cache_read=0 cache_write=0 tokens -> about $0.00
+
+[triage] 3/5 Every word Mikel Arteta said on Crystal Palace, Saka's Arsenal return, Havertz and Mosquera  - Pre-match press conference with notable quotes on Saka, Havertz and Mosquera. Overlaps with already-posted Saka fitness and Mosquera items, but the roundup covers Havertz and wider pre-match comments, so it adds some genuinely new content.
+
+[news] 3/5 Every word Arteta said on Crystal Palace, Saka, Havertz and Mosquera (football.london press conference roundup)
+[memory] 48 post(s) from the last week
+
+=== WRITER DRAFTS ===
+
+[1] (reaction, 285 chars) 🗣️ Arteta on Saka, ahead of Crystal Palace: "He's very adamant to come back and he's in a good place, but now we need to time that last step."
+
+Not yet back in training, but if all goes to plan he will be at the end of the week
+
+(via football.london) https://www.football.london/arsenal-fc/news/every-word-mikel-arteta-said-35096771
+#Arsenal
+
+
+=== EDITOR REVIEW ===
+
+[1] REJECT: Already covered by the posted Saka fitness update today (Sky Sports, 'adamant to come back'), and the draft's 'back in training at end of week' detail is also a loose paraphrase of Arteta's words, so nothing new is added.
+
+[run total] 2 request(s), 0 searches, input=26,534 output=316 cache_read=0 cache_write=0 tokens -> about $0.06
+
+[done] posts today: 6/30, Claude spend today: ~$2.65/4.00
