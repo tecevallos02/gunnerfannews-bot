@@ -1,24 +1,3 @@
-[autopost] posted: https://x.com/GunnerFanNews/status/2133168029781352878
-[done] posts today: 2/30, Claude spend today: ~$1.40/4.00
-
-===== 2026-12-16 12:20 autopilot watch =====
-[x_reader] 0 new source post(s) on X
-[watcher] 1 new headline(s)
-[run total] 1 request(s), 0 searches, input=3,708 output=103 cache_read=0 cache_write=0 tokens -> about $0.00
-
-[triage] 1/5 Rashford to Arsenal?! O'Hara makes surprise transfer claim  - Pundit speculation about a January move with no new facts; recycled-style rumour from a pundit, low importance.
-[watcher] nothing big enough for a breaking post.
-[done] posts today: 2/30, Claude spend today: ~$1.40/4.00
-
-===== 2026-12-16 12:45 autopilot watch =====
-[x_reader] 0 new source post(s) on X
-[watcher] 1 new headline(s)
-[run total] 1 request(s), 0 searches, input=3,702 output=142 cache_read=0 cache_write=0 tokens -> about $0.00
-
-[triage] 2/5 Arsenal: Premier League panel deliver verdict on disallowed Riccardo Calafiori goal in Tottenham draw  - Post-match official verdict on a VAR call, a notable Arsenal story, but it is a reported referee review from a major outlet with a fairly minor angle; rated as worth a post at moderate importance.
-[watcher] nothing big enough for a breaking post.
-[done] posts today: 2/30, Claude spend today: ~$1.40/4.00
-
 ===== 2026-12-16 13:00 autopilot watch =====
 [run total] 1 request(s), 7 searches, input=137,332 output=5,263 cache_read=0 cache_write=0 tokens -> about $0.72
 
@@ -3019,3 +2998,38 @@ This account cannot create Posts longer than 280 characters. Shorten the text, o
 [run total] 1 request(s), 0 searches, input=12,938 output=215 cache_read=0 cache_write=0 tokens -> about $0.06
 
 [done] posts today: 3/30, Claude spend today: ~$2.42/4.00
+
+===== 2026-12-23 14:40 autopilot watch =====
+[x_reader] 0 new source post(s) on X
+[watcher] 1 new headline(s)
+[run total] 1 request(s), 0 searches, input=3,521 output=141 cache_read=0 cache_write=0 tokens -> about $0.00
+
+[triage] 3/5 'He's adamant to come back!' - Arteta provides update on Saka  - Fresh Arteta press-conference quote on Saka's fitness, a notable injury/fitness update that adds new detail beyond the 21 Dec Saka team news post (which only cited Standard listing a possible return date). Worth a post.
+
+[news] 3/5 'He's adamant to come back!' - Arteta provides update on Saka
+[memory] 45 post(s) from the last week
+
+=== WRITER DRAFTS ===
+
+[1] (reaction, 212 chars) 🩹 Arteta on Saka: "He's adamant to come back!"
+
+Sky Sports video: Arteta gives a fresh update on Bukayo Saka's fitness ahead of Sunday's trip to Crystal Palace.
+
+(via Sky Sports) https://www.skysports.com/watch/video/13627091/mikel-arteta-provides-update-on-bukayo-saka-hes-adamant-to-come-back
+#Arsenal
+
+
+=== EDITOR REVIEW ===
+
+[1] FIX: The quote "He's adamant to come back!" is a Sky headline, not a word-for-word Arteta quote, so the attribution to Arteta must be reworded; the rest is supported by the digest.
+    -> 🩹 Sky Sports on Saka: "He's adamant to come back!"
+
+Sky Sports video: Arteta gives a fresh update on Bukayo Saka's fitness ahead of Sunday's trip to Crystal Palace.
+
+(via Sky Sports) https://www.skysports.com/watch/video/13627091/mikel-arteta-provides-update-on-bukayo-saka-hes-adamant-to-come-back
+#Arsenal  (216 chars)
+
+[run total] 2 request(s), 0 searches, input=21,378 output=487 cache_read=0 cache_write=0 tokens -> about $0.05
+
+[autopost] posted: https://x.com/GunnerFanNews/status/2135747430444568923
+[done] posts today: 4/30, Claude spend today: ~$2.47/4.00
