@@ -1,31 +1,3 @@
-
-[triage] 2/5 How Antonio Nusa would transform Arsenal in £100m transfer gamble  - Opinion/analysis piece about the Nusa target with no new facts; the transfer interest itself was already posted as rumour.
-[watcher] nothing big enough for a breaking post.
-[done] posts today: 1/30, Claude spend today: ~$0.06/4.00
-
-===== 2026-12-17 08:45 autopilot watch =====
-[x_reader] 0 new source post(s) on X
-[watcher] 1 new headline(s)
-[run total] 1 request(s), 0 searches, input=3,258 output=106 cache_read=0 cache_write=0 tokens -> about $0.00
-
-[triage] 2/5 The evolution of Arsenal - what is the next step for Arteta?  - Opinion/analysis piece about tactics with no new facts or quotes; closer to filler than news.
-[watcher] nothing big enough for a breaking post.
-[done] posts today: 1/30, Claude spend today: ~$0.06/4.00
-
-===== 2026-12-17 08:55 autopilot watch =====
-[x_reader] 0 new source post(s) on X
-[watcher] 1 new headline(s)
-[run total] 1 request(s), 0 searches, input=3,266 output=118 cache_read=0 cache_write=0 tokens -> about $0.00
-
-[triage] 3/5 Arsenal handed huge pay out from FIFA as Premier League clubs strike £195m deal  - Official-ish club finance news about a FIFA payout to Arsenal and other PL clubs; notable club news worth a post, not already covered.
-
-[news] 3/5 Arsenal handed huge pay out from FIFA as Premier League clubs strike £195m deal
-[memory] 57 post(s) from the last week
-
-=== WRITER DRAFTS ===
-
-[1] (confirmed, 222 chars) 💰 Arsenal set for a FIFA windfall
-
 FIFA agreed a £195m deal on Club World Cup solidarity funds
 • Arsenal get £502,000
 • Liverpool £670k, Man Utd £633k, Spurs £452k
@@ -3025,4 +2997,13 @@ He says the squad is "not too big", after Lewis-Skelly was left out v Man United
 
 [run total] 2 request(s), 0 searches, input=24,476 output=660 cache_read=0 cache_write=0 tokens -> about $0.06
 
+[done] posts today: 7/30, Claude spend today: ~$2.84/4.00
+
+===== 2026-12-23 22:55 autopilot watch =====
+[x_reader] 0 new source post(s) on X
+[watcher] 1 new headline(s)
+[run total] 1 request(s), 0 searches, input=4,218 output=176 cache_read=0 cache_write=0 tokens -> about $0.00
+
+[triage] 3/5 (covered) Ethan Nwaneri recall: Arsenal handed transfer boost as Mikel Arteta says ‘yes’ to January deal  - Already posted Arteta's Nwaneri comment ('I haven't said yes or no') from Romano; this headline claims Arteta said yes, which conflicts with the earlier quote and is a rewording of the same Nwaneri story, adding no genuinely new confirmed fact.
+[watcher] nothing big enough for a breaking post.
 [done] posts today: 7/30, Claude spend today: ~$2.84/4.00
