@@ -1,13 +1,4 @@
 [watcher] 1 new headline(s)
-[run total] 1 request(s), 0 searches, input=3,441 output=111 cache_read=0 cache_write=0 tokens -> about $0.00
-
-[triage] 1/5 Ex-Arsenal and Chelsea star Jorginho handed ban after failed drugs test  - Former player, not about current Arsenal first team; other club and ban news is not Arsenal news, so it rates as 1.
-[watcher] nothing big enough for a breaking post.
-[done] posts today: 2/30, Claude spend today: ~$0.13/4.00
-
-===== 2026-12-17 11:40 autopilot watch =====
-[x_reader] 0 new source post(s) on X
-[watcher] 1 new headline(s)
 [run total] 1 request(s), 0 searches, input=3,432 output=92 cache_read=0 cache_write=0 tokens -> about $0.00
 
 [triage] 2/5 ‘Unbelievably good’: Arsenal tipped to make ‘frightening’ £100m transfer  - Vague transfer speculation with no named target or reliable source; recycled-style tipping piece, at most filler.
@@ -3007,3 +2998,40 @@ He says the squad is "not too big", after Lewis-Skelly was left out v Man United
 [triage] 2/5 Do Arsenal have a midfield dilemma?  - Opinion column with no new facts; generic analysis of midfield selection, so filler at best.
 [watcher] nothing big enough for a breaking post.
 [done] posts today: 0/30, Claude spend today: ~$0.00/4.00
+
+===== 2026-12-24 09:30 autopilot watch =====
+[x_reader] 0 new source post(s) on X
+[watcher] 1 new headline(s)
+[run total] 1 request(s), 0 searches, input=3,002 output=149 cache_read=0 cache_write=0 tokens -> about $0.00
+
+[triage] 3/5 Arsenal boost as RB Leipzig ‘lower Antonio Nusa asking price’ after transfer meeting  - Credible transfer development from a major outlet about an Arsenal target, but only a rumour-level story; the already-posted Sky item covered the Nusa pursuit generally, and this adds a new price detail, so it is worth a post.
+
+[news] 3/5 Arsenal boost as RB Leipzig lower Antonio Nusa asking price after transfer meeting
+[memory] 45 post(s) from the last week
+
+=== WRITER DRAFTS ===
+
+[1] (rumour, 267 chars) RUMOUR: Leipzig may lower their Nusa asking price 💰
+
+Kicker reports (via Evening Standard) Leipzig would now entertain offers closer to €100m (£84m) for the winger
+They still want to keep him until the summer
+
+(via Evening Standard) https://www.standard.co.uk/sport/football/arsenal-fc-transfer-news-nusa-asking-price-b1310138.html
+#Arsenal
+
+
+=== EDITOR REVIEW ===
+
+[1] FIX: Facts match the digest, but the post should say 'Kicker' and Evening Standard once each cleanly, and the 'still want to keep him until summer' line should be attributed as reported and fit the layout.
+    -> RUMOUR: Leipzig may lower their Nusa asking price 💰
+
+Kicker reports Leipzig would now entertain offers closer to €100m (£84m) for the winger
+The Evening Standard says they remain determined to keep him until the summer
+
+(via Evening Standard) https://www.standard.co.uk/sport/football/arsenal-fc-transfer-news-nusa-asking-price-b1310138.html
+#Arsenal  (277 chars)
+
+[run total] 2 request(s), 0 searches, input=22,578 output=480 cache_read=0 cache_write=0 tokens -> about $0.05
+
+[autopost] posted: https://x.com/GunnerFanNews/status/2136031807959085416
+[done] posts today: 1/30, Claude spend today: ~$0.05/4.00
