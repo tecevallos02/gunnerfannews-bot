@@ -1,12 +1,3 @@
-[watcher] 1 new headline(s)
-[run total] 1 request(s), 0 searches, input=3,875 output=124 cache_read=0 cache_write=0 tokens -> about $0.00
-
-[triage] 3/5 'My job is to give everything!' - Timber eager to win more at Arsenal  - Post-signing interview quotes from Timber are notable player comments, but the contract itself is already posted; this is a different angle (his ambitions), so it is worth a post as a quote piece.
-
-[news] 3/5 Timber eager to win more at Arsenal - post-contract interview quotes
-[memory] 60 post(s) from the last week
-
-=== WRITER DRAFTS ===
 
 [1] (reaction, 226 chars) 🎥 Timber on his new Arsenal deal: "My job is to give everything!"
 
@@ -3007,3 +2998,68 @@ Nusa remains the priority target
 [triage] 1/5 Merson: Vini signing would be Box Office  - Pundit opinion about a Vinicius transfer that is only a recycled rumour; no new facts, and the Vini interest was already posted today.
 [watcher] nothing big enough for a breaking post.
 [done] posts today: 2/30, Claude spend today: ~$0.19/4.00
+
+===== 2026-12-24 13:00 autopilot watch =====
+[run total] 1 request(s), 8 searches, input=126,973 output=5,097 cache_read=0 cache_write=0 tokens -> about $0.69
+
+[memory] 47 post(s) from the last week
+
+=== WRITER DRAFTS ===
+
+[1] (confirmed, 260 chars) 🩹 Saka ahead of schedule, says Arteta
+
+Arteta: Saka is "actually ahead of where we believed that he could be"
+Back in full training? "Not yet."
+arsenal.com says Sunday's Palace trip will likely come too soon
+
+(via arsenal.com) https://www.arsenal.com/news/arteta-offers-saka-injury-update-before-christmas-fixtures-ayfxA5V48pYD
+#Arsenal
+
+[2] (fixture, 193 chars) 📺 Crystal Palace v Arsenal: how to watch
+
+Premier League · Sunday 27 December
+Selhurst Park · 7pm UK
+UK viewers: Sky Sports Main Event
+
+(via arsenal.com) https://www.arsenal.com/news/how-to-watch-crystal-palace-v-arsenal-live-on-tv-aS0CB6A8zu1k
+#Arsenal #COYG
+
+[3] (rumour, 241 chars) RUMOUR: David Raya in talks over a new Arsenal contract ✍️
+
+ESPN sources say the goalkeeper is in talks over a new deal
+Comes after Hincapié joined Rice and Timber in signing long-term contracts
+
+(via ESPN) https://www.espn.com/soccer/story/_/id/50865819/piero-hincapie-arsenal-contract
+#Arsenal
+
+
+=== EDITOR REVIEW ===
+
+[1] REJECT: Repeats the Saka update from Arteta's 23 Dec press conference, already covered twice yesterday with no genuinely new development.
+
+[2] APPROVE: Kick-off time, venue, date and TV channel all match the digest, and the broadcast details weren't in earlier fixture posts.
+    -> 📺 Crystal Palace v Arsenal: how to watch
+
+Premier League · Sunday 27 December
+Selhurst Park · 7pm UK
+UK viewers: Sky Sports Main Event
+
+(via arsenal.com) https://www.arsenal.com/news/how-to-watch-crystal-palace-v-arsenal-live-on-tv-aS0CB6A8zu1k
+#Arsenal #COYG  (193 chars)
+
+[3] APPROVE: A new story that is correctly labelled as a rumour, credits ESPN, and links the ESPN article that reports the Raya talks.
+    -> RUMOUR: David Raya in talks over a new Arsenal contract ✍️
+
+ESPN sources say the goalkeeper is in talks over a new deal
+Comes after Hincapié joined Rice and Timber in signing long-term contracts
+
+(via ESPN) https://www.espn.com/soccer/story/_/id/50865819/piero-hincapie-arsenal-contract
+#Arsenal  (241 chars)
+
+[run total] 2 request(s), 0 searches, input=36,192 output=3,153 cache_read=0 cache_write=0 tokens -> about $0.21
+
+[autopost] posted: https://x.com/GunnerFanNews/status/2136084983320031253
+[autopost] posted: https://x.com/GunnerFanNews/status/2136084984267948410
+[x_reader] 0 new source post(s) on X
+[watcher] 0 new headline(s)
+[done] posts today: 4/30, Claude spend today: ~$1.09/4.00
