@@ -1,68 +1,3 @@
-
-[1] (reaction, 226 chars) 🎥 Timber on his new Arsenal deal: "My job is to give everything!"
-
-Sky Sports video: Timber says he's eager to win more trophies with the Gunners after renewing his contract.
-
-(via Sky Sports) https://www.skysports.com/watch/video/13625045/jurrien-timber-eager-to-win-more-at-arsenal
-#Arsenal
-
-
-=== EDITOR REVIEW ===
-
-[1] FIX: The quote is in the headline, but the digest only has a loose summary, so 'says he's eager' is paraphrase; the post also needs 'Timber:' attribution and the dull 'Sky Sports video' wording tightened without adding facts.
-    -> 🎥 Timber on his new Arsenal deal: "My job is to give everything!"
-
-Sky Sports video: Timber is eager to win more with Arsenal after renewing his contract.
-
-(via Sky Sports) https://www.skysports.com/watch/video/13625045/jurrien-timber-eager-to-win-more-at-arsenal
-#Arsenal  (206 chars)
-
-[run total] 2 request(s), 0 searches, input=26,038 output=437 cache_read=0 cache_write=0 tokens -> about $0.06
-
-[autopost] posted: https://x.com/GunnerFanNews/status/2133639815727853980
-[done] posts today: 5/30, Claude spend today: ~$0.95/4.00
-
-===== 2026-12-17 19:20 autopilot watch =====
-[x_reader] read 1 post(s), 1 account(s) -> $0.015
-[x_reader] 1 new source post(s) on X
-[watcher] 1 new headline(s)
-[run total] 1 request(s), 0 searches, input=4,136 output=129 cache_read=0 cache_write=0 tokens -> about $0.00
-
-[triage] 3/5 🚨 RB Leipzig director Schafer announces Antonio Nusa will not leave the club in January.  “We will keep Antonio at RB Leipzig beyond the winter transfer window. We need him and the plan is clear”, tol  - Credible club-side statement from Leipzig director directly affects Arsenal's Nusa pursuit; new information beyond prior rumour posts, though only relayed via a reporter's X post.
-
-[news] 3/5 RB Leipzig director Schafer says Antonio Nusa will not leave in January
-[memory] 61 post(s) from the last week
-
-=== WRITER DRAFTS ===
-
-[1] (confirmed, 256 chars) 🚨 RB Leipzig say Antonio Nusa is staying in January
-
-Director Schafer told Sky Sport DE: "We will keep Antonio at RB Leipzig beyond the winter transfer window. We need him and the plan is clear"
-
-(via @FabrizioRomano on X) https://x.com/FabrizioRomano/status/2133643171162972258
-#Arsenal
-
-
-=== EDITOR REVIEW ===
-
-[1] APPROVE: Quote matches the digest exactly, Schafer, Sky Sport DE and Romano are correctly credited, the link is exact, and it is a new development on Nusa that is under 280 characters.
-    -> 🚨 RB Leipzig say Antonio Nusa is staying in January
-
-Director Schafer told Sky Sport DE: "We will keep Antonio at RB Leipzig beyond the winter transfer window. We need him and the plan is clear"
-
-(via @FabrizioRomano on X) https://x.com/FabrizioRomano/status/2133643171162972258
-#Arsenal  (256 chars)
-
-[run total] 2 request(s), 0 searches, input=25,485 output=444 cache_read=0 cache_write=0 tokens -> about $0.06
-
-[autopost] posted: https://x.com/GunnerFanNews/status/2133643544308895813
-[done] posts today: 6/30, Claude spend today: ~$1.02/4.00
-
-===== 2026-12-17 23:10 autopilot watch =====
-[x_reader] 0 new source post(s) on X
-[watcher] 1 new headline(s)
-[run total] 1 request(s), 0 searches, input=4,168 output=120 cache_read=0 cache_write=0 tokens -> about $0.00
-
 [triage] 3/5 (covered) Transfer Centre LIVE! Arsenal's hopes of signing Nusa dealt blow  - Live blog about Nusa; the Leipzig director saying Nusa will stay in January was already posted, so this only repeats that story without new facts.
 [watcher] nothing big enough for a breaking post.
 [done] posts today: 6/30, Claude spend today: ~$1.02/4.00
@@ -3062,4 +2997,13 @@ Comes after Hincapié joined Rice and Timber in signing long-term contracts
 [autopost] posted: https://x.com/GunnerFanNews/status/2136084984267948410
 [x_reader] 0 new source post(s) on X
 [watcher] 0 new headline(s)
+[done] posts today: 4/30, Claude spend today: ~$1.09/4.00
+
+===== 2026-12-24 14:00 autopilot watch =====
+[x_reader] 0 new source post(s) on X
+[watcher] 1 new headline(s)
+[run total] 1 request(s), 0 searches, input=3,821 output=104 cache_read=0 cache_write=0 tokens -> about $0.00
+
+[triage] 2/5 Sutton's predictions v Everything Everything drummer Michael Spearman  - Generic prediction feature with no new Arsenal facts; filler at best, mostly not about Arsenal specifically.
+[watcher] nothing big enough for a breaking post.
 [done] posts today: 4/30, Claude spend today: ~$1.09/4.00
