@@ -1,12 +1,3 @@
-[triage] 3/5 The five players set to miss Arsenal vs Man Utd as Mikel Arteta gets welcome news  - Team news and injury/availability update for Sunday's match; notable and not yet posted, though it overlaps partly with the Saka and Zubimendi injury update already posted.
-
-[news] 3/5 Five players set to miss Arsenal vs Man Utd, Arteta gets welcome news
-[memory] 53 post(s) from the last week
-
-=== WRITER DRAFTS ===
-
-[1] (fixture, 268 chars) 🩹 Arsenal team news v Man Utd (Sun)
-
 • Zubimendi expected back, likely among the subs
 • Saka definitely out, but Arteta is hopeful of a return later this month
 • Man Utd without Baleba, Ugarte, Yoro and Sesko
@@ -3007,3 +2998,13 @@ Comes after Hincapié joined Rice and Timber in signing long-term contracts
 [triage] 1/5 Lamine Yamal drops shock Arsenal hint as Barcelona star urged to make transfer  - Clickbait-style story about a Barcelona player spotted in a shirt on holiday; speculative, not really Arsenal news.
 [watcher] nothing big enough for a breaking post.
 [done] posts today: 4/30, Claude spend today: ~$1.09/4.00
+
+===== 2026-12-25 06:05 autopilot watch =====
+[x_reader] 0 new source post(s) on X
+[watcher] 2 new headline(s)
+[run total] 1 request(s), 0 searches, input=3,503 output=149 cache_read=0 cache_write=0 tokens -> about $0.00
+
+[triage] 1/5 Arteta gifted Arsenal Christmas presents! But what do they mean to him?  - Light banter video feature with no news, not worth a post.
+[triage] 2/5 Arsenal fixture dream set to end with a thud as Mikel Arteta faces Premier League title blow  - Generic opinion/preview-style fixture piece with no new facts on Arsenal.
+[watcher] nothing big enough for a breaking post.
+[done] posts today: 0/30, Claude spend today: ~$0.00/4.00
