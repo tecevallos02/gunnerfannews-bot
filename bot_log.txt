@@ -1,13 +1,3 @@
-• Zubimendi expected back, likely among the subs
-• Saka definitely out, but Arteta is hopeful of a return later this month
-• Man Utd without Baleba, Ugarte, Yoro and Sesko
-
-(via football.london) https://www.football.london/arsenal-fc/news/arsenal-injury-news-man-utd-35067816
-#Arsenal
-
-
-=== EDITOR REVIEW ===
-
 [1] FIX: Facts match the digest, but the Zubimendi/Saka updates were already posted on 17 Dec and Arteta's Saka quote was used earlier; the new part is the confirmed Man Utd absentees, and Saka's "later this month" is the article's wording; I tightened the layout and kept it accurate, noting Man Utd absentees are 'expected'. [code: shortened from 283 chars]
     -> 🩹 Arsenal team news v Man Utd (Sun)
 
@@ -3006,5 +2996,15 @@ Comes after Hincapié joined Rice and Timber in signing long-term contracts
 
 [triage] 1/5 Arteta gifted Arsenal Christmas presents! But what do they mean to him?  - Light banter video feature with no news, not worth a post.
 [triage] 2/5 Arsenal fixture dream set to end with a thud as Mikel Arteta faces Premier League title blow  - Generic opinion/preview-style fixture piece with no new facts on Arsenal.
+[watcher] nothing big enough for a breaking post.
+[done] posts today: 0/30, Claude spend today: ~$0.00/4.00
+
+===== 2026-12-25 08:10 autopilot watch =====
+[x_reader] 0 new source post(s) on X
+[watcher] 2 new headline(s)
+[run total] 1 request(s), 0 searches, input=3,461 output=168 cache_read=0 cache_write=0 tokens -> about $0.00
+
+[triage] 1/5 Arsenal stars joined by Chelsea dependable in our London team of the year 2026  - Listicle/clickbait-style content with no new Arsenal news.
+[triage] 2/5 Arsenal's dream January transfer window as £100m star and talented midfielder arrive  - Speculative hypothetical transfer piece with no new confirmed facts; recycled Nusa/midfield rumours.
 [watcher] nothing big enough for a breaking post.
 [done] posts today: 0/30, Claude spend today: ~$0.00/4.00
