@@ -1,13 +1,4 @@
 
-[x_reader] 0 new source post(s) on X
-[watcher] 1 new headline(s)
-[run total] 1 request(s), 0 searches, input=3,223 output=150 cache_read=0 cache_write=0 tokens -> about $0.00
-
-[triage] 3/5 Arsenal press conference LIVE: Mikel Arteta on Manchester United, Saka return and Pochettino  - Arteta pre-match press conference with notable topics (Saka return, Pochettino) is worth a post; not yet covered by already_posted, though Saka return partly overlaps the injury update, the press conference itself is a distinct angle.
-
-[news] 3/5 Arsenal press conference LIVE: Arteta on Manchester United, Saka return and Pochettino
-[memory] 53 post(s) from the last week
-
 === WRITER DRAFTS ===
 
 [1] (fixture, 285 chars) 🎙️ Arteta's pre-Man United press conference is under way
@@ -3005,5 +2996,14 @@ Arteta on a January return: "I haven't said yes or no."
 [run total] 1 request(s), 0 searches, input=3,735 output=119 cache_read=0 cache_write=0 tokens -> about $0.00
 
 [triage] 1/5 (covered) Arsenal's first January transfer 'decided' as Antonio Nusa verdict reached  - Clickbait-style football.london headline recycling the Nusa transfer saga already covered repeatedly in already_posted with no new confirmed facts.
+[watcher] nothing big enough for a breaking post.
+[done] posts today: 2/30, Claude spend today: ~$0.82/4.00
+
+===== 2026-12-25 17:25 autopilot watch =====
+[x_reader] 0 new source post(s) on X
+[watcher] 1 new headline(s)
+[run total] 1 request(s), 0 searches, input=3,757 output=86 cache_read=0 cache_write=0 tokens -> about $0.00
+
+[triage] 1/5 Mauricio Pochettino hauls Manchester United in for Christmas Day training as crunch clashes loom  - About Manchester United, not Arsenal; other club news is rated 1.
 [watcher] nothing big enough for a breaking post.
 [done] posts today: 2/30, Claude spend today: ~$0.82/4.00
