@@ -1,12 +1,3 @@
-
-
-=== EDITOR REVIEW ===
-
-[1] FIX: Facts match the digest, but 'is under way' is unsupported (the live blog only says Arteta faces the media) and the post is too long a paragraph; trimmed wording and fixed layout.
-    -> 🎙️ Arteta's pre-Man United press conference
-
-Saka's return and Pochettino's United are the big topics.
-Arsenal come in off the 4-1 win over Bournemouth.
 United sit joint bottom after losing at Crystal Palace.
 
 (via football.london) https://www.football.london/arsenal-fc/news/arsenal-press-conference-live-mikel-35073115
@@ -3007,3 +2998,32 @@ Arteta on a January return: "I haven't said yes or no."
 [triage] 2/5 Arsenal line-ups vs Crystal Palace decided as bold William Saliba and Max Dowman decisions made  - Predicted line-ups are filler per the desk guidelines; the account posts its own line-up post instead.
 [watcher] nothing big enough for a breaking post.
 [done] posts today: 0/30, Claude spend today: ~$0.00/4.00
+
+===== 2026-12-26 07:10 autopilot watch =====
+[x_reader] 0 new source post(s) on X
+[watcher] 1 new headline(s)
+[run total] 1 request(s), 0 searches, input=2,481 output=140 cache_read=0 cache_write=0 tokens -> about $0.00
+
+[triage] 3/5 The 8 players set to miss Crystal Palace vs Arsenal as Bukayo Saka update issued  - Injury and team news for Arsenal ahead of the Palace match; worth a post, though it is a listicle-style headline with a Saka update, so kept at 3 for the fitness detail.
+
+[news] 3/5 football.london: The 8 players set to miss Crystal Palace vs Arsenal as Bukayo Saka update issued
+[memory] 40 post(s) from the last week
+
+=== WRITER DRAFTS ===
+
+[1] (confirmed, 289 chars) 🩹 Arsenal team news v Palace: Saka still out, but Arteta is upbeat
+
+Saka is yet to return to full training. Arteta: "he's actually ahead of where we believed that he could be."
+Palace without Mateta (hamstring, out at least a month)
+
+(via football.london) https://www.football.london/arsenal-fc/news/8-players-set-miss-crystal-35098981
+#Arsenal
+
+
+=== EDITOR REVIEW ===
+
+[1] REJECT: too long (296 chars)
+
+[run total] 2 request(s), 0 searches, input=20,661 output=674 cache_read=0 cache_write=0 tokens -> about $0.05
+
+[done] posts today: 0/30, Claude spend today: ~$0.05/4.00
