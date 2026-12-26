@@ -1,13 +1,4 @@
 
-=== WRITER DRAFTS ===
-
-[1] (fixture, 285 chars) 🎙️ Arteta's pre-Man United press conference is under way
-
-Saka's return and Pochettino's United are the big topics. Arsenal come in off the 4-1 win over Bournemouth, while United sit joint bottom after losing at Crystal Palace.
-
-(via football.london) https://www.football.london/arsenal-fc/news/arsenal-press-conference-live-mikel-35073115
-#Arsenal
-
 
 === EDITOR REVIEW ===
 
@@ -3007,3 +2998,12 @@ Arteta on a January return: "I haven't said yes or no."
 [triage] 1/5 Mauricio Pochettino hauls Manchester United in for Christmas Day training as crunch clashes loom  - About Manchester United, not Arsenal; other club news is rated 1.
 [watcher] nothing big enough for a breaking post.
 [done] posts today: 2/30, Claude spend today: ~$0.82/4.00
+
+===== 2026-12-26 07:00 autopilot watch =====
+[x_reader] 0 new source post(s) on X
+[watcher] 1 new headline(s)
+[run total] 1 request(s), 0 searches, input=2,475 output=96 cache_read=0 cache_write=0 tokens -> about $0.00
+
+[triage] 2/5 Arsenal line-ups vs Crystal Palace decided as bold William Saliba and Max Dowman decisions made  - Predicted line-ups are filler per the desk guidelines; the account posts its own line-up post instead.
+[watcher] nothing big enough for a breaking post.
+[done] posts today: 0/30, Claude spend today: ~$0.00/4.00
