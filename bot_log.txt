@@ -1,55 +1,3 @@
-(via Evening Standard) https://www.standard.co.uk/sport/football/arsenal-fc-saka-injury-arteta-b1309560.html
-#Arsenal
-
-
-=== EDITOR REVIEW ===
-
-[1] FIX: Facts and quote match the digest and the link is correct, but the Saka quote was unclear on 'train', and 'Soon' is accurate; the headline slightly overstates, so I tightened it to match the article and added the date for the Sunday game.
-    -> 🩹 Arteta on Saka: back in training "soon"
-
-Saka won't face Man United on Sunday, with Arsenal likely to be cautious.
-Arteta on when he'll train: "Soon"
-
-(via Evening Standard) https://www.standard.co.uk/sport/football/arsenal-fc-saka-injury-arteta-b1309560.html
-#Arsenal  (209 chars)
-
-[run total] 2 request(s), 0 searches, input=25,343 output=455 cache_read=0 cache_write=0 tokens -> about $0.06
-
-[autopost] posted: https://x.com/GunnerFanNews/status/2133938011381375103
-[done] posts today: 4/30, Claude spend today: ~$1.99/4.00
-
-===== 2026-12-18 14:55 autopilot watch =====
-[x_reader] read 1 post(s), 1 account(s) -> $0.015
-[x_reader] 1 new source post(s) on X
-[watcher] 2 new headline(s)
-[run total] 1 request(s), 0 searches, input=4,049 output=246 cache_read=0 cache_write=0 tokens -> about $0.00
-
-[triage] 2/5 (covered) Every word Mikel Arteta said on Man Utd struggles, Bukayo Saka latest and Martin Odegaard talks  - Same pre-match press conference already posted in multiple angles (Odegaard talks, Man Utd underestimation, Saka update); transcript adds nothing new.
-[triage] 3/5 🗒️ Early team news 🎉 Seven years in charge 👀 Our opponents  Read every word from Mikel's pre-Manchester United press conference 👇  - Official club post confirms Arteta marks seven years in charge, a notable milestone not yet posted; early team news teaser is lightweight but the seven-years angle is a new fact.
-
-[news] 3/5 Official club account: early team news, seven years in charge for Arteta, read full pre-Man United press conference
-[memory] 57 post(s) from the last week
-
-=== WRITER DRAFTS ===
-
-[1] (reaction, 221 chars) 🗒️ Arsenal share Arteta's pre-Man United press conference
-
-The club's post flags early team news, Arteta's seven years in charge and a look at the opponents.
-
-Source: @Arsenal on X https://x.com/Arsenal/status/2133938413812457513
-#Arsenal #COYG
-
-
-=== EDITOR REVIEW ===
-
-[1] REJECT: Press conference already covered in earlier posts (live, Saka, Odegaard, Man Utd quotes) and this only repeats the club's teaser with nothing new, plus it reads like the official club account.
-
-[run total] 2 request(s), 0 searches, input=23,810 output=282 cache_read=0 cache_write=0 tokens -> about $0.05
-
-[done] posts today: 4/30, Claude spend today: ~$2.06/4.00
-
-===== 2026-12-18 15:05 autopilot watch =====
-[x_reader] 0 new source post(s) on X
 [watcher] 1 new headline(s)
 [run total] 1 request(s), 0 searches, input=3,929 output=141 cache_read=0 cache_write=0 tokens -> about $0.00
 
@@ -3050,3 +2998,12 @@ Palace without in-form forward Jean-Philippe Mateta, ruled out for weeks with a 
 [x_reader] 0 new source post(s) on X
 [watcher] 0 new headline(s)
 [done] posts today: 2/30, Claude spend today: ~$0.88/4.00
+
+===== 2026-12-26 22:40 autopilot watch =====
+[x_reader] 0 new source post(s) on X
+[watcher] 1 new headline(s)
+[run total] 1 request(s), 0 searches, input=2,860 output=158 cache_read=0 cache_write=0 tokens -> about $0.00
+
+[triage] 3/5 (covered) Mikel Arteta reveals Arsenal transfer demand amid new update on Antonio Nusa deal  - Nusa asking price and Arsenal's priority interest were already posted on 24 Dec via Kicker and Sky Sports; this item only restates the same transfer situation with no genuinely new fact beyond an Arteta comment that is not clearly new.
+[watcher] nothing big enough for a breaking post.
+[done] posts today: 2/30, Claude spend today: ~$0.89/4.00
