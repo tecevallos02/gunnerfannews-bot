@@ -1,14 +1,4 @@
 
-[run total] 2 request(s), 0 searches, input=24,878 output=386 cache_read=0 cache_write=0 tokens -> about $0.05
-
-[autopost] posted: https://x.com/GunnerFanNews/status/2134721923762287080
-[done] posts today: 8/30, Claude spend today: ~$2.24/4.00
-
-===== 2026-12-20 19:05 autopilot watch =====
-[matchday] Manchester United at Arsenal (Premier League) KO 4:30pm UK / 11:30am ET
-[matchday] -> post-match thread
-[run total] 1 request(s), 2 searches, input=62,674 output=4,148 cache_read=0 cache_write=0 tokens -> about $0.35
-
 [x_reader] read 100 post(s), 0 account(s) -> $0.500
 [memory] 60 post(s) from the last week
 
@@ -3006,5 +2996,15 @@ Arsenal's lead was cut from six to four points after the 1-1 draw
 [run total] 1 request(s), 0 searches, input=5,470 output=132 cache_read=0 cache_write=0 tokens -> about $0.00
 
 [triage] 2/5 (covered) Should Arsenal's goal have been ruled out for handball?  - Same VAR controversy already covered by the Thomas Frank post; pundit discussion adds little new beyond the already posted reaction.
+[watcher] nothing big enough for a breaking post.
+[done] posts today: 19/30, Claude spend today: ~$3.49/4.00
+
+===== 2026-12-27 23:25 autopilot watch =====
+[safety] spend cap: $3.49 spent today, cap $4.00. Skipping.
+[x_reader] 0 new source post(s) on X
+[watcher] 1 new headline(s)
+[run total] 1 request(s), 0 searches, input=5,454 output=149 cache_read=0 cache_write=0 tokens -> about $0.00
+
+[triage] 2/5 (covered) Two wins and no clean sheets in nine - Arsenal keep giving title rivals hope  - General analysis piece about clean sheet run and title rivals; the clean sheet and title-race points were already covered by the Yahoo fan verdict and Keane complacency posts, so it adds nothing genuinely new.
 [watcher] nothing big enough for a breaking post.
 [done] posts today: 19/30, Claude spend today: ~$3.49/4.00
