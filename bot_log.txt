@@ -1,14 +1,4 @@
 
-=== WRITER DRAFTS ===
-
-[1] (reaction, 332 chars) 🗣️ Pochettino on facing Arsenal: "The most important is to be thinking that we can WIN"
-
-"It's not to think in a NEGATIVE way and say: oh… Arsenal is doing well and we are not doing well"
-"No, no, it's about belief. If we give up before we play, it's better NOT to go"
-
-(via @FabrizioRomano on X) https://x.com/FabrizioRomano/status/2134566221697687638
-#Arsenal
-
 
 === EDITOR REVIEW ===
 
@@ -3008,3 +2998,42 @@ Illan Meslier is on bench as Raya's understudy
 [triage] 2/5 Crystal Palace vs Arsenal LIVE: Premier League latest score, match stream, goal updates and fan reaction (cloned)  - Live blog with no new facts beyond match in progress; filler at best.
 [watcher] nothing big enough for a breaking post.
 [done] posts today: 8/30, Claude spend today: ~$1.70/4.00
+
+===== 2026-12-27 20:15 autopilot watch =====
+[matchday] Arsenal at Crystal Palace (Premier League) KO 7pm UK / 2pm ET
+[x_reader] read 1 post(s), 1 account(s) -> $0.015
+[x_reader] 1 new source post(s) on X
+[watcher] 1 new headline(s)
+[run total] 1 request(s), 0 searches, input=3,683 output=161 cache_read=0 cache_write=0 tokens -> about $0.00
+
+[triage] 5/5 Triple change from the boss...  ↩️ Dowman, Calafiori, White 🔛 Madueke, Hincapie, Timber  ⚪️ 0-0 🔴 (56) https://t.co/dh7ih5pZwj  - Live in-match substitutions from the official club account during an Arsenal match count as a late change, which rates a 5 on matchday. Not covered in already_posted, which only has pre-match team news.
+
+[news] 5/5 Official club account: triple change at 56 minutes, Dowman, Calafiori and White off for Madueke, Hincapie and Timber, score 0-0 vs Crystal Palace
+[memory] 46 post(s) from the last week
+
+=== WRITER DRAFTS ===
+
+[1] (confirmed, 196 chars) 🔄 Triple change from Arteta at Selhurst Park, 0-0 after 56 minutes
+
+↩️ Off: Dowman, Calafiori, White
+🔛 On: Madueke, Hincapié, Timber
+
+(via @Arsenal on X) https://x.com/Arsenal/status/2137280771966853171
+#Arsenal #COYG
+
+
+=== EDITOR REVIEW ===
+
+[1] FIX: Digest says 'the boss' not Arteta by name, and 'Hincapie' is unaccented; 'Selhurst Park' is supported by earlier fixture posts but the post names Arteta as the manager, which is fine; wording tightened to stay with the source.
+    -> 🔄 Triple change from the boss at Selhurst Park, 0-0 after 56 minutes
+
+↩️ Off: Dowman, Calafiori, White
+🔛 On: Madueke, Hincapié, Timber
+
+(via @Arsenal on X) https://x.com/Arsenal/status/2137280771966853171
+#Arsenal #COYG  (198 chars)
+
+[run total] 2 request(s), 0 searches, input=20,784 output=449 cache_read=0 cache_write=0 tokens -> about $0.05
+
+[autopost] posted: https://x.com/GunnerFanNews/status/2137281297701875936
+[done] posts today: 9/30, Claude spend today: ~$1.76/4.00
