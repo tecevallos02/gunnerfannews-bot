@@ -1,13 +1,4 @@
 
-===== 2026-12-18 23:00 autopilot watch =====
-[x_reader] 0 new source post(s) on X
-[watcher] 1 new headline(s)
-[run total] 1 request(s), 0 searches, input=4,120 output=157 cache_read=0 cache_write=0 tokens -> about $0.00
-
-[triage] 2/5 Why Antonio Nusa could make final RB Leipzig appearance this weekend amid Arsenal transfer ‘agreement’  - Recycled Nusa transfer chatter that conflicts with the already-posted Leipzig director confirmation that Nusa stays; the headline's 'agreement' claim is unsubstantiated and the piece adds no confirmed news.
-[watcher] nothing big enough for a breaking post.
-[done] posts today: 5/30, Claude spend today: ~$2.57/4.00
-
 ===== 2026-12-19 07:10 autopilot watch =====
 [x_reader] 0 new source post(s) on X
 [watcher] 1 new headline(s)
@@ -3007,3 +2998,40 @@ Leipzig expected to demand well over £80m for the 21-year-old
 [triage] 1/5 PSG make £70m approach for ‘phenomenon’ Arsenal transfer target  - Recycled-style transfer headline about a player and a rival club approach; vague, from a live-blog style source, and the item is about PSG's move rather than confirmed Arsenal news. Low-reliability transfer report with little substance for a standalone post.
 [watcher] nothing big enough for a breaking post.
 [done] posts today: 1/30, Claude spend today: ~$0.05/4.00
+
+===== 2026-12-27 10:20 autopilot watch =====
+[x_reader] 0 new source post(s) on X
+[watcher] 1 new headline(s)
+[run total] 1 request(s), 0 searches, input=2,289 output=107 cache_read=0 cache_write=0 tokens -> about $0.00
+
+[triage] 3/5 'Big alarm' - Arteta on Arsenal's upcoming fixtures  - Arteta press comment on fixture schedule is notable and on a different topic from the Havertz and Saka posts already made.
+
+[news] 3/5 Arteta on upcoming fixtures 'big alarm' (BBC Sport)
+[memory] 39 post(s) from the last week
+
+=== WRITER DRAFTS ===
+
+[1] (reaction, 204 chars) 🗣️ Arteta on Arsenal's upcoming fixtures: "big alarm"
+
+The boss says there's a "big alarm" over facing teams in the relegation zone
+BBC Sport video, 41s
+
+(via BBC Sport) https://www.bbc.co.uk/sport/football/videos/cqd00eml9jg4o?at_medium=RSS&at_campaign=rss
+#Arsenal
+
+
+=== EDITOR REVIEW ===
+
+[1] FIX: The quote and 41s video length match the digest, but 'The boss says' paraphrases it slightly loosely and 'facing teams' omits 'upcoming fixtures against'; tightened wording to match the digest exactly.
+    -> 🗣️ Arteta on Arsenal's upcoming fixtures: "big alarm"
+
+He says there's a "big alarm" over his side's upcoming fixtures against teams in the relegation zone
+BBC Sport video, 41s
+
+(via BBC Sport) https://www.bbc.co.uk/sport/football/videos/cqd00eml9jg4o?at_medium=RSS&at_campaign=rss
+#Arsenal  (228 chars)
+
+[run total] 2 request(s), 0 searches, input=19,938 output=490 cache_read=0 cache_write=0 tokens -> about $0.04
+
+[autopost] posted: https://x.com/GunnerFanNews/status/2137131556418498797
+[done] posts today: 2/30, Claude spend today: ~$0.10/4.00
