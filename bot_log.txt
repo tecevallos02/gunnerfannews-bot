@@ -1,13 +1,3 @@
-
-[autopost] posted: https://x.com/GunnerFanNews/status/2134272989034398105
-[autopost] posted: https://x.com/GunnerFanNews/status/2134272989940318472
-[x_reader] 0 new source post(s) on X
-[watcher] 0 new headline(s)
-[done] posts today: 3/30, Claude spend today: ~$0.86/4.00
-
-===== 2026-12-19 13:15 autopilot watch =====
-[x_reader] 0 new source post(s) on X
-[watcher] 1 new headline(s)
 [run total] 1 request(s), 0 searches, input=3,929 output=113 cache_read=0 cache_write=0 tokens -> about $0.00
 
 [triage] 1/5 Arsenal tipped to raid Manchester United in January transfer window for one surprise name  - Recycled transfer speculation from a generic Evening Standard piece with no confirmed or credible new facts, clickbait-style framing.
@@ -3008,3 +2998,41 @@ To Jamie Carragher on Sky Sports, on the 2021-22 fifth-place finish:
 [triage] 2/5 Arsenal guaranteed to be without four players vs Crystal Palace as squad decided  - Predicted squad/availability preview from football.london; generic pre-match filler, mostly repeats known Saka and injury news without new confirmed facts.
 [watcher] nothing big enough for a breaking post.
 [done] posts today: 5/30, Claude spend today: ~$1.05/4.00
+
+===== 2026-12-27 16:00 autopilot watch =====
+[matchday] Arsenal at Crystal Palace (Premier League) KO 7pm UK / 2pm ET
+[matchday] -> preview
+[run total] 1 request(s), 2 searches, input=73,422 output=4,850 cache_read=0 cache_write=0 tokens -> about $0.41
+
+[memory] 43 post(s) from the last week
+
+=== WRITER DRAFTS ===
+
+[1] (fixture, 251 chars) ⚽ TONIGHT: Crystal Palace v Arsenal
+
+Premier League · Selhurst Park · 7pm UK / 2pm ET
+A win sets a new club record for away wins in a calendar year
+Saka the only absence; Palace without Mateta
+
+(via arsenal.com) https://www.arsenal.com/news/preview-crystal-palace-v-arsenal-aCR755K7hsl8
+#Arsenal #COYG
+
+
+=== EDITOR REVIEW ===
+
+[1] APPROVE: Every fact checks out against the digest: 'tonight' is right for a 7pm kick-off today, the times are correct, the record claim matches the arsenal.com preview link, and it's a fresh matchday post rather than a repeat.
+    -> ⚽ TONIGHT: Crystal Palace v Arsenal
+
+Premier League · Selhurst Park · 7pm UK / 2pm ET
+A win sets a new club record for away wins in a calendar year
+Saka the only absence; Palace without Mateta
+
+(via arsenal.com) https://www.arsenal.com/news/preview-crystal-palace-v-arsenal-aCR755K7hsl8
+#Arsenal #COYG  (251 chars)
+
+[run total] 2 request(s), 0 searches, input=28,070 output=1,371 cache_read=0 cache_write=0 tokens -> about $0.14
+
+[autopost] posted: https://x.com/GunnerFanNews/status/2137217388563014013
+[x_reader] 0 new source post(s) on X
+[watcher] 0 new headline(s)
+[done] posts today: 6/30, Claude spend today: ~$1.60/4.00
