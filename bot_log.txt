@@ -1,15 +1,4 @@
 
-Gabriel was adjudged to have impeded Harry Maguire
-Headline: "You have to be punished for being stupid!"
-
-(via Sky Sports) https://www.skysports.com/watch/video/13626220/roy-keane-and-ian-wright-disagree-on-man-utd-penalty-decision-against-arsenal
-#Arsenal  (223 chars)
-
-[run total] 2 request(s), 0 searches, input=24,163 output=461 cache_read=0 cache_write=0 tokens -> about $0.05
-
-[autopost] posted: https://x.com/GunnerFanNews/status/2134706823395410237
-[done] posts today: 4/30, Claude spend today: ~$1.93/4.00
-
 ===== 2026-12-20 17:55 autopilot watch =====
 [matchday] Manchester United at Arsenal (Premier League) KO 4:30pm UK / 11:30am ET
 [x_reader] 0 new source post(s) on X
@@ -3009,3 +2998,61 @@ Nine games without a clean sheet, the longest run since 2023
 [triage] 2/5 (covered) Disasi header earns Palace deserved draw against Arsenal  - Full-time result already covered by the Evening Standard FT post; this BBC match report only repeats the score and goal details, adding nothing new.
 [watcher] nothing big enough for a breaking post.
 [done] posts today: 13/30, Claude spend today: ~$2.07/4.00
+
+===== 2026-12-27 21:40 autopilot watch =====
+[matchday] Arsenal at Crystal Palace (Premier League) KO 7pm UK / 2pm ET
+[matchday] -> post-match thread
+[run total] 1 request(s), 3 searches, input=100,044 output=3,884 cache_read=0 cache_write=0 tokens -> about $0.51
+
+[x_reader] read 99 post(s), 0 account(s) -> $0.495
+[memory] 51 post(s) from the last week
+
+=== WRITER DRAFTS ===
+
+[1] (reaction, 263 chars) Fans' verdict: frustrated 😤
+
+Two points dropped after dominating the ball but failing to kill the game
+Talking points: wasted chances, 9 games without a clean sheet, the lead cut to four, Gyökeres only on late
+
+(via Yahoo Sports) https://sports.yahoo.com/soccer/articles/more-quality-final-third-arteta-210430907.html
+#Arsenal
+
+[2] (reaction, 220 chars) 📊 Fans' best & worst
+
+Best: Havertz & Ødegaard, who teed up the goal
+Worst: Merino, with some saying it's time he left
+Also slated: Eze's giveaway before the free kick
+
+(via Sportskeeda) https://www.sportskeeda.com/football/news-it-s-time-go-pal-arsenal-fans-furious-one-gunners-star-1-1-draw-crystal-palace
+#Arsenal
+
+
+=== EDITOR REVIEW ===
+
+[1] APPROVE: The mood and talking points match the digest, the Yahoo link supports the cutting-edge and late-Gyökeres points, and the layout and length are fine.
+    -> Fans' verdict: frustrated 😤
+
+Two points dropped after dominating the ball but failing to kill the game
+Talking points: wasted chances, 9 games without a clean sheet, the lead cut to four, Gyökeres only on late
+
+(via Yahoo Sports) https://sports.yahoo.com/soccer/articles/more-quality-final-third-arteta-210430907.html
+#Arsenal  (263 chars)
+
+[2] FIX: The criticism of Eze's giveaway came from a Sky Sports pundit, not fans, so it is now attributed to pundits.
+    -> 📊 Fans' best & worst
+
+Best: Havertz & Ødegaard, who teed up the goal
+Worst: Merino, with some saying it's time he left
+Pundits also slated Eze's giveaway before the free kick
+
+(via Sportskeeda) https://www.sportskeeda.com/football/news-it-s-time-go-pal-arsenal-fans-furious-one-gunners-star-1-1-draw-crystal-palace
+#Arsenal  (227 chars)
+
+[run total] 2 request(s), 0 searches, input=51,508 output=2,061 cache_read=0 cache_write=0 tokens -> about $0.25
+
+[autopost] posted: https://x.com/GunnerFanNews/status/2137302915769368935
+[autopost] posted: https://x.com/GunnerFanNews/status/2137302916775997567
+[autopost] posted: https://x.com/GunnerFanNews/status/2137302918134927599
+[x_reader] 0 new source post(s) on X
+[watcher] 0 new headline(s)
+[done] posts today: 16/30, Claude spend today: ~$3.32/4.00
