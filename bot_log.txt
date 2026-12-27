@@ -1,102 +1,3 @@
-• FA Cup R3: Bradford City v Arsenal, date TBC
-
-(via arsenal.com) https://www.arsenal.com/news/four-premier-league-games-in-december-rearranged-aEZa13B0GnMw
-#Arsenal #COYG
-
-
-=== EDITOR REVIEW ===
-
-[1] FIX: Fixtures match the digest, but the digest only says no FA Cup date was found, not that it is 'TBC', so that claim is removed.
-    -> 📅 After Man United, Arsenal's festive run is all on the road
-
-• Sun 27 Dec: Crystal Palace v Arsenal (PL)
-• Wed 30 Dec: Fulham v Arsenal (PL), Craven Cottage
-• FA Cup R3: Bradford City v Arsenal
-
-(via arsenal.com) https://www.arsenal.com/news/four-premier-league-games-in-december-rearranged-aEZa13B0GnMw
-#Arsenal #COYG  (256 chars)
-
-[run total] 2 request(s), 0 searches, input=34,809 output=1,747 cache_read=0 cache_write=0 tokens -> about $0.17
-
-[autopost] posted: https://x.com/GunnerFanNews/status/2134635338685464742
-[matchday] Manchester United at Arsenal (Premier League) KO 4:30pm UK / 11:30am ET
-[x_reader] 0 new source post(s) on X
-[watcher] 0 new headline(s)
-[done] posts today: 2/30, Claude spend today: ~$0.99/4.00
-
-===== 2026-12-20 13:30 autopilot watch =====
-[matchday] Manchester United at Arsenal (Premier League) KO 4:30pm UK / 11:30am ET
-[matchday] -> preview
-[run total] 1 request(s), 4 searches, input=141,371 output=4,805 cache_read=0 cache_write=0 tokens -> about $0.70
-
-[memory] 54 post(s) from the last week
-
-=== WRITER DRAFTS ===
-
-[1] (fixture, 259 chars) ⚽ TODAY: Arsenal v Man United
-
-Premier League · Emirates · 4:30pm UK / 11:30am ET
-1st v 19th: the biggest table gap before this league fixture since January 1973
-Zubimendi a late call, Saka likely out
-
-(via arsenal.com) https://www.arsenal.com/news/preview-arsenal-v-manchester-united-ag0cd6c4vAeK
-#Arsenal #COYG
-
-
-=== EDITOR REVIEW ===
-
-[1] APPROVE: Every fact matches the arsenal.com preview, 'TODAY' is right for the 4:30pm kick-off, the link supports the post and the layout is clean.
-    -> ⚽ TODAY: Arsenal v Man United
-
-Premier League · Emirates · 4:30pm UK / 11:30am ET
-1st v 19th: the biggest table gap before this league fixture since January 1973
-Zubimendi a late call, Saka likely out
-
-(via arsenal.com) https://www.arsenal.com/news/preview-arsenal-v-manchester-united-ag0cd6c4vAeK
-#Arsenal #COYG  (259 chars)
-
-[run total] 2 request(s), 0 searches, input=32,924 output=1,204 cache_read=0 cache_write=0 tokens -> about $0.16
-
-[autopost] posted: https://x.com/GunnerFanNews/status/2134642911770034375
-[x_reader] 0 new source post(s) on X
-[watcher] 0 new headline(s)
-[done] posts today: 3/30, Claude spend today: ~$1.85/4.00
-
-===== 2026-12-20 13:40 autopilot watch =====
-[matchday] Manchester United at Arsenal (Premier League) KO 4:30pm UK / 11:30am ET
-[x_reader] 0 new source post(s) on X
-[watcher] 1 new headline(s)
-[run total] 1 request(s), 0 searches, input=3,549 output=108 cache_read=0 cache_write=0 tokens -> about $0.00
-
-[triage] 2/5 Arsenal vs Manchester United LIVE - Kick-off time, TV channel, team news, live stream details  - Pre-match live blog repeating previously posted preview and team news; filler, the account already posted a preview and fixture details.
-[watcher] nothing big enough for a breaking post.
-[done] posts today: 3/30, Claude spend today: ~$1.85/4.00
-
-===== 2026-12-20 14:00 autopilot watch =====
-[matchday] Manchester United at Arsenal (Premier League) KO 4:30pm UK / 11:30am ET
-[x_reader] 0 new source post(s) on X
-[watcher] 1 new headline(s)
-[run total] 1 request(s), 0 searches, input=3,546 output=101 cache_read=0 cache_write=0 tokens -> about $0.00
-
-[triage] 2/5 Arsenal vs Manchester United LIVE: Premier League match stream, latest team news, lineups, TV, prediction  - Live match blog that only previews the match and repeats team news already covered; generic live-blog filler with no new facts.
-[watcher] nothing big enough for a breaking post.
-[done] posts today: 3/30, Claude spend today: ~$1.85/4.00
-
-===== 2026-12-20 14:30 autopilot watch =====
-[matchday] Manchester United at Arsenal (Premier League) KO 4:30pm UK / 11:30am ET
-[x_reader] read 1 post(s), 1 account(s) -> $0.015
-[x_reader] 1 new source post(s) on X
-[watcher] 1 new headline(s)
-[run total] 1 request(s), 0 searches, input=3,656 output=152 cache_read=0 cache_write=0 tokens -> about $0.00
-
-[triage] 1/5 🚨 BREAKING: Marcus Rashford starts for Manchester United at Arsenal. 29yo attacker returns to #MUFC line-up v #AFC for 1st time in Premier League since September 20 due to hip injury; England int’l wa  - Opposition team news about Man United starting XI; it's a reporter post on a minor angle about the opposition, not an Arsenal story, and the Arsenal XI and line-up posts cover matchday team news. Rated as filler for the opponent's selection.
-[watcher] nothing big enough for a breaking post.
-[done] posts today: 3/30, Claude spend today: ~$1.86/4.00
-
-===== 2026-12-20 14:35 autopilot watch =====
-[matchday] Manchester United at Arsenal (Premier League) KO 4:30pm UK / 11:30am ET
-[x_reader] 0 new source post(s) on X
-[watcher] 1 new headline(s)
 [run total] 1 request(s), 0 searches, input=3,502 output=114 cache_read=0 cache_write=0 tokens -> about $0.00
 
 [triage] 1/5 Arsenal vs Man Utd build-up LIVE on Sky!  - Generic broadcast promotion with no new facts; the account already posted the match preview and pre-match press conference.
@@ -3096,4 +2997,15 @@ Lowest: Eze 3, then White, Calafiori & Madueke on 4
 [run total] 2 request(s), 0 searches, input=25,017 output=479 cache_read=0 cache_write=0 tokens -> about $0.05
 
 [autopost] posted: https://x.com/GunnerFanNews/status/2137292742116204799
+[done] posts today: 13/30, Claude spend today: ~$2.00/4.00
+
+===== 2026-12-27 21:05 autopilot watch =====
+[matchday] Arsenal at Crystal Palace (Premier League) KO 7pm UK / 2pm ET
+[matchday] full time - waiting for fan reaction before the post-match thread
+[x_reader] 0 new source post(s) on X
+[watcher] 1 new headline(s)
+[run total] 1 request(s), 0 searches, input=4,423 output=111 cache_read=0 cache_write=0 tokens -> about $0.00
+
+[triage] 2/5 (covered) Crystal Palace fight back to frustrate Arsenal in draw  - Match result (1-1 draw) is already covered by the full-time post; this headline only repeats the score and adds nothing new.
+[watcher] nothing big enough for a breaking post.
 [done] posts today: 13/30, Claude spend today: ~$2.00/4.00
