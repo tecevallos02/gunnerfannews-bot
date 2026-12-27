@@ -1,44 +1,4 @@
 
-[1] REJECT: too long (286 chars)
-
-[run total] 2 request(s), 0 searches, input=27,899 output=665 cache_read=0 cache_write=0 tokens -> about $0.06
-
-[done] posts today: 7/30, Claude spend today: ~$2.19/4.00
-
-===== 2026-12-20 18:45 autopilot watch =====
-[matchday] Manchester United at Arsenal (Premier League) KO 4:30pm UK / 11:30am ET
-[matchday] full time - waiting for fan reaction before the post-match thread
-[x_reader] 0 new source post(s) on X
-[watcher] 3 new headline(s)
-[run total] 1 request(s), 0 searches, input=4,426 output=281 cache_read=0 cache_write=0 tokens -> about $0.00
-
-[triage] 1/5 (covered) Arsenal hold on to victory despite relentless Man Utd pressure  - Highlights video of the same match already covered by the match report and FT posts; adds nothing new.
-[triage] 1/5 (covered) Arsenal player ratings vs Manchester United: 9/10 duo immense but 5/10 defender miles off it  - One ratings post per match already posted (BBC Sport ratings); this is a duplicate ratings post.
-[triage] 3/5 Arsenal press conference LIVE: Mikel Arteta on Man Utd, VAR call and defensive errors  - Post-match press conference from Arteta with notable comments on VAR and defensive errors; a different topic from the pre-match presser already posted.
-
-[news] 3/5 Arteta post-match press conference live: Man Utd, VAR call and defensive errors
-[memory] 59 post(s) from the last week
-
-=== WRITER DRAFTS ===
-
-[1] (reaction, 218 chars) 🎙️ Arteta's post-match press conference after Arsenal 3-2 Man United is under way
-
-Topics: the VAR call and the defensive errors after Arsenal looked in control
-
-(via football.london) https://www.football.london/arsenal-fc/news/arsenal-press-conference-live-mikel-35082019
-#Arsenal
-
-
-=== EDITOR REVIEW ===
-
-[1] FIX: The digest has no scoreline or confirmation the press conference is under way (the live blog only says Arteta faces the press), so I removed the score and softened the claim.
-    -> 🎙️ Arteta's post-match press conference after Arsenal's win over Man United
-
-Football.london has live coverage, with the VAR call and the defensive errors among the topics
-
-(via football.london) https://www.football.london/arsenal-fc/news/arsenal-press-conference-live-mikel-35082019
-#Arsenal  (229 chars)
-
 [run total] 2 request(s), 0 searches, input=24,878 output=386 cache_read=0 cache_write=0 tokens -> about $0.05
 
 [autopost] posted: https://x.com/GunnerFanNews/status/2134721923762287080
@@ -3037,4 +2997,14 @@ Arsenal's lead was cut from six to four points after the 1-1 draw
 [run total] 2 request(s), 0 searches, input=26,745 output=555 cache_read=0 cache_write=0 tokens -> about $0.06
 
 [autopost] posted: https://x.com/GunnerFanNews/status/2137322940106719569
+[done] posts today: 19/30, Claude spend today: ~$3.49/4.00
+
+===== 2026-12-27 23:05 autopilot watch =====
+[safety] spend cap: $3.49 spent today, cap $4.00. Skipping.
+[x_reader] 0 new source post(s) on X
+[watcher] 1 new headline(s)
+[run total] 1 request(s), 0 searches, input=5,470 output=132 cache_read=0 cache_write=0 tokens -> about $0.00
+
+[triage] 2/5 (covered) Should Arsenal's goal have been ruled out for handball?  - Same VAR controversy already covered by the Thomas Frank post; pundit discussion adds little new beyond the already posted reaction.
+[watcher] nothing big enough for a breaking post.
 [done] posts today: 19/30, Claude spend today: ~$3.49/4.00
