@@ -1,13 +1,4 @@
 
-[news] 3/5 Arteta on January left winger: question for Stan and Josh Kroenke
-[memory] 51 post(s) from the last week
-
-=== WRITER DRAFTS ===
-
-[1] (reaction, 261 chars) 🗣️ Arteta on a left winger in January: "That's a question for Stan and Josh (Kroenke)."
-
-The manager's answer when asked about adding a left winger in the window, as reported by Fabrizio Romano on X
-
 (via @FabrizioRomano on X) https://x.com/FabrizioRomano/status/2134229503119606042
 #Arsenal
 
@@ -3007,3 +2998,55 @@ BBC Sport video, 41s
 [triage] 1/5 Arteta turns the tables on Carra! - 'What would you do at Arsenal?'  - Clickbait-style light banter interview segment with no substantive news about Arsenal's squad, tactics or club business.
 [watcher] nothing big enough for a breaking post.
 [done] posts today: 2/30, Claude spend today: ~$0.10/4.00
+
+===== 2026-12-27 13:00 autopilot watch =====
+[run total] 1 request(s), 6 searches, input=139,115 output=5,627 cache_read=0 cache_write=0 tokens -> about $0.73
+
+[memory] 40 post(s) from the last week
+
+=== WRITER DRAFTS ===
+
+[1] (confirmed, 267 chars) 🚨 Arteta: Ødegaard contract talks are ongoing
+
+Arteta confirms talks with Martin Ødegaard over a new deal and expects it to be done by the end of the season
+More renewals are expected to follow, including David Raya
+
+(via Sky Sports) https://www.skysports.com/football/live-blog/13025486/arsenal-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts
+#Arsenal
+
+[2] (reaction, 203 chars) 🗣️ Arteta hints at January signings
+
+On counting on the squad staying fit:
+"relying on that [players staying fit] for six months, I think it's a bit risky."
+
+(via ESPN) https://www.espn.com/soccer/story/_/id/50872589/arsenal-mikel-arteta-transfers
+#Arsenal
+
+
+=== EDITOR REVIEW ===
+
+[1] APPROVE: The Ødegaard talks and the Raya renewal match the Sky Sports digest item, this is a new story, it is under 280 characters and the link is correct.
+    -> 🚨 Arteta: Ødegaard contract talks are ongoing
+
+Arteta confirms talks with Martin Ødegaard over a new deal and expects it to be done by the end of the season
+More renewals are expected to follow, including David Raya
+
+(via Sky Sports) https://www.skysports.com/football/live-blog/13025486/arsenal-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts
+#Arsenal  (267 chars)
+
+[2] APPROVE: The quote matches the ESPN digest item exactly, it hasn't been posted before, and the link and layout are correct.
+    -> 🗣️ Arteta hints at January signings
+
+On counting on the squad staying fit:
+"relying on that [players staying fit] for six months, I think it's a bit risky."
+
+(via ESPN) https://www.espn.com/soccer/story/_/id/50872589/arsenal-mikel-arteta-transfers
+#Arsenal  (203 chars)
+
+[run total] 2 request(s), 0 searches, input=29,920 output=2,646 cache_read=0 cache_write=0 tokens -> about $0.17
+
+[autopost] posted: https://x.com/GunnerFanNews/status/2137172152231121265
+[autopost] posted: https://x.com/GunnerFanNews/status/2137172153229304312
+[x_reader] 0 new source post(s) on X
+[watcher] 0 new headline(s)
+[done] posts today: 4/30, Claude spend today: ~$1.00/4.00
