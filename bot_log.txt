@@ -1,13 +1,4 @@
 
-===== 2026-12-18 22:30 autopilot watch =====
-[x_reader] 0 new source post(s) on X
-[watcher] 1 new headline(s)
-[run total] 1 request(s), 0 searches, input=4,107 output=90 cache_read=0 cache_write=0 tokens -> about $0.00
-
-[triage] 1/5 Manchester United star spotted in training ahead of Arsenal clash after Mauricio Pochettino update  - Other club news about Man United; not really about Arsenal, clickbait-style framing.
-[watcher] nothing big enough for a breaking post.
-[done] posts today: 5/30, Claude spend today: ~$2.57/4.00
-
 ===== 2026-12-18 23:00 autopilot watch =====
 [x_reader] 0 new source post(s) on X
 [watcher] 1 new headline(s)
@@ -3005,5 +2996,14 @@ Leipzig expected to demand well over £80m for the 21-year-old
 [run total] 1 request(s), 0 searches, input=2,285 output=128 cache_read=0 cache_write=0 tokens -> about $0.00
 
 [triage] 2/5 (covered) Arsenal XI vs Crystal Palace: Predicted lineup, confirmed team news, injury latest for Premier League today  - Predicted line-ups are filler (2); the Saka team news is already covered by the arsenal.com injury post on 26 Dec, and this adds nothing new.
+[watcher] nothing big enough for a breaking post.
+[done] posts today: 1/30, Claude spend today: ~$0.05/4.00
+
+===== 2026-12-27 09:55 autopilot watch =====
+[x_reader] 0 new source post(s) on X
+[watcher] 1 new headline(s)
+[run total] 1 request(s), 0 searches, input=2,275 output=149 cache_read=0 cache_write=0 tokens -> about $0.00
+
+[triage] 1/5 PSG make £70m approach for ‘phenomenon’ Arsenal transfer target  - Recycled-style transfer headline about a player and a rival club approach; vague, from a live-blog style source, and the item is about PSG's move rather than confirmed Arsenal news. Low-reliability transfer report with little substance for a standalone post.
 [watcher] nothing big enough for a breaking post.
 [done] posts today: 1/30, Claude spend today: ~$0.05/4.00
