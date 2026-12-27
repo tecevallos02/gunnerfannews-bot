@@ -1,23 +1,3 @@
-[done] posts today: 4/30, Claude spend today: ~$0.94/4.00
-
-===== 2026-12-19 22:35 autopilot watch =====
-[x_reader] 0 new source post(s) on X
-[watcher] 1 new headline(s)
-[run total] 1 request(s), 0 searches, input=4,125 output=129 cache_read=0 cache_write=0 tokens -> about $0.00
-
-[triage] 2/5 Pochettino was once his 'protection', now Arteta is the benchmark  - Opinion/feature piece about Arteta and Pochettino with no new facts or quotes; generic feature, filler-level.
-[watcher] nothing big enough for a breaking post.
-[done] posts today: 4/30, Claude spend today: ~$0.94/4.00
-
-===== 2026-12-19 22:40 autopilot watch =====
-[x_reader] 0 new source post(s) on X
-[watcher] 1 new headline(s)
-[run total] 1 request(s), 0 searches, input=4,120 output=125 cache_read=0 cache_write=0 tokens -> about $0.00
-
-[triage] 2/5 What Mauricio Pochettino did in first Mikel Arteta meeting that made huge impact on Arsenal boss  - Feature/preview piece about the Arteta-Pochettino history ahead of Man United; no new match-relevant facts, so filler at best.
-[watcher] nothing big enough for a breaking post.
-[done] posts today: 4/30, Claude spend today: ~$0.94/4.00
-
 ===== 2026-12-19 23:05 autopilot watch =====
 [watcher] feed failed: football.london: 403 Client Error: Forbidden for url: https://www.football.london/arsenal-fc/?service=rss
 [x_reader] 0 new source post(s) on X
@@ -3017,4 +2997,16 @@ Saka the only absence; Palace without Mateta
 
 [run total] 1 request(s), 0 searches, input=10,205 output=11 cache_read=0 cache_write=0 tokens -> about $0.02
 
+[done] posts today: 6/30, Claude spend today: ~$1.62/4.00
+
+===== 2026-12-27 17:55 autopilot watch =====
+[matchday] Arsenal at Crystal Palace (Premier League) KO 7pm UK / 2pm ET
+[matchday] -> starting XI
+[matchday] line-up not announced yet
+[x_reader] 0 new source post(s) on X
+[watcher] 1 new headline(s)
+[run total] 1 request(s), 0 searches, input=3,213 output=121 cache_read=0 cache_write=0 tokens -> about $0.00
+
+[triage] 2/5 (covered) Arsenal XI vs Crystal Palace: Starting lineup, confirmed team news, injury latest for Premier League today  - Predicted/confirmed line-up live blog; account posts its own line-up posts and the pre-match preview and Saka injury update are already posted. Adds nothing new.
+[watcher] nothing big enough for a breaking post.
 [done] posts today: 6/30, Claude spend today: ~$1.62/4.00
