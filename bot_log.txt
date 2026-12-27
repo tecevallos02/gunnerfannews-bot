@@ -1,42 +1,3 @@
-
-
-=== EDITOR REVIEW ===
-
-[1] REJECT: too long (305 chars)
-
-[run total] 2 request(s), 0 searches, input=22,876 output=669 cache_read=0 cache_write=0 tokens -> about $0.05
-
-[done] posts today: 1/30, Claude spend today: ~$0.14/4.00
-
-===== 2026-12-20 08:45 autopilot watch =====
-[x_reader] 0 new source post(s) on X
-[watcher] 1 new headline(s)
-[run total] 1 request(s), 0 searches, input=3,132 output=177 cache_read=0 cache_write=0 tokens -> about $0.00
-
-[triage] 2/5 Transfer news LIVE: Arsenal in new striker talks, Nusa twist; Man Utd boost; Chelsea, Liverpool latest  - Generic multi-club live blog recycling known Nusa/winger rumours; no clearly new confirmed Arsenal fact beyond already-posted Nusa story, so filler-level rating for the live blog itself, with a striker-talks angle only lightly sourced.
-[watcher] nothing big enough for a breaking post.
-[done] posts today: 1/30, Claude spend today: ~$0.14/4.00
-
-===== 2026-12-20 08:55 autopilot watch =====
-[x_reader] 0 new source post(s) on X
-[watcher] 1 new headline(s)
-[run total] 1 request(s), 0 searches, input=3,129 output=122 cache_read=0 cache_write=0 tokens -> about $0.00
-
-[triage] 2/5 Arsenal XI vs Manchester United: Predicted lineup, confirmed team news, injury latest for Premier League today  - Predicted lineup and generic team news preview; it is a predicted line-up type item rated as filler, and it is not an official confirmed team sheet.
-[watcher] nothing big enough for a breaking post.
-[done] posts today: 1/30, Claude spend today: ~$0.14/4.00
-
-===== 2026-12-20 09:00 autopilot watch =====
-[x_reader] 0 new source post(s) on X
-[watcher] 1 new headline(s)
-[run total] 1 request(s), 0 searches, input=3,134 output=110 cache_read=0 cache_write=0 tokens -> about $0.00
-
-[triage] 2/5 Alan Shearer and Jamie Carragher agree on Arsenal vs Man Utd score as title race prediction made  - Predicted score and generic preview with no new facts; filler at best, though notable pundit comments about Arsenal could be argued as 3.
-[watcher] nothing big enough for a breaking post.
-[done] posts today: 1/30, Claude spend today: ~$0.14/4.00
-
-===== 2026-12-20 09:20 autopilot watch =====
-[x_reader] 0 new source post(s) on X
 [watcher] 1 new headline(s)
 [run total] 1 request(s), 0 searches, input=3,123 output=125 cache_read=0 cache_write=0 tokens -> about $0.00
 
@@ -3037,3 +2998,43 @@ Illan Meslier is on bench as Raya's understudy
 
 [autopost] posted: https://x.com/GunnerFanNews/status/2137281297701875936
 [done] posts today: 9/30, Claude spend today: ~$1.76/4.00
+
+===== 2026-12-27 20:45 autopilot watch =====
+[matchday] Arsenal at Crystal Palace (Premier League) KO 7pm UK / 2pm ET
+[x_reader] read 1 post(s), 1 account(s) -> $0.015
+[x_reader] 1 new source post(s) on X
+[watcher] 2 new headline(s)
+[run total] 1 request(s), 0 searches, input=3,868 output=203 cache_read=0 cache_write=0 tokens -> about $0.00
+
+[triage] 2/5 Havertz opener for Arsenal survives VAR after check for handball  - Live match update repeating a score-level event; account posts its own result posts, so this is low-value filler at most.
+[triage] 3/5 A change up top...   ↩️ Havertz 🔛 Gyokeres  ⚪️ 1-1 🔴 (83) https://t.co/WmWc3bpPNZ  - Confirmed official in-match substitution, a tactical change worth noting, though the account already posted the earlier triple substitution; this is a new substitution and score update from the official account.
+
+[news] 3/5 Official club post: Havertz off, Gyokeres on, 1-1 at 83 minutes
+[memory] 47 post(s) from the last week
+
+=== WRITER DRAFTS ===
+
+[1] (confirmed, 151 chars) 🔄 Another change at Selhurst Park, 1-1 after 83 minutes
+
+↩️ Off: Havertz
+🔛 On: Gyökeres
+
+(via @Arsenal on X) https://x.com/Arsenal/status/2137288272447717860
+#Arsenal #COYG
+
+
+=== EDITOR REVIEW ===
+
+[1] APPROVE: Matches the official Arsenal X post (Havertz off, Gyokeres on, 1-1 at 83'), credits the source, uses the exact link, is not a repeat, and is under 280 characters.
+    -> 🔄 Another change at Selhurst Park, 1-1 after 83 minutes
+
+↩️ Off: Havertz
+🔛 On: Gyökeres
+
+(via @Arsenal on X) https://x.com/Arsenal/status/2137288272447717860
+#Arsenal #COYG  (151 chars)
+
+[run total] 2 request(s), 0 searches, input=21,012 output=398 cache_read=0 cache_write=0 tokens -> about $0.05
+
+[autopost] posted: https://x.com/GunnerFanNews/status/2137288830495395857
+[done] posts today: 10/30, Claude spend today: ~$1.82/4.00
