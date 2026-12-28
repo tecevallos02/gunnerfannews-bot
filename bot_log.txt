@@ -1,12 +1,3 @@
-[done] posts today: 15/30, Claude spend today: ~$3.74/4.00
-
-===== 2026-12-20 22:00 autopilot watch =====
-[safety] spend cap: $3.74 spent today, cap $4.00. Skipping.
-[x_reader] 0 new source post(s) on X
-[watcher] 1 new headline(s)
-[run total] 1 request(s), 0 searches, input=5,677 output=96 cache_read=0 cache_write=0 tokens -> about $0.00
-
-[triage] 3/5 Why Myles Lewis-Skelly was missing from Arsenal squad against Manchester United  - Squad absence explanation is a team news item with some notability; not previously posted.
 
 [news] 3/5 Why Myles Lewis-Skelly was missing from Arsenal squad against Manchester United
 [memory] 67 post(s) from the last week
@@ -3005,5 +2996,15 @@ This account cannot create Posts longer than 280 characters. Shorten the text, o
 [run total] 1 request(s), 0 searches, input=5,871 output=126 cache_read=0 cache_write=0 tokens -> about $0.00
 
 [triage] 2/5 Arsenal XI vs Fulham: Confirmed team news, predicted lineup, injury latest for Premier League  - Predicted line-up and team news preview; the account posts its own line-up, and injury update was already posted. Mostly filler, with a predicted XI element making it low value.
+[watcher] nothing big enough for a breaking post.
+[done] posts today: 4/30, Claude spend today: ~$0.83/4.00
+
+===== 2026-12-28 16:25 autopilot watch =====
+[x_reader] 0 new source post(s) on X
+[watcher] 2 new headline(s)
+[run total] 1 request(s), 0 searches, input=5,954 output=185 cache_read=0 cache_write=0 tokens -> about $0.00
+
+[triage] 2/5 Are Arsenal's forwards costing their defence?  - Opinion column with no new facts; generic analysis of forwards' defensive contribution.
+[triage] 1/5 Sutton's predictions v superstar DJ Paul Oakenfold  - Prediction banter across multiple fixtures, not really about Arsenal news.
 [watcher] nothing big enough for a breaking post.
 [done] posts today: 4/30, Claude spend today: ~$0.83/4.00
