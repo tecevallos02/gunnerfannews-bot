@@ -1,14 +1,4 @@
 
-[x_reader] read 100 post(s), 0 account(s) -> $0.500
-[memory] 60 post(s) from the last week
-
-=== WRITER DRAFTS ===
-
-[1] (reaction, 251 chars) Fans' verdict: relieved, but rattled 😮‍💨
-
-Happy with the win, frustrated it got so tense after leading 3-1
-Talking points: Konsa's place, White v Timber, the penalty call, United bottom at Christmas
-
 (via NBC Sports) https://www.nbcsports.com/soccer/live/arsenal-vs-manchester-united-live-updates-score-goals-highlights-stats-2026-december-20
 #Arsenal
 
@@ -3008,3 +2998,43 @@ Arsenal's lead was cut from six to four points after the 1-1 draw
 [triage] 2/5 (covered) Two wins and no clean sheets in nine - Arsenal keep giving title rivals hope  - General analysis piece about clean sheet run and title rivals; the clean sheet and title-race points were already covered by the Yahoo fan verdict and Keane complacency posts, so it adds nothing genuinely new.
 [watcher] nothing big enough for a breaking post.
 [done] posts today: 19/30, Claude spend today: ~$3.49/4.00
+
+===== 2026-12-28 06:10 autopilot watch =====
+[x_reader] 0 new source post(s) on X
+[watcher] 2 new headline(s)
+[run total] 1 request(s), 0 searches, input=5,206 output=225 cache_read=0 cache_write=0 tokens -> about $0.00
+
+[triage] 3/5 Arsenal injury update: Bukayo Saka, Kepa Arrizabalaga, Myles Lewis-Skelly latest news and return dates  - Injury and fitness roundup with return dates; Saka and Kepa and Lewis-Skelly updates were covered separately, but a consolidated return-date update adds some new timing info, so worth a post as a fitness update.
+[triage] 1/5 Mikel Arteta must fix three Arsenal problems or risk Premier League title disaster  - Opinion/analysis column with no new facts, essentially generic commentary after the draw.
+
+[news] 3/5 Arsenal injury update: Saka, Kepa, Lewis-Skelly latest and return dates
+[memory] 42 post(s) from the last week
+
+=== WRITER DRAFTS ===
+
+[1] (confirmed, 297 chars) 🩹 Arsenal injury update after the Palace draw
+
+• Saka failed a late fitness test; potential return v Fulham on 30 Dec, per Evening Standard
+• Zubimendi back in the squad after injury
+• Kepa absent for family reasons, return date unknown
+
+(via Evening Standard) https://www.standard.co.uk/sport/football/arsenal-injury-update-saka-kepa-lewisskelly-latest-news-return-dates-b1310354.html
+#Arsenal
+
+
+=== EDITOR REVIEW ===
+
+[1] FIX: Facts match the digest, but the date is Monday so 'after the Palace draw' is fine; 'Zubimendi back in the squad after injury' is supported, yet Kepa 'return date unknown' is accurate; the only issue is the post lacks Lewis-Skelly/Mosquera context and exceeds nothing, so minimal fix is to tighten wording to 'Kepa absent for a family matter' and keep layout. [code: shortened from 297 chars]
+    -> 🩹 Arsenal injury update after the Palace draw
+
+• Saka failed a late fitness test; potential return v Fulham on 30 Dec
+• Zubimendi back in squad after injury
+• Kepa absent for family reasons, return date unknown
+
+(via Evening Standard) https://www.standard.co.uk/sport/football/arsenal-injury-update-saka-kepa-lewisskelly-latest-news-return-dates-b1310354.html
+#Arsenal  (271 chars)
+
+[run total] 2 request(s), 0 searches, input=22,527 output=792 cache_read=0 cache_write=0 tokens -> about $0.05
+
+[autopost] posted: https://x.com/GunnerFanNews/status/2137431032370544931
+[done] posts today: 1/30, Claude spend today: ~$0.05/4.00
