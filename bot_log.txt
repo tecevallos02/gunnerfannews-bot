@@ -1,12 +1,3 @@
-[1] (reaction, 297 chars) 🗣️ Arteta after the Man United win on the Maguire penalty: "in 24 years that I've been in this league I haven't seen it and I hope I don't see it again."
-
-He also called Tzolis's finish "unbelievable" and said Bruno "looks freer and freer"
-
-(via football.london) https://www.football.london/arsenal-fc/news/every-word-mikel-arteta-said-35082622
-#Arsenal
-
-
-=== EDITOR REVIEW ===
 
 [1] FIX: Quotes match the article and it's a new story, but the draft is about 300 characters, so I trimmed the second line to get under 280.
     -> 🗣️ Arteta after the Man United win on the Maguire penalty: "in 24 years that I've been in this league I haven't seen it and I hope I don't see it again."
@@ -3007,3 +2998,32 @@ Arsenal's lead was cut from six to four points after the 1-1 draw
 [triage] 2/5 Should Havertz goal vs Palace have been disallowed for handball?  - Analysis piece on a VAR decision already covered by Thomas Frank's VAR reaction; it's a Ref Watch opinion/analysis without substantially new facts, so it's filler at best.
 [watcher] nothing big enough for a breaking post.
 [done] posts today: 1/30, Claude spend today: ~$0.06/4.00
+
+===== 2026-12-28 11:35 autopilot watch =====
+[x_reader] 0 new source post(s) on X
+[watcher] 1 new headline(s)
+[run total] 1 request(s), 0 searches, input=5,339 output=150 cache_read=0 cache_write=0 tokens -> about $0.00
+
+[triage] 3/5 Arsenal set for key Antonio Nusa transfer breakthrough as RB Leipzig ‘identify replacements’  - Credible-ish transfer report about Nusa, but a recycled-style follow-up to an already posted Nusa rumour; Leipzig identifying replacements is a new angle, moderately notable from an Evening Standard source.
+
+[news] 3/5 Arsenal set for key Antonio Nusa transfer breakthrough as RB Leipzig identify replacements
+[memory] 43 post(s) from the last week
+
+=== WRITER DRAFTS ===
+
+[1] (rumour, 290 chars) RUMOUR: Leipzig reportedly lining up Nusa replacements 👀
+
+TEAMtalk claims Leipzig are identifying alternatives, with Gittens and Gloukh named, ahead of a possible January switch to Arsenal
+They reportedly value Nusa at €100m (£84m)
+
+(via Evening Standard) https://www.standard.co.uk/sport/football/arsenal-fc-transfer-news-nusa-rb-leipzig-b1310404.html
+#Arsenal
+
+
+=== EDITOR REVIEW ===
+
+[1] REJECT: too long (302 chars)
+
+[run total] 2 request(s), 0 searches, input=22,036 output=767 cache_read=0 cache_write=0 tokens -> about $0.05
+
+[done] posts today: 1/30, Claude spend today: ~$0.11/4.00
