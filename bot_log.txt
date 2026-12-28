@@ -1,33 +1,4 @@
 
-[1] FIX: Quotes match the article and it's a new story, but the draft is about 300 characters, so I trimmed the second line to get under 280.
-    -> 🗣️ Arteta after the Man United win on the Maguire penalty: "in 24 years that I've been in this league I haven't seen it and I hope I don't see it again."
-
-On Bruno: "looks freer and freer"
-
-(via football.london) https://www.football.london/arsenal-fc/news/every-word-mikel-arteta-said-35082622
-#Arsenal  (246 chars)
-
-[run total] 2 request(s), 0 searches, input=31,030 output=1,669 cache_read=0 cache_write=0 tokens -> about $0.08
-
-[autopost] posted: https://x.com/GunnerFanNews/status/2134739544305959200
-[done] posts today: 12/30, Claude spend today: ~$3.48/4.00
-
-===== 2026-12-20 20:05 autopilot watch =====
-[safety] spend cap: $3.48 spent today, cap $4.00. Skipping.
-[x_reader] 0 new source post(s) on X
-[watcher] 2 new headline(s)
-[run total] 1 request(s), 0 searches, input=5,198 output=223 cache_read=0 cache_write=0 tokens -> about $0.00
-
-[triage] 2/5 (covered) Arsenal edge out five-goal contest to leave Man Utd bottom at Christmas  - Same match report angle already covered by the Sky Sports match report post; the score and bottom-at-Christmas point are repeated.
-[triage] 3/5 Mikel Arteta accuses Arsenal player of ignoring him with boss left angry after Man Utd win  - Post-match Arteta touchline/mood story with a player-related angle not covered by the existing press conference posts; notable comment about a player.
-
-[news] 3/5 Arteta accuses Arsenal player of ignoring him, angry after Man Utd win (football.london)
-[memory] 64 post(s) from the last week
-
-=== WRITER DRAFTS ===
-
-[1] (reaction, 264 chars) 🗣️ Arteta on Gabriel's penalty v Man United: "I showed them seven clips and said don't touch him because it could happen. I had a feeling."
-
 He says Gabriel ignored his clear instructions before the 3-2 win
 
 (via football.london) https://www.football.london/arsenal-fc/news/arsenal-man-utd-mikel-arteta-35082756
@@ -3026,4 +2997,13 @@ They reportedly value Nusa at €100m (£84m)
 
 [run total] 2 request(s), 0 searches, input=22,036 output=767 cache_read=0 cache_write=0 tokens -> about $0.05
 
+[done] posts today: 1/30, Claude spend today: ~$0.11/4.00
+
+===== 2026-12-28 12:05 autopilot watch =====
+[x_reader] 0 new source post(s) on X
+[watcher] 1 new headline(s)
+[run total] 1 request(s), 0 searches, input=5,326 output=101 cache_read=0 cache_write=0 tokens -> about $0.00
+
+[triage] 2/5 McNulty's Premier League half-term report: How have teams fared so far?  - Generic league-wide review; Arsenal is only one of twenty teams and there are no new Arsenal facts, so it is filler at best.
+[watcher] nothing big enough for a breaking post.
 [done] posts today: 1/30, Claude spend today: ~$0.11/4.00
