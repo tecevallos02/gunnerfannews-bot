@@ -1,14 +1,4 @@
 
-[news] 3/5 Why Myles Lewis-Skelly was missing from Arsenal squad against Manchester United
-[memory] 67 post(s) from the last week
-
-=== WRITER DRAFTS ===
-
-[1] (confirmed, 301 chars) 🩹 Myles Lewis-Skelly was a surprise absentee v Man United
-
-He'd been in every matchday squad this season. Arteta hasn't explained it and there's no suggestion of a knock
-Standard: he arrived with the squad; Mosquera and Meslier also missed out
-
 (via Evening Standard) https://www.standard.co.uk/sport/football/myles-lewis-skelly-arsenal-fc-squad-man-utd-b1309721.html
 #Arsenal
 
@@ -3006,5 +2996,14 @@ This account cannot create Posts longer than 280 characters. Shorten the text, o
 
 [triage] 2/5 Are Arsenal's forwards costing their defence?  - Opinion column with no new facts; generic analysis of forwards' defensive contribution.
 [triage] 1/5 Sutton's predictions v superstar DJ Paul Oakenfold  - Prediction banter across multiple fixtures, not really about Arsenal news.
+[watcher] nothing big enough for a breaking post.
+[done] posts today: 4/30, Claude spend today: ~$0.83/4.00
+
+===== 2026-12-28 17:10 autopilot watch =====
+[x_reader] 0 new source post(s) on X
+[watcher] 1 new headline(s)
+[run total] 1 request(s), 0 searches, input=5,921 output=117 cache_read=0 cache_write=0 tokens -> about $0.00
+
+[triage] 2/5 (covered) Mikel Arteta must resolve Myles Lewis-Skelly saga or risk Arsenal transfer uproar  - Arteta's Lewis-Skelly selection comment is already posted; this is an opinion column with no new facts.
 [watcher] nothing big enough for a breaking post.
 [done] posts today: 4/30, Claude spend today: ~$0.83/4.00
