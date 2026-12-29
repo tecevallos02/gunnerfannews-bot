@@ -1,64 +1,3 @@
-[x_reader] 0 new source post(s) on X
-[watcher] 2 new headline(s)
-[run total] 1 request(s), 0 searches, input=5,901 output=205 cache_read=0 cache_write=0 tokens -> about $0.00
-
-[triage] 2/5 Ex-Arsenal and Manchester United defender Ian Ure dies aged 87  - Death of former Arsenal defender is notable club news but a legend's passing is not current-match news; worth a brief post but lower priority than current stories. Rated as filler-level tribute news.
-[triage] 2/5 Declan Rice's unseen tunnel reaction to Man Utd win speaks volumes about Arsenal dressing room  - Dressing room anecdote from a tunnel sighting with no quoted statement; speculative vibe piece with little new fact.
-[watcher] nothing big enough for a breaking post.
-[done] posts today: 5/30, Claude spend today: ~$1.28/4.00
-
-===== 2026-12-21 17:55 autopilot watch =====
-[x_reader] 0 new source post(s) on X
-[watcher] 1 new headline(s)
-[run total] 1 request(s), 0 searches, input=5,799 output=109 cache_read=0 cache_write=0 tokens -> about $0.00
-
-[triage] 3/5 (covered) Arteta warned his players about holding Maguire  - Same Arteta-on-Maguire-penalty and pre-match warning story already posted from Evening Standard; adds nothing genuinely new.
-[watcher] nothing big enough for a breaking post.
-[done] posts today: 5/30, Claude spend today: ~$1.28/4.00
-
-===== 2026-12-21 18:35 autopilot watch =====
-[x_reader] 0 new source post(s) on X
-[watcher] 1 new headline(s)
-[run total] 1 request(s), 0 searches, input=5,801 output=154 cache_read=0 cache_write=0 tokens -> about $0.00
-
-[triage] 2/5 Ollie Watkins breaks silence on January transfer move amid Arsenal and Tottenham links  - Watkins comments on transfer links, but it's a recycled rumour story already covered by the Daily Mirror Watkins post; the new item adds only the player's own comment, which is at most mildly notable and mostly rehashes links, so low-value filler.
-[watcher] nothing big enough for a breaking post.
-[done] posts today: 5/30, Claude spend today: ~$1.28/4.00
-
-===== 2026-12-21 19:50 autopilot watch =====
-[x_reader] 0 new source post(s) on X
-[watcher] 1 new headline(s)
-[run total] 1 request(s), 0 searches, input=5,794 output=104 cache_read=0 cache_write=0 tokens -> about $0.00
-
-[triage] 1/5 Gary Neville and Jamie Carragher name teams of the season as only TWO Arsenal stars picked  - Listicle-style team of the season picks, not really new Arsenal news; clickbait-like framing.
-[watcher] nothing big enough for a breaking post.
-[done] posts today: 5/30, Claude spend today: ~$1.28/4.00
-
-===== 2026-12-21 21:30 autopilot watch =====
-[x_reader] 0 new source post(s) on X
-[watcher] 1 new headline(s)
-[run total] 1 request(s), 0 searches, input=5,777 output=101 cache_read=0 cache_write=0 tokens -> about $0.00
-
-[triage] 3/5 Walcott: Arsenal wrong to let Martinelli go  - Legend comment about Arsenal from a big name (former player/pundit), notable enough to post; no prior post covers it.
-
-[news] 3/5 Walcott says Arsenal were wrong to let Martinelli go
-[memory] 50 post(s) from the last week
-
-=== WRITER DRAFTS ===
-
-[1] (reaction, 215 chars) 🗣️ Theo Walcott on Martinelli: Arsenal were wrong to let him go
-
-The former Arsenal winger says the club shouldn't have let Martinelli leave
-BBC Sport video, 1m25s
-
-(via BBC Sport) https://www.bbc.co.uk/sport/football/videos/c32ll158eg17o?at_medium=RSS&at_campaign=rss
-#Arsenal
-
-
-=== EDITOR REVIEW ===
-
-[1] APPROVE: Headline, summary, 1m25s duration and link all match the digest; BBC Sport is credited, the layout is correct, it is under 280 characters and not a repeat.
-    -> 🗣️ Theo Walcott on Martinelli: Arsenal were wrong to let him go
 
 The former Arsenal winger says the club shouldn't have let Martinelli leave
 BBC Sport video, 1m25s
@@ -3059,3 +2998,13 @@ He also says Dowman "needs to feel important"
 
 [autopost] posted: https://x.com/GunnerFanNews/status/2138041365665865832
 [done] posts today: 7/30, Claude spend today: ~$1.08/4.00
+
+===== 2026-12-29 22:40 autopilot watch =====
+[x_reader] read 1 post(s), 1 account(s) -> $0.015
+[x_reader] 1 new source post(s) on X
+[watcher] 1 new headline(s)
+[run total] 1 request(s), 0 searches, input=6,795 output=129 cache_read=0 cache_write=0 tokens -> about $0.00
+
+[triage] 2/5 (covered) 📋 Early team news 👀 Our opposition 💪 Ending 2026 in style  Read every word as Mikel Arteta's previews Fulham 👇  - Generic promotional post about the Arteta pre-Fulham press conference already covered by the football.london post; adds no new facts beyond a pointer to the same press conference and early team news not given.
+[watcher] nothing big enough for a breaking post.
+[done] posts today: 7/30, Claude spend today: ~$1.10/4.00
