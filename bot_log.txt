@@ -1,12 +1,3 @@
-[run total] 1 request(s), 8 searches, input=131,867 output=4,992 cache_read=0 cache_write=0 tokens -> about $0.71
-
-[memory] 48 post(s) from the last week
-
-=== WRITER DRAFTS ===
-
-[1] (fixture, 240 chars) 📅 Crystal Palace v Arsenal will be the club's 6,000th game
-
-Premier League · Sunday 27 December
 Then Fulham away on Wed 30 Dec to close out 2026, before Ipswich at home on Sat 2 Jan
 
 (via arsenal.com) https://www.arsenal.com/news/report-arsenal-3-2-manchester-united-aLYwk7K6HFnq
@@ -3007,3 +2998,12 @@ Arsenal reportedly only want to loan him out for now
 [triage] 2/5 (covered) Arsenal 'extra men' saga is about to get more complex after Bukayo Saka injury update  - Lewis-Skelly selection reason and Saka injury update are both already posted; this is an opinion-style framing with no genuinely new facts.
 [watcher] nothing big enough for a breaking post.
 [done] posts today: 3/30, Claude spend today: ~$0.82/4.00
+
+===== 2026-12-29 16:20 autopilot watch =====
+[x_reader] 0 new source post(s) on X
+[watcher] 1 new headline(s)
+[run total] 1 request(s), 0 searches, input=6,081 output=147 cache_read=0 cache_write=0 tokens -> about $0.00
+
+[triage] 2/5 The 6 players set to miss Arsenal's clash with Fulham as Bukayo Saka return nears  - Injury/availability roundup from football.london, but the account already posted the Saka and Kepa injury update from Evening Standard; this is a mostly repeated preview with some new detail on six absentees, so it is only marginally useful.
+[watcher] nothing big enough for a breaking post.
+[done] posts today: 3/30, Claude spend today: ~$0.83/4.00
