@@ -1,12 +1,3 @@
-[1] (rumour, 300 chars) RUMOUR: Arsenal's transfer wishlist, per football.london 👀
-
-• Nusa tops the list, but a January move could need £108m
-• Kroupi (Bournemouth) would cost approaching £100m
-• Porto's Froholdt: Correio da Manha say Arsenal are "leading the way"
-
-(via football.london) https://www.football.london/arsenal-fc/news/arsenal-been-given-four-transfer-35082630
-#Arsenal
-
 
 === EDITOR REVIEW ===
 
@@ -3005,5 +2996,14 @@ Arsenal have a 100% league win record when he starts this season
 [run total] 1 request(s), 0 searches, input=5,483 output=167 cache_read=0 cache_write=0 tokens -> about $0.00
 
 [triage] 1/5 Arsenal and Manchester United set deadline to trigger £29m release clause as Everton open transfer talks  - Story is about Everton pursuing a player with Arsenal and Man Utd as only peripheral parties; the headline is a transfer-race item about another club's target and the Arsenal angle is thin, with no confirmed or credible-reporter detail given, so it is low priority filler at best.
+[watcher] nothing big enough for a breaking post.
+[done] posts today: 0/30, Claude spend today: ~$0.06/4.00
+
+===== 2026-12-29 11:40 autopilot watch =====
+[x_reader] 0 new source post(s) on X
+[watcher] 1 new headline(s)
+[run total] 1 request(s), 0 searches, input=5,534 output=105 cache_read=0 cache_write=0 tokens -> about $0.00
+
+[triage] 1/5 From shock cup exits, to Kimi's dominance and 'Sandpapergate'! - What's the biggest plot twist of 2026?  - General year-in-review sports listicle not really about Arsenal.
 [watcher] nothing big enough for a breaking post.
 [done] posts today: 0/30, Claude spend today: ~$0.06/4.00
