@@ -1,12 +1,3 @@
-[triage] 3/5 Arsenal have been given four transfer green lights worth £376m  - Transfer-related report with a specific valuation; credible-enough transfer report from a mainstream outlet, worth a post.
-
-[news] 3/5 Arsenal team news update: Saka, Lewis-Skelly, Mosquera latest news and return dates
-[memory] 46 post(s) from the last week
-
-=== WRITER DRAFTS ===
-
-[1] (confirmed, 357 chars) 🩹 Arsenal team news: Saka, Lewis-Skelly & Mosquera
-
 • Saka: 13 games out with a quad injury. Arteta says he'll be training "pretty soon". Evening Standard lists a potential return v Crystal Palace on Sun 27 Dec
 • Lewis-Skelly & Mosquera missed the Man United squad but aren't thought to be injured
 
@@ -3005,5 +2996,14 @@ Arsenal have a 100% league win record when he starts this season
 [run total] 1 request(s), 0 searches, input=5,488 output=119 cache_read=0 cache_write=0 tokens -> about $0.00
 
 [triage] 2/5 Youth, exits and a left-side issue - Arsenal's transfer dilemmas  - Generic analysis piece from BBC Sport with no new confirmed facts; transfer context is speculative and largely repeats already-posted January transfer hints.
+[watcher] nothing big enough for a breaking post.
+[done] posts today: 0/30, Claude spend today: ~$0.05/4.00
+
+===== 2026-12-29 07:00 autopilot watch =====
+[x_reader] 0 new source post(s) on X
+[watcher] 1 new headline(s)
+[run total] 1 request(s), 0 searches, input=5,494 output=83 cache_read=0 cache_write=0 tokens -> about $0.00
+
+[triage] 1/5 How to watch every midweek PL game on Sky Sports this week  - TV listings, not Arsenal news; just generic midweek fixture info.
 [watcher] nothing big enough for a breaking post.
 [done] posts today: 0/30, Claude spend today: ~$0.05/4.00
