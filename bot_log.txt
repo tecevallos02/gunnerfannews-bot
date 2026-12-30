@@ -1,14 +1,3 @@
-[watcher] 1 new headline(s)
-[run total] 1 request(s), 0 searches, input=3,521 output=141 cache_read=0 cache_write=0 tokens -> about $0.00
-
-[triage] 3/5 'He's adamant to come back!' - Arteta provides update on Saka  - Fresh Arteta press-conference quote on Saka's fitness, a notable injury/fitness update that adds new detail beyond the 21 Dec Saka team news post (which only cited Standard listing a possible return date). Worth a post.
-
-[news] 3/5 'He's adamant to come back!' - Arteta provides update on Saka
-[memory] 45 post(s) from the last week
-
-=== WRITER DRAFTS ===
-
-[1] (reaction, 212 chars) 🩹 Arteta on Saka: "He's adamant to come back!"
 
 Sky Sports video: Arteta gives a fresh update on Bukayo Saka's fitness ahead of Sunday's trip to Crystal Palace.
 
@@ -3009,3 +2998,61 @@ Asking price reportedly up from about £85m to nearer £120m
 [triage] 2/5 Mikel Arteta has one clear New Year’s resolution as Arsenal provide ominous warning to chasing pack  - Generic post-match column on the Fulham win with no concrete new facts from a press conference or confirmed news; filler-level opinion piece.
 [watcher] nothing big enough for a breaking post.
 [done] posts today: 9/30, Claude spend today: ~$1.91/4.00
+
+===== 2026-12-30 22:05 autopilot watch =====
+[matchday] Arsenal at Fulham (Premier League) KO 7:30pm UK / 2:30pm ET
+[matchday] -> post-match thread
+[run total] 1 request(s), 3 searches, input=82,589 output=4,975 cache_read=0 cache_write=0 tokens -> about $0.46
+
+[x_reader] read 99 post(s), 0 account(s) -> $0.495
+[memory] 54 post(s) from the last week
+
+=== WRITER DRAFTS ===
+
+[1] (reaction, 252 chars) Fans' verdict: relieved, not convinced 😮‍💨
+
+Joy at ending 2026 six points clear, but another nervy win
+Talking points: the corner goal conceded, the away end backing Lewis-Skelly, Arteta's subs
+
+(via Evening Standard) https://uk.sports.yahoo.com/news/fulham-1-2-arsenal-gunners-212313222.html
+#Arsenal
+
+[2] (reaction, 273 chars) 📊 Fans' best & worst
+
+Best: Hincapié, hailed for a striker's instincts, plus Raya's throw for the winner
+Worst: plenty of criticism for Guimarães, 5 shots but just 1 on target
+Gyökeres also marked down off the bench
+
+(via Football Insider) https://footballinsider247.com/arsenal/piero-hincapie-shines-410-shocking-quartet-get-610-arsenal-player-ratings-vs-fulham
+#Arsenal
+
+
+=== EDITOR REVIEW ===
+
+[1] APPROVE: The fan mood and talking points match the digest, the Standard link supports the six-points-clear and corner-goal points, and the layout and length are fine.
+    -> Fans' verdict: relieved, not convinced 😮‍💨
+
+Joy at ending 2026 six points clear, but another nervy win
+Talking points: the corner goal conceded, the away end backing Lewis-Skelly, Arteta's subs
+
+(via Evening Standard) https://uk.sports.yahoo.com/news/fulham-1-2-arsenal-gunners-212313222.html
+#Arsenal  (252 chars)
+
+[2] APPROVE: Best and worst picks and the shot stats match the digest and the Football Insider ratings link, framed as opinion, not fact.
+    -> 📊 Fans' best & worst
+
+Best: Hincapié, hailed for a striker's instincts, plus Raya's throw for the winner
+Worst: plenty of criticism for Guimarães, 5 shots but just 1 on target
+Gyökeres also marked down off the bench
+
+(via Football Insider) https://footballinsider247.com/arsenal/piero-hincapie-shines-410-shocking-quartet-get-610-arsenal-player-ratings-vs-fulham
+#Arsenal  (273 chars)
+
+[run total] 2 request(s), 0 searches, input=56,316 output=2,766 cache_read=0 cache_write=0 tokens -> about $0.28
+
+[autopost] posted: https://x.com/GunnerFanNews/status/2138396401415442824
+[autopost] posted: https://x.com/GunnerFanNews/status/2138396402354884715
+[autopost] posted: https://x.com/GunnerFanNews/status/2138396403726442720
+[x_reader] 0 new source post(s) on X
+[watcher] 0 new headline(s)
+[done] posts today: 12/30, Claude spend today: ~$3.15/4.00
