@@ -1,61 +1,3 @@
-
-Sky Sports video: Arteta gives a fresh update on Bukayo Saka's fitness ahead of Sunday's trip to Crystal Palace.
-
-(via Sky Sports) https://www.skysports.com/watch/video/13627091/mikel-arteta-provides-update-on-bukayo-saka-hes-adamant-to-come-back
-#Arsenal
-
-
-=== EDITOR REVIEW ===
-
-[1] FIX: The quote "He's adamant to come back!" is a Sky headline, not a word-for-word Arteta quote, so the attribution to Arteta must be reworded; the rest is supported by the digest.
-    -> 🩹 Sky Sports on Saka: "He's adamant to come back!"
-
-Sky Sports video: Arteta gives a fresh update on Bukayo Saka's fitness ahead of Sunday's trip to Crystal Palace.
-
-(via Sky Sports) https://www.skysports.com/watch/video/13627091/mikel-arteta-provides-update-on-bukayo-saka-hes-adamant-to-come-back
-#Arsenal  (216 chars)
-
-[run total] 2 request(s), 0 searches, input=21,378 output=487 cache_read=0 cache_write=0 tokens -> about $0.05
-
-[autopost] posted: https://x.com/GunnerFanNews/status/2135747430444568923
-[done] posts today: 4/30, Claude spend today: ~$2.47/4.00
-
-===== 2026-12-23 14:50 autopilot watch =====
-[x_reader] read 1 post(s), 1 account(s) -> $0.015
-[x_reader] 1 new source post(s) on X
-[watcher] 1 new headline(s)
-[run total] 1 request(s), 0 searches, input=3,756 output=131 cache_read=0 cache_write=0 tokens -> about $0.00
-
-[triage] 3/5 Mikel Arteta says he has 'no intention' of letting Cristhian Mosquera leave Arsenal in January. https://t.co/9Es0h86rNG  - Press-conference quote from Arteta on a notable topic (Mosquera's January future), not previously posted; reliable reporter, so worth a post.
-
-[news] 3/5 Arteta says he has no intention of letting Cristhian Mosquera leave Arsenal in January (reported by Charles Watts)
-[memory] 46 post(s) from the last week
-
-=== WRITER DRAFTS ===
-
-[1] (confirmed, 234 chars) 🚨 Arteta on Mosquera: "no intention" of letting him leave in January
-
-Mikel Arteta says he has no intention of letting Cristhian Mosquera leave Arsenal in the January window
-
-(via @charles_watts on X) https://x.com/charles_watts/status/2135749506205417977
-#Arsenal
-
-
-=== EDITOR REVIEW ===
-
-[1] FIX: The digest only says Arteta has 'no intention' of letting Mosquera leave in January; 'in the January window' adds a small unsupported detail, and the 'Arteta on Mosquera:' framing should not imply a direct quote from a press conference. I tightened the wording to match the tweet.
-    -> 🚨 Arteta on Mosquera: "no intention" of letting him leave in January
-
-Mikel Arteta says he has 'no intention' of letting Cristhian Mosquera leave Arsenal in January
-
-(via @charles_watts on X) https://x.com/charles_watts/status/2135749506205417977
-#Arsenal  (225 chars)
-
-[run total] 2 request(s), 0 searches, input=20,568 output=441 cache_read=0 cache_write=0 tokens -> about $0.05
-
-[autopost] posted: https://x.com/GunnerFanNews/status/2135749990479974872
-[done] posts today: 5/30, Claude spend today: ~$2.53/4.00
-
 ===== 2026-12-23 15:00 autopilot watch =====
 [x_reader] read 1 post(s), 1 account(s) -> $0.015
 [x_reader] 1 new source post(s) on X
@@ -3056,3 +2998,44 @@ Gyökeres also marked down off the bench
 [x_reader] 0 new source post(s) on X
 [watcher] 0 new headline(s)
 [done] posts today: 12/30, Claude spend today: ~$3.15/4.00
+
+===== 2026-12-30 22:30 autopilot watch =====
+[matchday] Arsenal at Fulham (Premier League) KO 7:30pm UK / 2:30pm ET
+[x_reader] 0 new source post(s) on X
+[watcher] 2 new headline(s)
+[run total] 1 request(s), 0 searches, input=5,550 output=233 cache_read=0 cache_write=0 tokens -> about $0.00
+
+[triage] 2/5 Arsenal extend lead at the top after fighting back to beat Fulham  - Match report repeating the score and result; the account already posted the result and line-up, so only filler.
+[triage] 3/5 Every word Mikel Arteta said on big Arsenal calls, Myles Lewis-Skelly chants and vital Fulham win  - Post-match press conference quotes from Arteta are worth a post, and the account has not yet posted a post-Fulham Arteta press conference; it's a different topic from the earlier pre-match Dowman quote.
+
+[news] 3/5 football.london: every word Arteta said after Fulham win, covering big calls, Lewis-Skelly chants and the win
+[memory] 57 post(s) from the last week
+
+=== WRITER DRAFTS ===
+
+[1] (reaction, 244 chars) 🗣️ Arteta after Fulham 1-2 Arsenal, on the Lewis-Skelly chants from the away end:
+
+"I love that. I love that."
+
+He says Myles "will play games, he will be involved in the squad for sure"
+
+(via football.london) https://www.football.london/arsenal-fc/news/every-word-mikel-arteta-said-35120539
+#Arsenal
+
+
+=== EDITOR REVIEW ===
+
+[1] FIX: Quotes are accurate but Arteta's words were 'But Myles will play games', so the quote should start with 'But', or be rephrased without altering the quote; the layout and source are fine.
+    -> 🗣️ Arteta after Fulham 1-2 Arsenal, on the Lewis-Skelly chants from the away end:
+
+"I love that. I love that."
+
+On Myles: "he will be involved in the squad for sure"
+
+(via football.london) https://www.football.london/arsenal-fc/news/every-word-mikel-arteta-said-35120539
+#Arsenal  (223 chars)
+
+[run total] 2 request(s), 0 searches, input=27,129 output=444 cache_read=0 cache_write=0 tokens -> about $0.06
+
+[autopost] posted: https://x.com/GunnerFanNews/status/2138402448700035386
+[done] posts today: 13/30, Claude spend today: ~$3.21/4.00
