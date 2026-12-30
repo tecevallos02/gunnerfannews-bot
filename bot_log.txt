@@ -1,41 +1,3 @@
-[1] APPROVE: All facts match the arsenal.com item, the story hasn't been posted before, the layout is clean and it is under 280 characters.
-    -> Former Arsenal defender Ian Ure has died aged 87
-
-The Scottish centre-back joined from Dundee in 1963
-He played 202 games for Arsenal and won three Scotland caps while at the club
-
-Rest in peace, Ian
-
-(via arsenal.com) https://arsenal.com/news/ian-ure-1939-2026-aKpD59S8pZFZ
-#Arsenal  (251 chars)
-
-[run total] 2 request(s), 0 searches, input=32,798 output=1,260 cache_read=0 cache_write=0 tokens -> about $0.16
-
-[autopost] posted: https://x.com/GunnerFanNews/status/2135360136214442437
-[x_reader] 0 new source post(s) on X
-[watcher] 0 new headline(s)
-[done] posts today: 2/30, Claude spend today: ~$0.93/4.00
-
-===== 2026-12-22 13:55 autopilot watch =====
-[x_reader] 0 new source post(s) on X
-[watcher] 1 new headline(s)
-[run total] 1 request(s), 0 searches, input=5,600 output=105 cache_read=0 cache_write=0 tokens -> about $0.00
-
-[triage] 1/5 Every Premier League club's January transfer plans revealed  - Listicle-style roundup covering all clubs; not really about Arsenal specifically and offers no concrete new Arsenal fact in the headline.
-[watcher] nothing big enough for a breaking post.
-[done] posts today: 2/30, Claude spend today: ~$0.93/4.00
-
-===== 2026-12-22 14:10 autopilot watch =====
-[x_reader] 0 new source post(s) on X
-[watcher] 1 new headline(s)
-[run total] 1 request(s), 0 searches, input=5,638 output=122 cache_read=0 cache_write=0 tokens -> about $0.00
-
-[triage] 1/5 Alysson gives Arsenal perfect transfer message ahead of £108m January mission  - Clickbait-style transfer speculation with no concrete new facts; vague headline about a 'transfer message' and a hypothetical gamble, not a reliable report.
-[watcher] nothing big enough for a breaking post.
-[done] posts today: 2/30, Claude spend today: ~$0.93/4.00
-
-===== 2026-12-22 15:40 autopilot watch =====
-[x_reader] 0 new source post(s) on X
 [watcher] 1 new headline(s)
 [run total] 1 request(s), 0 searches, input=5,649 output=190 cache_read=0 cache_write=0 tokens -> about $0.00
 
@@ -3035,4 +2997,14 @@ Saka nearing a return; Fulham winless in 9 league games
 [autopost] posted: https://x.com/GunnerFanNews/status/2138312158056423865
 [x_reader] 0 new source post(s) on X
 [watcher] 0 new headline(s)
+[done] posts today: 3/30, Claude spend today: ~$1.53/4.00
+
+===== 2026-12-30 16:55 autopilot watch =====
+[matchday] Arsenal at Fulham (Premier League) KO 7:30pm UK / 2:30pm ET
+[x_reader] 0 new source post(s) on X
+[watcher] 1 new headline(s)
+[run total] 1 request(s), 0 searches, input=3,919 output=117 cache_read=0 cache_write=0 tokens -> about $0.00
+
+[triage] 1/5 Chelsea swoop in ahead of Arsenal for January transfer with multiple bids rejected  - Recycled-style transfer clickbait about another club's bids; vague, no named player, not a confirmed or reliable Arsenal development.
+[watcher] nothing big enough for a breaking post.
 [done] posts today: 3/30, Claude spend today: ~$1.53/4.00
