@@ -1,42 +1,3 @@
-[done] posts today: 0/30, Claude spend today: ~$0.00/4.00
-
-===== 2026-12-23 09:00 autopilot watch =====
-[x_reader] 0 new source post(s) on X
-[watcher] 1 new headline(s)
-[run total] 1 request(s), 0 searches, input=2,943 output=99 cache_read=0 cache_write=0 tokens -> about $0.00
-
-[triage] 1/5 Man City star reveals why he wanted to beat Arsenal ‘so bad’ in Premier League title race  - Clickbait-style recycled angle about another club's player; not really news about Arsenal's current activity.
-[watcher] nothing big enough for a breaking post.
-[done] posts today: 0/30, Claude spend today: ~$0.00/4.00
-
-===== 2026-12-23 11:30 autopilot watch =====
-[x_reader] 0 new source post(s) on X
-[watcher] 1 new headline(s)
-[run total] 1 request(s), 0 searches, input=2,952 output=144 cache_read=0 cache_write=0 tokens -> about $0.00
-
-[triage] 2/5 Cesc Fabregas plots Arsenal transfer swoop for player Mikel Arteta wants to keep  - Transfer-adjacent speculation from football.london about Mosquera being kept; it is a recycled-style angle with no confirmed news, and not clearly a credible reporter story, so it rates as low filler.
-[watcher] nothing big enough for a breaking post.
-[done] posts today: 0/30, Claude spend today: ~$0.00/4.00
-
-===== 2026-12-23 12:00 autopilot watch =====
-[x_reader] 0 new source post(s) on X
-[watcher] 1 new headline(s)
-[run total] 1 request(s), 0 searches, input=2,947 output=92 cache_read=0 cache_write=0 tokens -> about $0.00
-
-[triage] 4/5 Arsenal confirm new Piero Hincapie contract with two more stars in line for extensions  - New long-term contract confirmed by the club is a significant story, not yet posted.
-
-[news] 4/5 Arsenal confirm Piero Hincapie new contract, extending to 2032
-[run total] 1 request(s), 4 searches, input=65,111 output=2,733 cache_read=0 cache_write=0 tokens -> about $0.36
-
-[memory] 42 post(s) from the last week
-
-=== WRITER DRAFTS ===
-
-[1] (rumour, 245 chars) RUMOUR: Piero Hincapié signs new Arsenal deal to 2032 ✍️
-
-football.london reports the club have confirmed a new long-term contract, to at least summer 2032
-Not yet verified on arsenal.com
-
 (via football.london) https://www.football.london/arsenal-fc/news/arsenal-news-piero-hincapie-contract-35095787
 #Arsenal
 
@@ -3037,3 +2998,44 @@ Arteta had called it a "technical decision" after the Palace game, and it has ha
 
 [autopost] posted: https://x.com/GunnerFanNews/status/2138381050078548092
 [done] posts today: 6/30, Claude spend today: ~$1.67/4.00
+
+===== 2026-12-30 21:25 autopilot watch =====
+[matchday] Arsenal at Fulham (Premier League) KO 7:30pm UK / 2:30pm ET
+[matchday] full time - waiting for fan reaction before the post-match thread
+[x_reader] read 2 post(s), 2 account(s) -> $0.030
+[x_reader] 2 new source post(s) on X
+[watcher] 2 new headline(s)
+[run total] 1 request(s), 0 searches, input=4,602 output=227 cache_read=0 cache_write=0 tokens -> about $0.00
+
+[triage] 3/5 🚨 FT: Fulham-Arsenal 1-2. ❤️🤍🔙 https://t.co/dMrGeXp4vw  - Full-time result for Arsenal match; the account posts its own result posts, so this only repeats the score and is a score-only update, rated as filler.
+[triage] 2/5 Final change of the evening...  🔛 Konsa ↩️ Odegaard  ⚪️ 1-2 🔴 (90+3) https://t.co/GoUpzt0Yhm  - Late substitution during a live match is a change to the XI already covered by the double-substitution post; this is a further minor change with score repeated, so only filler-level news.
+
+[news] 3/5 Fabrizio Romano on X: FT Fulham 1-2 Arsenal
+[memory] 51 post(s) from the last week
+
+=== WRITER DRAFTS ===
+
+[1] (confirmed, 197 chars) 🚨 FT: Fulham 1-2 Arsenal
+
+Arsenal win at Craven Cottage on the last night of 2026
+Fabrizio Romano posted the full-time score on X
+
+(via @FabrizioRomano on X) https://x.com/FabrizioRomano/status/2138385093391683935
+#Arsenal #COYG
+
+
+=== EDITOR REVIEW ===
+
+[1] FIX: Digest only supports Romano's FT score; 'last night of 2026' is wrong (31 Dec still to come), so remove it.
+    -> 🚨 FT: Fulham 1-2 Arsenal
+
+Arsenal win at Craven Cottage
+Fabrizio Romano posted the full-time score on X
+
+(via @FabrizioRomano on X) https://x.com/FabrizioRomano/status/2138385093391683935
+#Arsenal #COYG  (171 chars)
+
+[run total] 2 request(s), 0 searches, input=21,931 output=385 cache_read=0 cache_write=0 tokens -> about $0.05
+
+[autopost] posted: https://x.com/GunnerFanNews/status/2138386045020328153
+[done] posts today: 7/30, Claude spend today: ~$1.75/4.00
