@@ -1,43 +1,3 @@
-[run total] 1 request(s), 0 searches, input=4,099 output=249 cache_read=0 cache_write=0 tokens -> about $0.00
-
-[triage] 2/5 Arsenal XI vs Crystal Palace: Confirmed team news, predicted lineup and injury latest for Premier League  - Predicted line-up and team news roundup; the predicted XI is filler (2), though it mostly repeats the Saka update already posted, so it adds little beyond that.
-[triage] 3/5 Mikel Arteta confirms Arsenal transfer decision and hints at January move  - Potentially notable manager comment on transfers, but the headline is vague and the body is rumour-mill framing; without specifics it is worth checking, rated as a credible manager transfer comment at 3.
-
-[news] 3/5 Mikel Arteta confirms Arsenal transfer decision and hints at January move
-[memory] 48 post(s) from the last week
-
-=== WRITER DRAFTS ===
-
-[1] (reaction, 331 chars) 🗣️ Arteta on Mosquera, Wednesday: "I have no intention to let him go because I know that we're going to need him, because we need him today."
-
-On Nwaneri, who is on loan at Dortmund: "We have the ability, if we want to do something. We will discuss in the next few weeks."
-
-(via Evening Standard) https://www.standard.co.uk/sport/football/arsenal-fc-transfer-news-nwaneri-mosquera-b1310088.html
-#Arsenal
-
-
-=== EDITOR REVIEW ===
-
-[1] REJECT: Already posted today: Mosquera 'no intention' of leaving and the Nwaneri recall quote were both covered (via Charles Watts and Fabrizio Romano), and this adds nothing new.
-
-[run total] 2 request(s), 0 searches, input=23,726 output=353 cache_read=0 cache_write=0 tokens -> about $0.05
-
-[done] posts today: 6/30, Claude spend today: ~$2.71/4.00
-
-===== 2026-12-23 16:00 autopilot watch =====
-[x_reader] 0 new source post(s) on X
-[watcher] 2 new headline(s)
-[run total] 1 request(s), 0 searches, input=4,101 output=179 cache_read=0 cache_write=0 tokens -> about $0.00
-
-[triage] 3/5 Arsenal must 'minimise risk' to Saka - Arteta  - Press-conference quote on Saka's return with a new angle beyond the Sky Sports fitness update already posted; notable team news for a key player.
-[triage] 1/5 Arteta jokes about the challenges of becoming a manager  - Light banter about his own career transition; not newsworthy for the account.
-
-[news] 3/5 Arsenal must 'minimise risk' to Saka - Arteta
-[memory] 48 post(s) from the last week
-
-=== WRITER DRAFTS ===
-
-[1] (reaction, 280 chars) 🩹 Arteta on Saka: "We're not going to rush him back."
 
 "We want to be really, really certain when he's back that he's in a bright condition and minimise every risk."
 Saka is expected to join first-team training in the coming days
@@ -3037,4 +2997,14 @@ He added: "It's more on me than on them for sure."
 [run total] 2 request(s), 0 searches, input=27,018 output=677 cache_read=0 cache_write=0 tokens -> about $0.06
 
 [autopost] posted: https://x.com/GunnerFanNews/status/2138407453238669393
+[done] posts today: 14/30, Claude spend today: ~$3.33/4.00
+
+===== 2026-12-30 22:55 autopilot watch =====
+[safety] spend cap: $3.33 spent today, cap $4.00. Skipping.
+[x_reader] 0 new source post(s) on X
+[watcher] 1 new headline(s)
+[run total] 1 request(s), 0 searches, input=5,816 output=132 cache_read=0 cache_write=0 tokens -> about $0.00
+
+[triage] 2/5 Alvaro Arbeloa post-match interview - Fulham 1-2 Arsenal  - Post-match interview from the opposing manager; it is about Fulham's reaction rather than Arsenal, so it is filler at best and not Arsenal-focused news.
+[watcher] nothing big enough for a breaking post.
 [done] posts today: 14/30, Claude spend today: ~$3.33/4.00
