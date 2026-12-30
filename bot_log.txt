@@ -1,14 +1,3 @@
-
-=== WRITER DRAFTS ===
-
-(no drafts - nothing new worth posting today)
-
-[run total] 1 request(s), 0 searches, input=12,938 output=215 cache_read=0 cache_write=0 tokens -> about $0.06
-
-[done] posts today: 3/30, Claude spend today: ~$2.42/4.00
-
-===== 2026-12-23 14:40 autopilot watch =====
-[x_reader] 0 new source post(s) on X
 [watcher] 1 new headline(s)
 [run total] 1 request(s), 0 searches, input=3,521 output=141 cache_read=0 cache_write=0 tokens -> about $0.00
 
@@ -3007,5 +2996,16 @@ Asking price reportedly up from about £85m to nearer £120m
 [run total] 1 request(s), 0 searches, input=4,971 output=120 cache_read=0 cache_write=0 tokens -> about $0.00
 
 [triage] 2/5 (covered) Arsenal edge Fulham to extend lead at top as pressure mounts on Arbeloa  - Match result already posted via Romano FT post; this is a highlights/match report that only repeats the score, which is filler.
+[watcher] nothing big enough for a breaking post.
+[done] posts today: 9/30, Claude spend today: ~$1.91/4.00
+
+===== 2026-12-30 22:00 autopilot watch =====
+[matchday] Arsenal at Fulham (Premier League) KO 7:30pm UK / 2:30pm ET
+[matchday] full time - waiting for fan reaction before the post-match thread
+[x_reader] 0 new source post(s) on X
+[watcher] 1 new headline(s)
+[run total] 1 request(s), 0 searches, input=4,983 output=123 cache_read=0 cache_write=0 tokens -> about $0.00
+
+[triage] 2/5 Mikel Arteta has one clear New Year’s resolution as Arsenal provide ominous warning to chasing pack  - Generic post-match column on the Fulham win with no concrete new facts from a press conference or confirmed news; filler-level opinion piece.
 [watcher] nothing big enough for a breaking post.
 [done] posts today: 9/30, Claude spend today: ~$1.91/4.00
