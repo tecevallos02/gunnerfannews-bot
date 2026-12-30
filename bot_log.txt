@@ -1,13 +1,4 @@
 
-
-=== EDITOR REVIEW ===
-
-[1] FIX: Digest spells the outlet "Correio de Manha" (not "da Manhã"); also the post is a Standard live blog, so credit and attribution are otherwise supported, and the facts and layout are fine.
-    -> RUMOUR: Arsenal considering a bid for Porto's Victor Froholdt 👀
-
-Correio de Manha says Arsenal are pondering an offer for the 20-year-old Dane, in January or next summer
-His release clause was raised to €100m (£84m)
-
 (via Evening Standard) https://www.standard.co.uk/sport/football/transfer-news-live-arsenal-fc-man-utd-chelsea-liverpool-froholdt-fernandez-kvaratskhelia-b1303142.html
 #Arsenal  (274 chars)
 
@@ -3005,5 +2996,14 @@ Dowman expected to drop to the bench
 [run total] 1 request(s), 0 searches, input=3,541 output=132 cache_read=0 cache_write=0 tokens -> about $0.00
 
 [triage] 1/5 Transfer news LIVE: Arsenal launch shock move; Man Utd want Stones; Liverpool done deal; Chelsea latest  - Generic live blog roundup with vague headline; mostly other clubs and unverified transfer chatter, no concrete Arsenal news identified.
+[watcher] nothing big enough for a breaking post.
+[done] posts today: 1/30, Claude spend today: ~$0.05/4.00
+
+===== 2026-12-30 10:10 autopilot watch =====
+[x_reader] 0 new source post(s) on X
+[watcher] 1 new headline(s)
+[run total] 1 request(s), 0 searches, input=3,536 output=137 cache_read=0 cache_write=0 tokens -> about $0.00
+
+[triage] 2/5 (covered) Arsenal XI vs Fulham: Predicted lineup, confirmed team news, injury latest for Premier League today  - Predicted line-ups are filler (2), and the confirmed team news and injury updates for this match were already posted in the 2026-12-30 team news post, so this adds nothing new.
 [watcher] nothing big enough for a breaking post.
 [done] posts today: 1/30, Claude spend today: ~$0.05/4.00
