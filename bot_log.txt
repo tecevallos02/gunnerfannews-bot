@@ -1,44 +1,3 @@
-(via football.london) https://www.football.london/arsenal-fc/news/arsenal-news-piero-hincapie-contract-35095787
-#Arsenal
-
-
-=== EDITOR REVIEW ===
-
-[1] APPROVE: The draft is correctly labelled as a rumour, credits football.london, matches the feed headline (2032), flags that it isn't verified on arsenal.com, links the supporting article and is under 280 characters.
-    -> RUMOUR: Piero Hincapié signs new Arsenal deal to 2032 ✍️
-
-football.london reports the club have confirmed a new long-term contract, to at least summer 2032
-Not yet verified on arsenal.com
-
-(via football.london) https://www.football.london/arsenal-fc/news/arsenal-news-piero-hincapie-contract-35095787
-#Arsenal  (245 chars)
-
-[run total] 2 request(s), 0 searches, input=24,871 output=1,061 cache_read=0 cache_write=0 tokens -> about $0.12
-
-[autopost] posted: https://x.com/GunnerFanNews/status/2135707362530922528
-[done] posts today: 1/30, Claude spend today: ~$0.48/4.00
-
-===== 2026-12-23 12:15 autopilot watch =====
-[x_reader] read 1 post(s), 1 account(s) -> $0.015
-[x_reader] 1 new source post(s) on X
-[watcher] 2 new headline(s)
-[run total] 1 request(s), 0 searches, input=3,209 output=231 cache_read=0 cache_write=0 tokens -> about $0.00
-
-[triage] 4/5 (covered) Arsenal make latest major contract decision as new deal confirmed  - This is the Hincapie contract story already posted via football.london on 23 Dec; it is the same story and adds nothing genuinely new beyond the already-posted rumour.
-[triage] 4/5 Finding his home at Arsenal ❤️   Piero Hincapie has signed a new deal with the club 🇪🇨  - Official club confirmation of a new contract upgrades the earlier unverified football.london rumour to confirmed news, so it deserves its own post as the verified update.
-
-[news] 4/5 Official @Arsenal X account confirms Piero Hincapie has signed a new deal
-[run total] 1 request(s), 4 searches, input=79,694 output=2,670 cache_read=0 cache_write=0 tokens -> about $0.41
-
-[memory] 43 post(s) from the last week
-
-=== WRITER DRAFTS ===
-
-[1] (confirmed, 249 chars) ✅ OFFICIAL: Piero Hincapié signs a new deal with Arsenal
-
-Confirmed by the club's official X account
-Contract length not yet announced
-Made 39 appearances in last season's title-winning campaign
 
 (via @Arsenal on X) https://x.com/Arsenal/status/2135710763570569248
 #Arsenal
@@ -3039,3 +2998,75 @@ Fabrizio Romano posted the full-time score on X
 
 [autopost] posted: https://x.com/GunnerFanNews/status/2138386045020328153
 [done] posts today: 7/30, Claude spend today: ~$1.75/4.00
+
+===== 2026-12-30 21:30 autopilot watch =====
+[matchday] Arsenal at Fulham (Premier League) KO 7:30pm UK / 2:30pm ET
+[matchday] full time - waiting for fan reaction before the post-match thread
+[x_reader] 0 new source post(s) on X
+[watcher] 5 new headline(s)
+[run total] 1 request(s), 0 searches, input=4,970 output=449 cache_read=0 cache_write=0 tokens -> about $0.00
+
+[triage] 2/5 (covered) Arsenal beat Fulham to go six points clear as pressure heaps on Arbeloa  - Match result already posted via full-time score post; repeats the score only.
+[triage] 2/5 (covered) Fulham 1-2 Arsenal: Gunners move six points clear as Christos Tzolis goal secures London derby win  - Match report repeating the score; full-time result already posted.
+[triage] 3/5 Arsenal press conference LIVE: Mikel Arteta on Fulham win Lewis-Skelly chanting and the title  - Post-match press conference from Arteta with notable topics (Lewis-Skelly chanting, title talk); not yet posted from post-match presser.
+[triage] 3/5 Arsenal player ratings vs Fulham as superstar David Raya moment joins four 8/10s  - Player ratings are a distinct post type; no ratings post yet for this match.
+[triage] 2/5 Declan Rice's face tells story in Fulham win as Arsenal fans make Myles Lewis-Skelly feelings clear  - Talking points column is mostly opinion with some angles; lower value, overlaps with ratings and presser posts.
+
+[news] 3/5 Arteta post-match press conference live: Fulham win, Lewis-Skelly chanting, title
+[memory] 52 post(s) from the last week
+
+=== WRITER DRAFTS ===
+
+[1] (reaction, 294 chars) 🎙️ Arteta's post-match press conference after the Fulham win
+
+Football.london has live coverage. Talking points: Lewis-Skelly left out for a third game running, fans chanting his name, and the title race as Arsenal move six points clear
+
+(via football.london) https://www.football.london/arsenal-fc/news/arsenal-press-conference-live-mikel-35120257
+#Arsenal
+
+
+=== EDITOR REVIEW ===
+
+[1] FIX: Facts match the digest, but 'the title race' is only a headline topic and the layout needs a clearer break between the detail lines; tightened wording to stay within the digest.
+    -> 🎙️ Arteta's post-match press conference after the Fulham win
+
+Football.london has live coverage
+Talking points: Lewis-Skelly left out for a third game running, fans chanting his name, and Arsenal moving six points clear
+
+(via football.london) https://www.football.london/arsenal-fc/news/arsenal-press-conference-live-mikel-35120257
+#Arsenal  (277 chars)
+
+[run total] 2 request(s), 0 searches, input=22,783 output=431 cache_read=0 cache_write=0 tokens -> about $0.05
+
+[autopost] X error, not posted (Arteta post-match press conference live after Fulham 1-2 Arsenal): 403 Forbidden
+This account cannot create Posts longer than 280 characters. Shorten the text, or subscribe to X Premium to create longer Posts. A link counts as 23 characters and an emoji as 2.
+
+[news] 3/5 Arsenal player ratings vs Fulham, Raya moment, four 8/10s
+[memory] 52 post(s) from the last week
+
+=== WRITER DRAFTS ===
+
+[1] (reaction, 209 chars) 📊 football.london ratings v Fulham: four 8/10s
+
+Raya 8 for that superb throw-in to Havertz; Gabriel, Hincapié & Rice also 8
+Lowest: Gyökeres 5, Dowman 6
+
+(via football.london) https://www.football.london/arsenal-fc/news/arsenal-player-ratings-vs-fulham-35120255
+#Arsenal
+
+
+=== EDITOR REVIEW ===
+
+[1] APPROVE: Ratings, outlet and link all match the digest; four 8s (Raya, Gabriel, Hincapié, Rice), lowest Gyökeres 5 and Dowman 6, with a clean layout under 280 characters and no earlier ratings post for this match.
+    -> 📊 football.london ratings v Fulham: four 8/10s
+
+Raya 8 for that superb throw-in to Havertz; Gabriel, Hincapié & Rice also 8
+Lowest: Gyökeres 5, Dowman 6
+
+(via football.london) https://www.football.london/arsenal-fc/news/arsenal-player-ratings-vs-fulham-35120255
+#Arsenal  (209 chars)
+
+[run total] 2 request(s), 0 searches, input=24,881 output=503 cache_read=0 cache_write=0 tokens -> about $0.05
+
+[autopost] posted: https://x.com/GunnerFanNews/status/2138387376871526617
+[done] posts today: 8/30, Claude spend today: ~$1.86/4.00
