@@ -1,75 +1,3 @@
-
-(via @Arsenal on X) https://x.com/Arsenal/status/2135710763570569248
-#Arsenal
-
-
-=== EDITOR REVIEW ===
-
-[1] APPROVE: The official @Arsenal X post is a genuine new development after this morning's rumour post, the facts match the digest, no terms are invented, and the layout and length are fine.
-    -> ✅ OFFICIAL: Piero Hincapié signs a new deal with Arsenal
-
-Confirmed by the club's official X account
-Contract length not yet announced
-Made 39 appearances in last season's title-winning campaign
-
-(via @Arsenal on X) https://x.com/Arsenal/status/2135710763570569248
-#Arsenal  (249 chars)
-
-[run total] 2 request(s), 0 searches, input=24,811 output=1,126 cache_read=0 cache_write=0 tokens -> about $0.12
-
-[autopost] posted: https://x.com/GunnerFanNews/status/2135711105330602472
-[done] posts today: 2/30, Claude spend today: ~$1.03/4.00
-
-===== 2026-12-23 12:25 autopilot watch =====
-[x_reader] 0 new source post(s) on X
-[watcher] 1 new headline(s)
-[run total] 1 request(s), 0 searches, input=3,277 output=129 cache_read=0 cache_write=0 tokens -> about $0.00
-
-[triage] 3/5 (covered) Piero Hincapie has three career aims after signing new Arsenal contract  - Same Hincapie contract story already posted via official club X confirmation and football.london report; this is a feature on his aims with only the pay increase detail, which adds nothing genuinely new about the signing itself.
-[watcher] nothing big enough for a breaking post.
-[done] posts today: 2/30, Claude spend today: ~$1.03/4.00
-
-===== 2026-12-23 13:00 autopilot watch =====
-[run total] 1 request(s), 7 searches, input=114,758 output=4,054 cache_read=0 cache_write=0 tokens -> about $0.61
-
-[memory] 44 post(s) from the last week
-
-=== WRITER DRAFTS ===
-
-[1] (rumour, 255 chars) RUMOUR: Arsenal chasing Bournemouth's Alex Scott 👀
-
-Sky Sports News says a midfielder would probably have to be sold first, with Zubimendi attracting interest
-Arsenal also stepping up their push for Nusa
-
-(via Sky Sports) https://skysports.com/football/news/13626605/premier-league-transfer-news-what-every-club-plans-to-do-in-2027-january-window
-#Arsenal
-
-
-=== EDITOR REVIEW ===
-
-[1] APPROVE: All claims match Sky's report in the digest, the post is correctly flagged as a rumour, the link is accurate, and Alex Scott is a new story that hasn't been posted before.
-    -> RUMOUR: Arsenal chasing Bournemouth's Alex Scott 👀
-
-Sky Sports News says a midfielder would probably have to be sold first, with Zubimendi attracting interest
-Arsenal also stepping up their push for Nusa
-
-(via Sky Sports) https://skysports.com/football/news/13626605/premier-league-transfer-news-what-every-club-plans-to-do-in-2027-january-window
-#Arsenal  (255 chars)
-
-[run total] 2 request(s), 0 searches, input=32,096 output=1,507 cache_read=0 cache_write=0 tokens -> about $0.16
-
-[autopost] posted: https://x.com/GunnerFanNews/status/2135722531696841093
-[x_reader] read 1 post(s), 1 account(s) -> $0.015
-[x_reader] 1 new source post(s) on X
-[watcher] 2 new headline(s)
-[run total] 1 request(s), 0 searches, input=3,693 output=230 cache_read=0 cache_write=0 tokens -> about $0.00
-
-[triage] 3/5 Arsenal press conference LIVE: Mikel Arteta on Crystal Palace, Bukayo Saka, Lewis-Skelly and transfers  - Arteta pre-match press conference with notable team news and transfer comments; a fresh press conference topic, though a live blog format with some repetition risk.
-[triage] 1/5 💬 “I want to win everything in this shirt and make Ecuadorians proud too.”   Fresh after signing, Piero caught up with some South American Gooners 🤝  - Club marketing-style content with a player quote about the new deal already covered; adds only a minor fan-engagement angle, so rated as filler/marketing.
-
-[news] 3/5 Arsenal press conference LIVE: Arteta on Crystal Palace, Saka, Lewis-Skelly and transfers
-[memory] 45 post(s) from the last week
-
 === WRITER DRAFTS ===
 
 [1] (fixture, 256 chars) 🎙️ Arteta's pre-Crystal Palace press conference
@@ -3070,3 +2998,43 @@ Lowest: Gyökeres 5, Dowman 6
 
 [autopost] posted: https://x.com/GunnerFanNews/status/2138387376871526617
 [done] posts today: 8/30, Claude spend today: ~$1.86/4.00
+
+===== 2026-12-30 21:40 autopilot watch =====
+[matchday] Arsenal at Fulham (Premier League) KO 7:30pm UK / 2:30pm ET
+[matchday] full time - waiting for fan reaction before the post-match thread
+[x_reader] 0 new source post(s) on X
+[watcher] 2 new headline(s)
+[run total] 1 request(s), 0 searches, input=4,835 output=242 cache_read=0 cache_write=0 tokens -> about $0.00
+
+[triage] 3/5 Arsenal get Antonio Nusa transfer update as ‘RB Leipzig sale decision revealed’  - Credible transfer report on Nusa, but Romano already posted the Leipzig no-January-exit angle; this Evening Standard piece repeats the same Leipzig stance, so it adds little new.
+[triage] 1/5 (covered) Arsenal player ratings vs Fulham: 8/10 star close to his best as Raya moment proves decisive  - Player ratings for the Fulham match are already posted from football.london; one ratings post per match, so this duplicates it.
+
+[news] 3/5 Arsenal get Antonio Nusa transfer update as RB Leipzig sale decision revealed
+[memory] 53 post(s) from the last week
+
+=== WRITER DRAFTS ===
+
+[1] (rumour, 272 chars) RUMOUR: Leipzig reportedly won't sell Nusa in January 🚫
+
+Sky Germany, as cited by the Evening Standard, says Leipzig have decided against a mid-season sale
+Asking price reportedly up from about £85m to nearer £120m
+
+(via Evening Standard) https://www.standard.co.uk/sport/football/arsenal-fc-nusa-transfer-latest-b1310696.html
+#Arsenal
+
+
+=== EDITOR REVIEW ===
+
+[1] APPROVE: All facts match the digest (Sky Germany via Evening Standard, £85m to about £120m), it is marked as a rumour, credits the outlet, uses the exact link, is under 280 characters, and adds a genuinely new development (price hike and no-sale stance) to earlier Nusa posts.
+    -> RUMOUR: Leipzig reportedly won't sell Nusa in January 🚫
+
+Sky Germany, as cited by the Evening Standard, says Leipzig have decided against a mid-season sale
+Asking price reportedly up from about £85m to nearer £120m
+
+(via Evening Standard) https://www.standard.co.uk/sport/football/arsenal-fc-nusa-transfer-latest-b1310696.html
+#Arsenal  (272 chars)
+
+[run total] 2 request(s), 0 searches, input=24,528 output=530 cache_read=0 cache_write=0 tokens -> about $0.05
+
+[autopost] posted: https://x.com/GunnerFanNews/status/2138389852563636351
+[done] posts today: 9/30, Claude spend today: ~$1.91/4.00
