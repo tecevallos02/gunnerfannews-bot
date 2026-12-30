@@ -1,13 +1,3 @@
-[1] FIX: Quotes and facts match the digest, but the headline quote lacks a time cue and the layout needs a blank line; the quote also should end with its full stop inside the quote as published, and the post is not a repeat since no BBC Saka 'minimise risk' story was posted.
-    -> 🩹 Arteta on Saka: "We're not going to rush him back."
-
-"We want to be really, really certain when he's back that he's in a bright condition and minimise every risk."
-Saka is expected to join first-team training in the coming days
-
-(via BBC Sport) https://www.bbc.co.uk/sport/football/articles/cmvgglgjeln3o?at_medium=RSS&at_campaign=rss
-#Arsenal  (280 chars)
-
-[run total] 2 request(s), 0 searches, input=23,951 output=508 cache_read=0 cache_write=0 tokens -> about $0.05
 
 [autopost] posted: https://x.com/GunnerFanNews/status/2135767628123918683
 [done] posts today: 7/30, Claude spend today: ~$2.77/4.00
@@ -3006,5 +2996,15 @@ He added: "It's more on me than on them for sure."
 [run total] 1 request(s), 0 searches, input=5,820 output=148 cache_read=0 cache_write=0 tokens -> about $0.00
 
 [triage] 3/5 (covered) Mikel Arteta post-match interview - Fulham 1-2 Arsenal  - Post-match Arteta press conference already covered by the 'Arteta post-Fulham press conference' post and the Lewis-Skelly January exit post; this BBC interview is the same reaction with no clearly different new topic.
+[watcher] nothing big enough for a breaking post.
+[done] posts today: 14/30, Claude spend today: ~$3.33/4.00
+
+===== 2026-12-30 23:35 autopilot watch =====
+[safety] spend cap: $3.33 spent today, cap $4.00. Skipping.
+[x_reader] 0 new source post(s) on X
+[watcher] 1 new headline(s)
+[run total] 1 request(s), 0 searches, input=5,791 output=134 cache_read=0 cache_write=0 tokens -> about $0.00
+
+[triage] 2/5 Papers: Arsenal encouraged by Leipzig to wait until summer for Nusa  - Newspaper roundup about the Nusa transfer, which is a recycled rumour already covered by the Romano and Sky Germany posts; adds little new, so low rating as a rumour roundup.
 [watcher] nothing big enough for a breaking post.
 [done] posts today: 14/30, Claude spend today: ~$3.33/4.00
