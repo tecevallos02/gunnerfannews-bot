@@ -1,34 +1,3 @@
-[x_reader] 0 new source post(s) on X
-[watcher] 1 new headline(s)
-[run total] 1 request(s), 0 searches, input=4,042 output=170 cache_read=0 cache_write=0 tokens -> about $0.00
-
-[triage] 3/5 Every word Mikel Arteta said on Crystal Palace, Saka's Arsenal return, Havertz and Mosquera  - Pre-match press conference with notable quotes on Saka, Havertz and Mosquera. Overlaps with already-posted Saka fitness and Mosquera items, but the roundup covers Havertz and wider pre-match comments, so it adds some genuinely new content.
-
-[news] 3/5 Every word Arteta said on Crystal Palace, Saka, Havertz and Mosquera (football.london press conference roundup)
-[memory] 48 post(s) from the last week
-
-=== WRITER DRAFTS ===
-
-[1] (reaction, 285 chars) 🗣️ Arteta on Saka, ahead of Crystal Palace: "He's very adamant to come back and he's in a good place, but now we need to time that last step."
-
-Not yet back in training, but if all goes to plan he will be at the end of the week
-
-(via football.london) https://www.football.london/arsenal-fc/news/every-word-mikel-arteta-said-35096771
-#Arsenal
-
-
-=== EDITOR REVIEW ===
-
-[1] REJECT: Already covered by the posted Saka fitness update today (Sky Sports, 'adamant to come back'), and the draft's 'back in training at end of week' detail is also a loose paraphrase of Arteta's words, so nothing new is added.
-
-[run total] 2 request(s), 0 searches, input=26,534 output=316 cache_read=0 cache_write=0 tokens -> about $0.06
-
-[done] posts today: 6/30, Claude spend today: ~$2.65/4.00
-
-===== 2026-12-23 15:40 autopilot watch =====
-[x_reader] read 1 post(s), 1 account(s) -> $0.015
-[x_reader] 1 new source post(s) on X
-[watcher] 2 new headline(s)
 [run total] 1 request(s), 0 searches, input=4,138 output=287 cache_read=0 cache_write=0 tokens -> about $0.00
 
 [triage] 3/5 (covered) Havertz to stay? Nwaneri to return? Arteta gives Arsenal transfer updates  - Nwaneri return quote already posted via Fabrizio Romano; the Arteta transfer-update press comments are largely the same story, adding only a Havertz contract hint which is a clearly different topic, so it is worth a post but the Nwaneri angle is already covered. Marked covered as the core quote is already posted.
@@ -3028,4 +2997,14 @@ Sky Sports video: Arteta explains why Lewis-Skelly missed out after the 2-1 win 
 
 [run total] 2 request(s), 0 searches, input=25,455 output=349 cache_read=0 cache_write=0 tokens -> about $0.05
 
+[done] posts today: 13/30, Claude spend today: ~$3.26/4.00
+
+===== 2026-12-30 22:40 autopilot watch =====
+[matchday] Arsenal at Fulham (Premier League) KO 7:30pm UK / 2:30pm ET
+[x_reader] 0 new source post(s) on X
+[watcher] 1 new headline(s)
+[run total] 1 request(s), 0 searches, input=5,609 output=92 cache_read=0 cache_write=0 tokens -> about $0.00
+
+[triage] 1/5 Former Arsenal star Aaron Ramsey named in New Year’s Honours  - Former player honour news, not really about current Arsenal; banter-level interest only
+[watcher] nothing big enough for a breaking post.
 [done] posts today: 13/30, Claude spend today: ~$3.26/4.00
