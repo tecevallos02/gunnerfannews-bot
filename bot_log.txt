@@ -1,13 +1,3 @@
-[run total] 1 request(s), 0 searches, input=4,138 output=287 cache_read=0 cache_write=0 tokens -> about $0.00
-
-[triage] 3/5 (covered) Havertz to stay? Nwaneri to return? Arteta gives Arsenal transfer updates  - Nwaneri return quote already posted via Fabrizio Romano; the Arteta transfer-update press comments are largely the same story, adding only a Havertz contract hint which is a clearly different topic, so it is worth a post but the Nwaneri angle is already covered. Marked covered as the core quote is already posted.
-[triage] 3/5 (covered) Mikel Arteta has provided a fitness update on Bukayo Saka 👇  - Same story as the already-posted Sky Sports Arteta Saka fitness update; official post adds no genuinely new information beyond the existing coverage.
-[watcher] nothing big enough for a breaking post.
-[done] posts today: 6/30, Claude spend today: ~$2.66/4.00
-
-===== 2026-12-23 15:55 autopilot watch =====
-[x_reader] 0 new source post(s) on X
-[watcher] 2 new headline(s)
 [run total] 1 request(s), 0 searches, input=4,099 output=249 cache_read=0 cache_write=0 tokens -> about $0.00
 
 [triage] 2/5 Arsenal XI vs Crystal Palace: Confirmed team news, predicted lineup and injury latest for Premier League  - Predicted line-up and team news roundup; the predicted XI is filler (2), though it mostly repeats the Saka update already posted, so it adds little beyond that.
@@ -3008,3 +2998,43 @@ Sky Sports video: Arteta explains why Lewis-Skelly missed out after the 2-1 win 
 [triage] 1/5 Former Arsenal star Aaron Ramsey named in New Year’s Honours  - Former player honour news, not really about current Arsenal; banter-level interest only
 [watcher] nothing big enough for a breaking post.
 [done] posts today: 13/30, Claude spend today: ~$3.26/4.00
+
+===== 2026-12-30 22:50 autopilot watch =====
+[matchday] Arsenal at Fulham (Premier League) KO 7:30pm UK / 2:30pm ET
+[x_reader] 0 new source post(s) on X
+[watcher] 1 new headline(s)
+[run total] 1 request(s), 0 searches, input=5,615 output=150 cache_read=0 cache_write=0 tokens -> about $0.00
+
+[triage] 3/5 Arsenal: Mikel Arteta reacts to Myles Lewis-Skelly chant and confirms transfer stance  - Post-match Arteta press conference quotes on Lewis-Skelly; the already-posted Arteta post covers the Lewis-Skelly chants and role, but this headline adds a transfer stance, a clearly different topic, so it is worth posting.
+
+[news] 3/5 Arteta reacts to Lewis-Skelly chant and confirms transfer stance
+[memory] 58 post(s) from the last week
+
+=== WRITER DRAFTS ===
+
+[1] (reaction, 255 chars) 🗣️ Arteta on Myles Lewis-Skelly and a possible January exit, after the Fulham win:
+
+"No, no. It's a player that I love, it's a player that we really rate."
+
+He added it's "more on me than on them"
+
+(via Evening Standard) https://www.standard.co.uk/sport/football/arsenal-fc-lewis-skelly-chant-arteta-transfer-b1310721.html
+#Arsenal
+
+
+=== EDITOR REVIEW ===
+
+[1] FIX: The quote 'No, no. It's a player that I love' is stitched across a paragraph break and uses a straight apostrophe, and the 'more on me' quote is accurate but short of the article's full wording; I restored exact wording and kept the layout.
+    -> 🗣️ Arteta on Myles Lewis-Skelly and a possible January exit, after the Fulham win:
+
+"It's a player that I love, it's a player that we really rate."
+
+He added: "It's more on me than on them for sure."
+
+(via Evening Standard) https://www.standard.co.uk/sport/football/arsenal-fc-lewis-skelly-chant-arteta-transfer-b1310721.html
+#Arsenal  (258 chars)
+
+[run total] 2 request(s), 0 searches, input=27,018 output=677 cache_read=0 cache_write=0 tokens -> about $0.06
+
+[autopost] posted: https://x.com/GunnerFanNews/status/2138407453238669393
+[done] posts today: 14/30, Claude spend today: ~$3.33/4.00
