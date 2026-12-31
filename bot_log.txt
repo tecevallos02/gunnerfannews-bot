@@ -1,13 +1,4 @@
 
-Kicker reports (via Evening Standard) Leipzig would now entertain offers closer to €100m (£84m) for the winger
-They still want to keep him until the summer
-
-(via Evening Standard) https://www.standard.co.uk/sport/football/arsenal-fc-transfer-news-nusa-asking-price-b1310138.html
-#Arsenal
-
-
-=== EDITOR REVIEW ===
-
 [1] FIX: Facts match the digest, but the post should say 'Kicker' and Evening Standard once each cleanly, and the 'still want to keep him until summer' line should be attributed as reported and fit the layout.
     -> RUMOUR: Leipzig may lower their Nusa asking price 💰
 
@@ -3007,3 +2998,32 @@ He added: "It's more on me than on them for sure."
 [triage] 2/5 Eight Arsenal starting XI changes Mikel Arteta should consider for Ipswich clash  - Speculative predicted line-up/opinion piece about a future match with no new facts, which is filler at best.
 [watcher] nothing big enough for a breaking post.
 [done] posts today: 0/30, Claude spend today: ~$0.07/4.00
+
+===== 2026-12-31 10:05 autopilot watch =====
+[x_reader] 0 new source post(s) on X
+[watcher] 1 new headline(s)
+[run total] 1 request(s), 0 searches, input=5,053 output=119 cache_read=0 cache_write=0 tokens -> about $0.00
+
+[triage] 3/5 Maguire penalty award at Arsenal was incorrect - panel  - Official PL panel ruling about a past Arsenal match with notable refereeing implications; worth a post but not huge, and it is about a past match involving Man Utd's penalty.
+
+[news] 3/5 Maguire penalty award at Arsenal was incorrect - panel
+[memory] 52 post(s) from the last week
+
+=== WRITER DRAFTS ===
+
+[1] (confirmed, 285 chars) 🚨 Maguire penalty v Arsenal was wrong, says PL panel
+
+The Key Match Incidents Panel ruled United should not have had the penalty in their 3-2 defeat at the Emirates
+But it voted 4:1 that it didn't meet the threshold for VAR to step in
+
+(via BBC Sport) https://www.bbc.co.uk/sport/football/articles/cjlyyzd6nl5lo?at_medium=RSS&at_campaign=rss
+#Arsenal
+
+
+=== EDITOR REVIEW ===
+
+[1] REJECT: too long (296 chars)
+
+[run total] 2 request(s), 0 searches, input=25,610 output=735 cache_read=0 cache_write=0 tokens -> about $0.06
+
+[done] posts today: 0/30, Claude spend today: ~$0.13/4.00
