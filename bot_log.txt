@@ -1,13 +1,4 @@
 
-===== 2026-12-25 13:00 autopilot watch =====
-[run total] 1 request(s), 6 searches, input=114,114 output=5,864 cache_read=0 cache_write=0 tokens -> about $0.63
-
-[memory] 43 post(s) from the last week
-
-=== WRITER DRAFTS ===
-
-[1] (confirmed, 217 chars) 🩹 Arteta: Saka is "ahead of where we believed"
-
 He should join training at the end of the week if all goes to plan
 Sunday's trip to Palace will likely come too soon
 
@@ -3007,3 +2998,13 @@ His first official Arsenal interview since signing
 [triage] 1/5 Sutton's predictions v singer-songwriter & Spurs fan Nippa  - Generic prediction banter, not Arsenal news; other fixtures.
 [watcher] nothing big enough for a breaking post.
 [done] posts today: 6/30, Claude spend today: ~$2.87/4.00
+
+===== 2026-12-31 16:00 autopilot watch =====
+[x_reader] read 1 post(s), 1 account(s) -> $0.015
+[x_reader] 1 new source post(s) on X
+[watcher] 1 new headline(s)
+[run total] 1 request(s), 0 searches, input=6,226 output=87 cache_read=0 cache_write=0 tokens -> about $0.00
+
+[triage] 1/5 Celebrations, supporters and signing moments ✍️  Lily Craigen's five favourites of 2026 📸 https://t.co/7JgP3I6ngV  - Club content/marketing post, not real news, so rated 1.
+[watcher] nothing big enough for a breaking post.
+[done] posts today: 6/30, Claude spend today: ~$2.88/4.00
