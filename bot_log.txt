@@ -1,14 +1,4 @@
 
-He should join training at the end of the week if all goes to plan
-Sunday's trip to Palace will likely come too soon
-
-(via arsenal.com) https://www.arsenal.com/news/arteta-offers-saka-injury-update-before-christmas-fixtures-ayfxA5V48pYD
-#Arsenal
-
-[2] (reaction, 182 chars) 🗣️ Arteta on Kai Havertz's contract:
-
-"I'm very happy with Kai, he knows that… That will be taken care of at the right moment."
-
 (via arsenal.com) https://www.arsenal.com/news/every-word-of-mikels-pre-crystal-palace-press-conference-aOCb90I2MhHw
 #Arsenal
 
@@ -3008,3 +2998,33 @@ His first official Arsenal interview since signing
 [triage] 1/5 Celebrations, supporters and signing moments ✍️  Lily Craigen's five favourites of 2026 📸 https://t.co/7JgP3I6ngV  - Club content/marketing post, not real news, so rated 1.
 [watcher] nothing big enough for a breaking post.
 [done] posts today: 6/30, Claude spend today: ~$2.88/4.00
+
+===== 2026-12-31 17:01 autopilot watch =====
+[x_reader] 0 new source post(s) on X
+[watcher] 1 new headline(s)
+[run total] 1 request(s), 0 searches, input=6,184 output=126 cache_read=0 cache_write=0 tokens -> about $0.00
+
+[triage] 3/5 David Raya makes Lamine Yamal admission after Max Dowman signs new Arsenal contract  - Post-match press comments from Raya about Dowman's contract and title bid are a notable player quote, but Dowman contract news is already covered; the Yamal admission angle is new and worth a post.
+
+[news] 3/5 David Raya on Max Dowman contract and Lamine Yamal admission
+[memory] 58 post(s) from the last week
+
+=== WRITER DRAFTS ===
+
+[1] (reaction, 301 chars) 🗣️ Raya on Max Dowman and Lamine Yamal, after the Fulham win:
+
+"He's a really, really good role model to follow the steps. So hopefully we can have that level with Max. But with no pressure."
+
+Raya says Dowman should keep enjoying his football
+
+(via football.london) https://www.football.london/arsenal-fc/news/arsenal-news-raya-max-dowman-35123123
+#Arsenal
+
+
+=== EDITOR REVIEW ===
+
+[1] REJECT: too long (283 chars)
+
+[run total] 2 request(s), 0 searches, input=27,242 output=630 cache_read=0 cache_write=0 tokens -> about $0.06
+
+[done] posts today: 6/30, Claude spend today: ~$2.94/4.00
