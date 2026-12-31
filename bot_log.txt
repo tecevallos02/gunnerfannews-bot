@@ -1,13 +1,4 @@
 
-(via football.london) https://www.football.london/arsenal-fc/news/crystal-palace-injury-news-arsenal-35100301
-#Arsenal  (273 chars)
-
-[run total] 2 request(s), 0 searches, input=23,511 output=667 cache_read=0 cache_write=0 tokens -> about $0.05
-
-[autopost] X error, not posted (Crystal Palace injury news ahead of Arsenal clash: Mateta out with hamstring injury, seven absentees expected): 403 Forbidden
-This account cannot create Posts longer than 280 characters. Shorten the text, or subscribe to X Premium to create longer Posts. A link counts as 23 characters and an emoji as 2.
-[done] posts today: 1/30, Claude spend today: ~$0.11/4.00
-
 ===== 2026-12-24 10:00 autopilot watch =====
 [x_reader] 0 new source post(s) on X
 [watcher] 1 new headline(s)
@@ -3007,3 +2998,107 @@ But it voted 4:1 that it didn't meet the threshold for VAR to step in
 [triage] 2/5 Arsenal finally in line for January transfer cash boost as Man Utd offered striker  - Speculative sell-on clause story about a possible Man Utd offer for a striker; recycled-style transfer chatter with no confirmed deal, so low-priority filler at best.
 [watcher] nothing big enough for a breaking post.
 [done] posts today: 0/30, Claude spend today: ~$0.14/4.00
+
+===== 2026-12-31 12:00 autopilot watch =====
+[x_reader] read 2 post(s), 2 account(s) -> $0.030
+[x_reader] 2 new source post(s) on X
+[watcher] 3 new headline(s)
+[run total] 1 request(s), 0 searches, input=5,319 output=321 cache_read=0 cache_write=0 tokens -> about $0.00
+
+[triage] 4/5 Max Dowman commits future to Arsenal with first professional contract  - New contract for a key young player, reported by Evening Standard; the club confirmed it so this is a new-contract story at level 4.
+[triage] 4/5 Committing his future ❤️  Max Dowman has signed his first professional contract at The Arsenal ✍️ https://t.co/QYR79jV42r  - Official club confirmation of Dowman's first professional contract; same story as item 1, so it is the more authoritative version to post.
+[triage] 4/5 Max Dowman has signed his first professional contract with Arsenal.  Dowman, who turns 17 today, has signed an initial deal until June 2029, with a further two-year option until June 2031.  Agreement   - Reporter detail on contract length and options adds specifics to the Dowman contract story; same story as items 1 and 2, so it is treated as a duplicate with extra detail.
+
+[news] 4/5 Max Dowman commits future to Arsenal with first professional contract (Evening Standard)
+[run total] 1 request(s), 3 searches, input=60,860 output=2,580 cache_read=0 cache_write=0 tokens -> about $0.33
+
+[memory] 52 post(s) from the last week
+
+=== WRITER DRAFTS ===
+
+[1] (confirmed, 262 chars) 🎂 Max Dowman turns 17 today
+
+It's the day his professional contract, agreed with Arsenal back in January, was due to take effect
+The Evening Standard reports he has signed, but there's no club announcement yet
+
+(via arsenal.com) https://www.arsenal.com/news/max-dowman-commits-his-future-arsenal
+#Arsenal
+
+
+=== EDITOR REVIEW ===
+
+[1] APPROVE: Every claim matches the digest: his 17th birthday today, the January pre-agreement taking effect today, and the Evening Standard report attributed but not overstated, with a valid arsenal.com link and correct layout.
+    -> 🎂 Max Dowman turns 17 today
+
+It's the day his professional contract, agreed with Arsenal back in January, was due to take effect
+The Evening Standard reports he has signed, but there's no club announcement yet
+
+(via arsenal.com) https://www.arsenal.com/news/max-dowman-commits-his-future-arsenal
+#Arsenal  (262 chars)
+
+[run total] 2 request(s), 0 searches, input=26,751 output=1,361 cache_read=0 cache_write=0 tokens -> about $0.13
+
+[autopost] posted: https://x.com/GunnerFanNews/status/2138606497328238599
+
+[news] 4/5 Official Arsenal X post: Max Dowman has signed his first professional contract
+[run total] 1 request(s), 4 searches, input=68,344 output=2,832 cache_read=0 cache_write=0 tokens -> about $0.37
+
+[memory] 53 post(s) from the last week
+
+=== WRITER DRAFTS ===
+
+[1] (confirmed, 241 chars) ✍️ OFFICIAL: Max Dowman signs his first professional contract
+
+Arsenal have confirmed it on their official X account, on his 17th birthday
+No contract length or terms revealed yet
+
+(via @Arsenal on X) https://x.com/Arsenal/status/2138606140082512079
+#Arsenal #COYG
+
+
+=== EDITOR REVIEW ===
+
+[1] APPROVE: The club's X post in the digest confirms the signing, which is a genuine new development after the earlier unconfirmed post, and the draft is accurate, credited, linked correctly and well laid out.
+    -> ✍️ OFFICIAL: Max Dowman signs his first professional contract
+
+Arsenal have confirmed it on their official X account, on his 17th birthday
+No contract length or terms revealed yet
+
+(via @Arsenal on X) https://x.com/Arsenal/status/2138606140082512079
+#Arsenal #COYG  (241 chars)
+
+[run total] 2 request(s), 0 searches, input=28,326 output=875 cache_read=0 cache_write=0 tokens -> about $0.13
+
+[autopost] posted: https://x.com/GunnerFanNews/status/2138606670146142353
+
+[news] 4/5 Charles Watts: Dowman signs initial deal until June 2029 with two-year option to 2031
+[run total] 1 request(s), 4 searches, input=68,109 output=2,632 cache_read=0 cache_write=0 tokens -> about $0.37
+
+[memory] 54 post(s) from the last week
+
+=== WRITER DRAFTS ===
+
+[1] (rumour, 255 chars) RUMOUR: Contract length for Max Dowman's first pro deal reported ✍️
+
+Charles Watts says the 17-year-old has signed an initial deal until June 2029
+Plus a further two-year option until June 2031
+
+(via @charles_watts on X) https://x.com/charles_watts/status/2138606124777787862
+#Arsenal
+
+
+=== EDITOR REVIEW ===
+
+[1] APPROVE: The contract terms are new beyond the earlier signing post, are labelled as a rumour, are credited to Charles Watts and match his X post in the digest.
+    -> RUMOUR: Contract length for Max Dowman's first pro deal reported ✍️
+
+Charles Watts says the 17-year-old has signed an initial deal until June 2029
+Plus a further two-year option until June 2031
+
+(via @charles_watts on X) https://x.com/charles_watts/status/2138606124777787862
+#Arsenal  (255 chars)
+
+[run total] 2 request(s), 0 searches, input=28,349 output=977 cache_read=0 cache_write=0 tokens -> about $0.13
+
+[autopost] posted: https://x.com/GunnerFanNews/status/2138606844201287974
+[done] posts today: 3/30, Claude spend today: ~$1.62/4.00
