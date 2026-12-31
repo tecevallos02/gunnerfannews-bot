@@ -1,12 +1,3 @@
-=== EDITOR REVIEW ===
-
-[1] FIX: The Frank quote is altered (digest says "so I’m still confident we have goals in the team"), so it must match exactly; the rest is supported. [code: shortened from 285 chars]
-    -> 🩹 Palace team news ahead of Sunday: Mateta out for Arsenal trip
-
-Striker hurt hamstring in 2-2 draw with Sunderland
-• Chilwell likely out too
-• Sarr not ready
-Frank: "I’m still confident we have goals in the team."
 
 (via football.london) https://www.football.london/arsenal-fc/news/crystal-palace-injury-news-arsenal-35100301
 #Arsenal  (273 chars)
@@ -3005,5 +2996,14 @@ But it voted 4:1 that it didn't meet the threshold for VAR to step in
 [run total] 1 request(s), 0 searches, input=5,048 output=130 cache_read=0 cache_write=0 tokens -> about $0.00
 
 [triage] 2/5 Arsenal suffer from referee mistake as Premier League issue Man Utd penalty verdict  - Refereeing controversy about a past match (Gabriel/Maguire penalty), not new Arsenal news; mostly about a different club's verdict and a past game, so low importance.
+[watcher] nothing big enough for a breaking post.
+[done] posts today: 0/30, Claude spend today: ~$0.14/4.00
+
+===== 2026-12-31 11:35 autopilot watch =====
+[x_reader] 0 new source post(s) on X
+[watcher] 1 new headline(s)
+[run total] 1 request(s), 0 searches, input=5,038 output=126 cache_read=0 cache_write=0 tokens -> about $0.00
+
+[triage] 2/5 Arsenal finally in line for January transfer cash boost as Man Utd offered striker  - Speculative sell-on clause story about a possible Man Utd offer for a striker; recycled-style transfer chatter with no confirmed deal, so low-priority filler at best.
 [watcher] nothing big enough for a breaking post.
 [done] posts today: 0/30, Claude spend today: ~$0.14/4.00
