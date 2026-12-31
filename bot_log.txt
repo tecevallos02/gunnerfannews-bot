@@ -1,92 +1,4 @@
 
-
-=== EDITOR REVIEW ===
-
-[1] REJECT: Repeats the Saka update from Arteta's 23 Dec press conference, already covered twice yesterday with no genuinely new development.
-
-[2] APPROVE: Kick-off time, venue, date and TV channel all match the digest, and the broadcast details weren't in earlier fixture posts.
-    -> 📺 Crystal Palace v Arsenal: how to watch
-
-Premier League · Sunday 27 December
-Selhurst Park · 7pm UK
-UK viewers: Sky Sports Main Event
-
-(via arsenal.com) https://www.arsenal.com/news/how-to-watch-crystal-palace-v-arsenal-live-on-tv-aS0CB6A8zu1k
-#Arsenal #COYG  (193 chars)
-
-[3] APPROVE: A new story that is correctly labelled as a rumour, credits ESPN, and links the ESPN article that reports the Raya talks.
-    -> RUMOUR: David Raya in talks over a new Arsenal contract ✍️
-
-ESPN sources say the goalkeeper is in talks over a new deal
-Comes after Hincapié joined Rice and Timber in signing long-term contracts
-
-(via ESPN) https://www.espn.com/soccer/story/_/id/50865819/piero-hincapie-arsenal-contract
-#Arsenal  (241 chars)
-
-[run total] 2 request(s), 0 searches, input=36,192 output=3,153 cache_read=0 cache_write=0 tokens -> about $0.21
-
-[autopost] posted: https://x.com/GunnerFanNews/status/2136084983320031253
-[autopost] posted: https://x.com/GunnerFanNews/status/2136084984267948410
-[x_reader] 0 new source post(s) on X
-[watcher] 0 new headline(s)
-[done] posts today: 4/30, Claude spend today: ~$1.09/4.00
-
-===== 2026-12-24 14:00 autopilot watch =====
-[x_reader] 0 new source post(s) on X
-[watcher] 1 new headline(s)
-[run total] 1 request(s), 0 searches, input=3,821 output=104 cache_read=0 cache_write=0 tokens -> about $0.00
-
-[triage] 2/5 Sutton's predictions v Everything Everything drummer Michael Spearman  - Generic prediction feature with no new Arsenal facts; filler at best, mostly not about Arsenal specifically.
-[watcher] nothing big enough for a breaking post.
-[done] posts today: 4/30, Claude spend today: ~$1.09/4.00
-
-===== 2026-12-24 14:10 autopilot watch =====
-[x_reader] 0 new source post(s) on X
-[watcher] 1 new headline(s)
-[run total] 1 request(s), 0 searches, input=3,804 output=136 cache_read=0 cache_write=0 tokens -> about $0.00
-
-[triage] 2/5 (covered) Arsenal on alert as Real Madrid ‘ready to agree Vinicius Jr loan exit’  - Same Vinicius Jr January interest story already posted from Sky Sports on 2026-12-24; this Evening Standard piece adds only a loan-exit framing with no genuinely new facts.
-[watcher] nothing big enough for a breaking post.
-[done] posts today: 4/30, Claude spend today: ~$1.09/4.00
-
-===== 2026-12-24 17:25 autopilot watch =====
-[x_reader] 0 new source post(s) on X
-[watcher] 1 new headline(s)
-[run total] 1 request(s), 0 searches, input=3,790 output=116 cache_read=0 cache_write=0 tokens -> about $0.00
-
-[triage] 1/5 Lamine Yamal drops shock Arsenal hint as Barcelona star urged to make transfer  - Clickbait-style story about a Barcelona player spotted in a shirt on holiday; speculative, not really Arsenal news.
-[watcher] nothing big enough for a breaking post.
-[done] posts today: 4/30, Claude spend today: ~$1.09/4.00
-
-===== 2026-12-25 06:05 autopilot watch =====
-[x_reader] 0 new source post(s) on X
-[watcher] 2 new headline(s)
-[run total] 1 request(s), 0 searches, input=3,503 output=149 cache_read=0 cache_write=0 tokens -> about $0.00
-
-[triage] 1/5 Arteta gifted Arsenal Christmas presents! But what do they mean to him?  - Light banter video feature with no news, not worth a post.
-[triage] 2/5 Arsenal fixture dream set to end with a thud as Mikel Arteta faces Premier League title blow  - Generic opinion/preview-style fixture piece with no new facts on Arsenal.
-[watcher] nothing big enough for a breaking post.
-[done] posts today: 0/30, Claude spend today: ~$0.00/4.00
-
-===== 2026-12-25 08:10 autopilot watch =====
-[x_reader] 0 new source post(s) on X
-[watcher] 2 new headline(s)
-[run total] 1 request(s), 0 searches, input=3,461 output=168 cache_read=0 cache_write=0 tokens -> about $0.00
-
-[triage] 1/5 Arsenal stars joined by Chelsea dependable in our London team of the year 2026  - Listicle/clickbait-style content with no new Arsenal news.
-[triage] 2/5 Arsenal's dream January transfer window as £100m star and talented midfielder arrive  - Speculative hypothetical transfer piece with no new confirmed facts; recycled Nusa/midfield rumours.
-[watcher] nothing big enough for a breaking post.
-[done] posts today: 0/30, Claude spend today: ~$0.00/4.00
-
-===== 2026-12-25 09:40 autopilot watch =====
-[x_reader] 0 new source post(s) on X
-[watcher] 1 new headline(s)
-[run total] 1 request(s), 0 searches, input=3,420 output=152 cache_read=0 cache_write=0 tokens -> about $0.00
-
-[triage] 1/5 Transfer news LIVE: Arsenal get Nusa boost; Vinicius Jr loan; £60m Man Utd bid; Chelsea, Liverpool latest  - Live blog roundup of multiple transfer rumours, mostly recycled Nusa and Vinicius stories already posted; no new substantive Arsenal fact.
-[watcher] nothing big enough for a breaking post.
-[done] posts today: 0/30, Claude spend today: ~$0.00/4.00
-
 ===== 2026-12-25 12:05 autopilot watch =====
 [x_reader] 0 new source post(s) on X
 [watcher] 2 new headline(s)
@@ -3086,3 +2998,13 @@ His first official Arsenal interview since signing
 
 [autopost] posted: https://x.com/GunnerFanNews/status/2138621807305343309
 [done] posts today: 6/30, Claude spend today: ~$2.85/4.00
+
+===== 2026-12-31 13:35 autopilot watch =====
+[x_reader] read 1 post(s), 1 account(s) -> $0.015
+[x_reader] 1 new source post(s) on X
+[watcher] 1 new headline(s)
+[run total] 1 request(s), 0 searches, input=6,243 output=95 cache_read=0 cache_write=0 tokens -> about $0.00
+
+[triage] 1/5 (covered) 🔴⚪️🔐 Max Dowman: “My aims now are solidifying my spot, but also most importantly making history with Arsenal”. https://t.co/WgW6rpjsGX  - Same Dowman interview already posted from the official Arsenal X account; this is a repost of the same quote with no new content.
+[watcher] nothing big enough for a breaking post.
+[done] posts today: 6/30, Claude spend today: ~$2.87/4.00
