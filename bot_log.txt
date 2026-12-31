@@ -1,12 +1,3 @@
-Striker hurt his hamstring in the 2-2 draw with Sunderland
-• Chilwell likely out too
-• Sarr not ready yet
-Frank: "I'm still confident we have goals in the team."
-
-(via football.london) https://www.football.london/arsenal-fc/news/crystal-palace-injury-news-arsenal-35100301
-#Arsenal
-
-
 === EDITOR REVIEW ===
 
 [1] FIX: The Frank quote is altered (digest says "so I’m still confident we have goals in the team"), so it must match exactly; the rest is supported. [code: shortened from 285 chars]
@@ -3007,3 +2998,12 @@ But it voted 4:1 that it didn't meet the threshold for VAR to step in
 [triage] 1/5 (covered) Arsenal fans sing Lewis-Skelly's name as player left out of squad again  - Same story as already-posted Lewis-Skelly squad omission and away-end chants posts; adds nothing new.
 [watcher] nothing big enough for a breaking post.
 [done] posts today: 0/30, Claude spend today: ~$0.13/4.00
+
+===== 2026-12-31 11:15 autopilot watch =====
+[x_reader] 0 new source post(s) on X
+[watcher] 1 new headline(s)
+[run total] 1 request(s), 0 searches, input=5,048 output=130 cache_read=0 cache_write=0 tokens -> about $0.00
+
+[triage] 2/5 Arsenal suffer from referee mistake as Premier League issue Man Utd penalty verdict  - Refereeing controversy about a past match (Gabriel/Maguire penalty), not new Arsenal news; mostly about a different club's verdict and a past game, so low importance.
+[watcher] nothing big enough for a breaking post.
+[done] posts today: 0/30, Claude spend today: ~$0.14/4.00
