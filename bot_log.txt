@@ -1,12 +1,3 @@
-[news] 3/5 Arsenal XI vs Crystal Palace: predicted lineup, confirmed team news, injury latest; Saka pushing to return
-[memory] 40 post(s) from the last week
-
-=== WRITER DRAFTS ===
-
-[1] (confirmed, 287 chars) 🩹 Saka could be back for Crystal Palace
-
-Arsenal hope he returns to full team training before Sunday's game
-Arteta: "At the end of the week, if everything goes to plan, he will play a part."
 Not expected to start at Selhurst Park
 
 (via Evening Standard) https://www.standard.co.uk/sport/football/arsenal-fc-xi-vs-crystal-palace-predicted-lineup-confirmed-team-news-injury-latest-premier-league-2026-b1310087.html
@@ -3007,3 +2998,49 @@ Ipswich likely without Lukic (hamstring)
 [triage] 2/5 (covered) Arsenal XI vs Ipswich: Confirmed team news, predicted lineup, injury latest for Premier League  - Predicted/preview line-up content; the injury and team news for Ipswich was already posted via football.london, so this adds nothing new and is filler.
 [watcher] nothing big enough for a breaking post.
 [done] posts today: 1/30, Claude spend today: ~$0.07/4.00
+
+===== 2027-01-01 13:00 autopilot watch =====
+[run total] 1 request(s), 6 searches, input=82,355 output=3,705 cache_read=0 cache_write=0 tokens -> about $0.46
+
+[memory] 55 post(s) from the last week
+
+=== WRITER DRAFTS ===
+
+[1] (fixture, 224 chars) ⚽ TOMORROW: Arsenal v Ipswich Town
+
+Premier League · Saturday 2 January · 3pm UK
+Arsenal go in six points clear at the top
+Then Brentford at home on Tue 5 Jan, 7.30pm
+
+(via Sky Sports) https://www.skysports.com/arsenal-scores-fixtures/2027-01-01
+#Arsenal #COYG
+
+[2] (rumour, 222 chars) RUMOUR: Bukayo Saka close to a comeback 👀
+
+Sky Sports reports he's close to returning after two months out with a thigh injury
+The club hasn't confirmed a return date yet
+
+(via Sky Sports) https://skysports.com/football/news/13628835/max-dowman-arsenal-midfielder-signs-first-professional-contract-with-gunners-after-turning-17
+#Arsenal
+
+
+=== EDITOR REVIEW ===
+
+[1] APPROVE: The Ipswich (Sat 2 Jan, 3pm) and Brentford (Tue 5 Jan, 7.30pm) details and the six-point lead all match the digest, 'tomorrow' is correct for a Friday post, and the layout and link are fine.
+    -> ⚽ TOMORROW: Arsenal v Ipswich Town
+
+Premier League · Saturday 2 January · 3pm UK
+Arsenal go in six points clear at the top
+Then Brentford at home on Tue 5 Jan, 7.30pm
+
+(via Sky Sports) https://www.skysports.com/arsenal-scores-fixtures/2027-01-01
+#Arsenal #COYG  (224 chars)
+
+[2] REJECT: We already posted that Saka is nearing a return on 26, 28 and 30 Dec, and this Sky report adds no new development such as a return date.
+
+[run total] 2 request(s), 0 searches, input=32,748 output=2,005 cache_read=0 cache_write=0 tokens -> about $0.17
+
+[autopost] posted: https://x.com/GunnerFanNews/status/2138983981370777935
+[x_reader] 0 new source post(s) on X
+[watcher] 0 new headline(s)
+[done] posts today: 2/30, Claude spend today: ~$0.70/4.00
