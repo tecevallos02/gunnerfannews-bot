@@ -1,12 +1,3 @@
-[triage] 3/5 Arsenal plot double transfer raid with ‘talks under way’ for £50m gem  - Credible-looking transfer report from Evening Standard about talks for a £50m player; a notable transfer story, though a tabloid-style headline with limited detail and no named top-tier reporter.
-
-[news] 3/5 Arsenal plot double transfer raid with talks under way for £50m gem
-[memory] 40 post(s) from the last week
-
-=== WRITER DRAFTS ===
-
-[1] (rumour, 308 chars) RUMOUR: Arsenal exploring a raid on Vasco da Gama's young talent 👀
-
 The Athletic: a move is being explored for Brazil U17 defender Breno Sales
 Andre Hernan: enquiries made for forward Andrey Fernandes, 18, with a release clause of around €60m (£50m)
 
@@ -3005,5 +2996,14 @@ Then Brentford at home on Tue 5 Jan, 7.30pm
 [run total] 1 request(s), 0 searches, input=5,309 output=161 cache_read=0 cache_write=0 tokens -> about $0.00
 
 [triage] 2/5 (covered) Bournemouth ‘to reluctantly’ sell Alex Scott to Arsenal on one condition amid Mikel Arteta transfer stance  - Same Alex Scott transfer story already posted via talkSPORT/Sky rumour on 2026-12-31; this Evening Standard angle adds only a vague condition and repeats the rumour, so it is at most filler and already covered.
+[watcher] nothing big enough for a breaking post.
+[done] posts today: 2/30, Claude spend today: ~$0.70/4.00
+
+===== 2027-01-01 15:05 autopilot watch =====
+[x_reader] 0 new source post(s) on X
+[watcher] 1 new headline(s)
+[run total] 1 request(s), 0 searches, input=5,303 output=166 cache_read=0 cache_write=0 tokens -> about $0.00
+
+[triage] 2/5 Arsenal line-ups vs Ipswich decided with Myles Lewis-Skelly agreement and Bukayo Saka decision  - This is a predicted line-up piece, which the desk rates as filler (2). It hints at Lewis-Skelly and Saka decisions but gives no confirmed news, and the injury story for Ipswich is already posted.
 [watcher] nothing big enough for a breaking post.
 [done] posts today: 2/30, Claude spend today: ~$0.70/4.00
