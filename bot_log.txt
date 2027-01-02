@@ -1,12 +1,3 @@
-[memory] 39 post(s) from the last week
-
-=== WRITER DRAFTS ===
-
-[1] (reaction, 204 chars) 🗣️ Arteta on Arsenal's upcoming fixtures: "big alarm"
-
-The boss says there's a "big alarm" over facing teams in the relegation zone
-BBC Sport video, 41s
-
 (via BBC Sport) https://www.bbc.co.uk/sport/football/videos/cqd00eml9jg4o?at_medium=RSS&at_campaign=rss
 #Arsenal
 
@@ -3007,3 +2998,41 @@ via football.london https://www.football.london/arsenal-fc/news/every-word-mikel
 [triage] 2/5 Arsenal XI vs Ipswich: Predicted lineup, confirmed team news, injury latest for Premier League today  - Predicted line-up/team news live piece; mostly repeats already-posted Saka and injury news, with no clearly new fact beyond a predicted XI, so filler-level.
 [watcher] nothing big enough for a breaking post.
 [done] posts today: 0/30, Claude spend today: ~$0.00/4.00
+
+===== 2027-01-02 10:25 autopilot watch =====
+[x_reader] 0 new source post(s) on X
+[watcher] 2 new headline(s)
+[run total] 1 request(s), 0 searches, input=3,489 output=227 cache_read=0 cache_write=0 tokens -> about $0.00
+
+[triage] 3/5 Arteta reflects on a busy period of festive football  - Manager interview with a new angle, but mostly generic new-year reflection with limited notable content; worth a post as an Arteta comment.
+[triage] 1/5 Kenan Yildiz responds to Arsenal interest as ‘agreement reached’  - Transfer rumour about a Juventus player, not an Arsenal signing; headline is vague and the story is recycled/unconfirmed, so low importance.
+
+[news] 3/5 Arteta reflects on busy festive period and hopes for 2027 (BBC Sport)
+[memory] 57 post(s) from the last week
+
+=== WRITER DRAFTS ===
+
+[1] (reaction, 212 chars) 🗣️ Arteta reflects on a busy festive period
+
+The Arsenal boss talks about the packed run of games and what he hopes his 2027 will look like
+BBC Sport video, 32s
+
+(via BBC Sport) https://www.bbc.co.uk/sport/football/videos/ckedd2y9ndl5o?at_medium=RSS&at_campaign=rss
+#Arsenal
+
+
+=== EDITOR REVIEW ===
+
+[1] APPROVE: Facts, 32s video length, BBC Sport credit and link all match the digest; no quote, it's a new item not already posted, layout and length are fine.
+    -> 🗣️ Arteta reflects on a busy festive period
+
+The Arsenal boss talks about the packed run of games and what he hopes his 2027 will look like
+BBC Sport video, 32s
+
+(via BBC Sport) https://www.bbc.co.uk/sport/football/videos/ckedd2y9ndl5o?at_medium=RSS&at_campaign=rss
+#Arsenal  (212 chars)
+
+[run total] 2 request(s), 0 searches, input=26,143 output=425 cache_read=0 cache_write=0 tokens -> about $0.06
+
+[autopost] posted: https://x.com/GunnerFanNews/status/2139307098051895598
+[done] posts today: 1/30, Claude spend today: ~$0.06/4.00
