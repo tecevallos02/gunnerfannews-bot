@@ -1,41 +1,3 @@
-(via BBC Sport) https://www.bbc.co.uk/sport/football/videos/cqd00eml9jg4o?at_medium=RSS&at_campaign=rss
-#Arsenal
-
-
-=== EDITOR REVIEW ===
-
-[1] FIX: The quote and 41s video length match the digest, but 'The boss says' paraphrases it slightly loosely and 'facing teams' omits 'upcoming fixtures against'; tightened wording to match the digest exactly.
-    -> 🗣️ Arteta on Arsenal's upcoming fixtures: "big alarm"
-
-He says there's a "big alarm" over his side's upcoming fixtures against teams in the relegation zone
-BBC Sport video, 41s
-
-(via BBC Sport) https://www.bbc.co.uk/sport/football/videos/cqd00eml9jg4o?at_medium=RSS&at_campaign=rss
-#Arsenal  (228 chars)
-
-[run total] 2 request(s), 0 searches, input=19,938 output=490 cache_read=0 cache_write=0 tokens -> about $0.04
-
-[autopost] posted: https://x.com/GunnerFanNews/status/2137131556418498797
-[done] posts today: 2/30, Claude spend today: ~$0.10/4.00
-
-===== 2026-12-27 11:55 autopilot watch =====
-[x_reader] 0 new source post(s) on X
-[watcher] 1 new headline(s)
-[run total] 1 request(s), 0 searches, input=2,473 output=114 cache_read=0 cache_write=0 tokens -> about $0.00
-
-[triage] 1/5 Arteta turns the tables on Carra! - 'What would you do at Arsenal?'  - Clickbait-style light banter interview segment with no substantive news about Arsenal's squad, tactics or club business.
-[watcher] nothing big enough for a breaking post.
-[done] posts today: 2/30, Claude spend today: ~$0.10/4.00
-
-===== 2026-12-27 13:00 autopilot watch =====
-[run total] 1 request(s), 6 searches, input=139,115 output=5,627 cache_read=0 cache_write=0 tokens -> about $0.73
-
-[memory] 40 post(s) from the last week
-
-=== WRITER DRAFTS ===
-
-[1] (confirmed, 267 chars) 🚨 Arteta: Ødegaard contract talks are ongoing
-
 Arteta confirms talks with Martin Ødegaard over a new deal and expects it to be done by the end of the season
 More renewals are expected to follow, including David Raya
 
@@ -3035,4 +2997,10 @@ BBC Sport video, 32s
 [run total] 2 request(s), 0 searches, input=26,143 output=425 cache_read=0 cache_write=0 tokens -> about $0.06
 
 [autopost] posted: https://x.com/GunnerFanNews/status/2139307098051895598
+[done] posts today: 1/30, Claude spend today: ~$0.06/4.00
+
+===== 2027-01-02 11:00 autopilot watch =====
+[matchday] Ipswich Town at Arsenal (Premier League) KO 3pm UK / 10am ET
+[x_reader] 0 new source post(s) on X
+[watcher] 0 new headline(s)
 [done] posts today: 1/30, Claude spend today: ~$0.06/4.00
