@@ -1,9 +1,3 @@
-Arteta confirms talks with Martin Ødegaard over a new deal and expects it to be done by the end of the season
-More renewals are expected to follow, including David Raya
-
-(via Sky Sports) https://www.skysports.com/football/live-blog/13025486/arsenal-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts
-#Arsenal
-
 [2] (reaction, 203 chars) 🗣️ Arteta hints at January signings
 
 On counting on the squad staying fit:
@@ -3003,4 +2997,14 @@ BBC Sport video, 32s
 [matchday] Ipswich Town at Arsenal (Premier League) KO 3pm UK / 10am ET
 [x_reader] 0 new source post(s) on X
 [watcher] 0 new headline(s)
+[done] posts today: 1/30, Claude spend today: ~$0.06/4.00
+
+===== 2027-01-02 11:25 autopilot watch =====
+[matchday] Ipswich Town at Arsenal (Premier League) KO 3pm UK / 10am ET
+[x_reader] 0 new source post(s) on X
+[watcher] 1 new headline(s)
+[run total] 1 request(s), 0 searches, input=3,609 output=92 cache_read=0 cache_write=0 tokens -> about $0.00
+
+[triage] 1/5 Rafael Benitez: Ipswich confirm ex-Chelsea boss as new head coach in shock move before Arsenal clash  - Other club news, not really about Arsenal; only tangentially relevant as he attends the Arsenal match.
+[watcher] nothing big enough for a breaking post.
 [done] posts today: 1/30, Claude spend today: ~$0.06/4.00
