@@ -1,12 +1,3 @@
-(via Evening Standard) https://www.standard.co.uk/sport/football/transfer-news-live-arsenal-fc-man-utd-chelsea-liverpool-nusa-balde-rashford-b1310010.html
-#Arsenal
-
-
-=== EDITOR REVIEW ===
-
-[1] FIX: Facts and link match the digest, but the digest says the agent is travelling by private jet 'according to reports', so the claim is attributed to reports and not stated as the blog's own; wording tweaked, and 'stepping up' was already posted on 23 Dec, though the agent's second round of talks in London is a new development.
-    -> RUMOUR: Arsenal stepping up their push for Antonio Nusa 👀
-
 Evening Standard's live blog reports Nusa's agent is travelling to London for a second round of talks
 Leipzig expected to demand well over £80m for the 21-year-old
 
@@ -3007,3 +2998,12 @@ via football.london https://www.football.london/arsenal-fc/news/every-word-mikel
 [triage] 2/5 (covered) Key man Rice is Arsenal's 'thermostat', says Arteta  - Same Arteta Rice body-language quote already posted from Evening Standard; BBC is a re-report of the same story with no new facts.
 [watcher] nothing big enough for a breaking post.
 [done] posts today: 5/30, Claude spend today: ~$1.39/4.00
+
+===== 2027-01-02 06:05 autopilot watch =====
+[x_reader] 0 new source post(s) on X
+[watcher] 1 new headline(s)
+[run total] 1 request(s), 0 searches, input=3,433 output=98 cache_read=0 cache_write=0 tokens -> about $0.00
+
+[triage] 2/5 Arsenal predicted line-up vs Ipswich Town as Martin Zubimendi starts in six changes  - Predicted line-ups are filler per the desk rules; the account posts its own line-up once confirmed.
+[watcher] nothing big enough for a breaking post.
+[done] posts today: 0/30, Claude spend today: ~$0.00/4.00
